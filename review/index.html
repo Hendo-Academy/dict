@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare the 1940 Syriac–Malayalam dictionary scan with its Unicode transcription.">
+  <title>Kalappurackal Dictionary · Review</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="review.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="identity">
+      <div class="monogram" lang="syr" dir="rtl" aria-hidden="true">ܐ</div>
+      <div>
+        <p class="edition">Kalappurackal Anthreyos Malpan · 1940</p>
+        <h1>Syriac–Malayalam Dictionary</h1>
+      </div>
+    </div>
+    <button type="button" class="export" id="download" disabled>Download review notes</button>
+  </header>
+  <main>
+    <div class="page-bar">
+      <div>
+        <h2>Transcription review</h2>
+        <p id="location">First five printed dictionary pages</p>
+      </div>
+      <div class="page-actions">
+        <nav aria-label="Printed dictionary pages" id="page-picker"></nav>
+        <button type="button" id="split-view" aria-pressed="false">Split view</button>
+      </div>
+    </div>
+    <div class="workspace">
+      <section class="panel scan-panel" aria-labelledby="scan-heading">
+        <div class="panel-header">
+          <h3 id="scan-heading">Original scan</h3>
+          <div class="tools">
+            <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+            <button type="button" id="zoom-reset" aria-label="Fit scan to panel">Fit</button>
+            <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+            <a id="full-scan" target="_blank" rel="noopener">Open scan ↗</a>
+          </div>
+        </div>
+        <div class="scan-scroll" id="scan-scroll" tabindex="0" aria-label="Scrollable original scan">
+          <img id="scan" alt="">
+        </div>
+      </section>
+      <section class="panel transcription-panel" aria-labelledby="transcription-heading">
+        <div class="panel-header">
+          <div>
+            <h3 id="transcription-heading">Unicode transcription</h3>
+            <p id="count" aria-live="polite"></p>
+          </div>
+          <div class="tools">
+            <select id="column" aria-label="Filter by column">
+              <option value="">Both columns</option>
+              <option value="left">Left column</option>
+              <option value="right">Right column</option>
+            </select>
+            <label class="toggle"><input id="uncertain" type="checkbox"> Needs attention</label>
+          </div>
+        </div>
+        <div class="entry-scroll" id="entries" tabindex="0" aria-label="Scrollable transcription"></div>
+      </section>
+    </div>
+  </main>
+  <noscript>This review interface requires JavaScript.</noscript>
+</body>
+</html>

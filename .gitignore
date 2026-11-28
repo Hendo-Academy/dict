@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.zip
+
+# Source scan, local OCR setup, and earlier pilot
+/Syriac_Malayalam_Dictionary_1940.pdf
+/ocr/
+/transcription/p010.json
+
+# Generated viewer data and the separate private Sites checkout
+/review/data.js
+/sites/
