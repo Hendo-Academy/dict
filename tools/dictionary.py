@@ -113,6 +113,7 @@ def read_tei():
             body = node.find("t:dictScrap", NS)
             if body is None:
                 raise ValueError(f"{path.name}: entry has no transcription text")
+            status = node.attrib["ana"]
             page["entries"].append({
                 "id": node.attrib[XML_ID],
                 "letter": letter,
@@ -120,7 +121,7 @@ def read_tei():
                 "headwords": [orth.text for orth in node.findall("t:form/t:orth", NS)],
                 "text": transcription_text(body),
                 "expanded_text": transcription_text(body, expand=True),
-                "status": node.attrib["ana"].removeprefix("#"),
+                "status": status[1:] if status.startswith("#") else status,
                 "notes": [transcription_text(note) for note in node.findall("t:note", NS)],
             })
         if not page["entries"]:
