@@ -10,9 +10,9 @@ Printed dictionary pages 1–69 contain 2,459 transcribed entries, including thr
 
 ## Local review
 
-The working website lives in `review/`. Run `python3 tools/dictionary.py build-review` from the project folder after editing the TEI, then open [the local review interface](./review/index.html). The build reads local files, so you can review successive batches before uploading to the hosted site.
+The working website lives in `review/`. Run `python3 tools/dictionary.py build-review` from the project folder after editing the JSON, then open [the local review interface](./review/index.html). The build reads local files, so you can review successive batches before uploading to the hosted site.
 
-Select a Syriac letter or printed page, zoom the scan, or filter to a column or entries needing attention. Open **Your review** on an entry to add a correction or mark it checked. Notes are stored in that browser when local storage is available. **Download review notes** saves them as a JSON file keyed by entry ID that a reviewer can send to the editor.
+Select a Syriac letter or printed page, zoom the scan, or filter to a column or entries needing attention. Open **Your review** on an entry to add a correction or mark it checked. Without an editor account, notes are stored in that browser when local storage is available. **Download review notes** saves them as a JSON file keyed by entry ID that a reviewer can send to the editor.
 
 Build with `--github-repo OWNER/REPOSITORY` to enable **Draft a GitHub issue** on each entry. Reviewers with access to the repository can check the prefilled issue and submit it. Each issue includes the entry ID and scan location.
 
@@ -20,22 +20,28 @@ Build with `--github-repo OWNER/REPOSITORY` to enable **Draft a GitHub issue** o
 
 The built `review/` directory is a static site. On a cPanel host, enable HTTPS and Directory Privacy on the entire destination directory, including its scans and generated data. Create a separate directory login for each reviewer. Upload the built viewer there once access protection is enabled. Check in a signed-out browser that both the home page and a direct scan URL ask for authentication. [cPanel Directory Privacy](https://docs.cpanel.net/cpanel/files/directory-privacy/)
 
-This public repository contains the TEI transcription, the build tool, and one scan crop per printed page. The hosted review site uses separate reviewer logins. The full source PDF, the separate Thelly reference PDF, and the local OCR installation are excluded from Git.
+This public repository contains the JSON transcription, the build tool, and one scan crop per printed page. The hosted review site uses separate reviewer logins. The full source PDF, the separate Thelly reference PDF, and the local OCR installation are excluded from Git.
 
 ### Deploying from GitHub on Malpan
 
 The **Malpan Dictionary** checkout in cPanel follows GitHub's `main` branch. When a batch is ready, push it to GitHub. In cPanel, open **Git Version Control → Malpan Dictionary → Manage → Pull or Deploy**, select **Update from Remote**, then select **Deploy HEAD Commit**.
 
-The deployment builds `review/data.js` from the TEI and copies the viewer files, fonts, and scans into `public_html/review/`. cPanel Directory Privacy stays in place. [cPanel pull deployment](https://docs.cpanel.net/knowledge-base/web-services/guide-to-git-deployment/#manual-or-pull-deployment)
+The deployment builds `review/data.js` from the master JSON and copies the viewer files, editor, fonts, and scans into `public_html/review/`. cPanel Directory Privacy stays in place. [cPanel pull deployment](https://docs.cpanel.net/knowledge-base/web-services/guide-to-git-deployment/#manual-or-pull-deployment)
+
+For reviewer accounts with editing access, see [backend setup and publishing](editor/README.md).
 
 ## Recording an entry
 
-- The master files are UTF-8 TEI XML in [transcription/tei](./transcription/tei), one file per printed page. File names identify the one-based PDF page and the physical side of the spread. The earlier JSON pilot is a snapshot.
-- Keep entries in reading order with stable `xml:id` values such as `p010-001`. Use the entry's `facs` pointer for its starting column and a `ref` of type `continuation` for a later column or page.
-- At the start of a printed letter section, add a milestone such as `<milestone unit="letter" n="ܒ" />` immediately before its first entry. The section carries across pages until the next milestone. This keeps derived forms in the section where the dictionary prints them.
-- Store printed headword variants in individual `form` elements. Keep the printed gloss, inline examples, and punctuation in `dictScrap`, with inline Syriac in `foreign xml:lang="syr"`. Preserve visible marks in Unicode logical order and encode in NFC. Join words split by line wrapping. [Unicode Syriac chart](https://www.unicode.org/charts/PDF/U0700.pdf)
-- Encode abbreviations using `<choice><abbr>…</abbr><expan>…</expan></choice>`. Use the abbreviations key on the left half of PDF page 10 and check the entry's context when a short form has more than one meaning. The viewer reads `expanded_text`, and the JSON export includes the printed reading in `text`.
-- Use `gap` for an unread headword or untranscribed passage, and an editorial `note` for the question or location. The viewer displays a gap as `⟦…⟧`. Use `ana="#reviewed"` after a second reading resolves gaps and checks the text and pointing against the scan.
+- The master files are UTF-8 JSON in [transcription/pages](transcription/pages), one file per printed page. File names identify the PDF page and the physical side of the scan.
+- The page's `content` array holds column markers, Syriac letter markers, and entries in reading order. Keep each entry's stable `id`, column `row`, and any `continuation` target.
+- Keep Syriac lemma and variant forms in `forms`. Store the gloss in order in `gloss`. It accepts plain text, inline Syriac as `{"syr":"…"}`, and abbreviations as `{"printed":"…","expanded":"…"}`. The viewer shows the expansions. Preserve Unicode logical order and use NFC.
+- Store an unread passage or headword with a `gap` reason and explain it in `notes`. Set `status` to `reviewed` after a second reading resolves gaps and checks the text and pointing against the scan.
+
+To rebuild TEI with the original page and entry structure:
+
+```sh
+python3 tools/dictionary_json.py to-tei transcription/pages /tmp/malpan-tei
+```
 
 ## Using the data on a website
 
