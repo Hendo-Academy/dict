@@ -1,0 +1,781 @@
+{
+  "schema": 1,
+  "id": "p017-right",
+  "number": 15,
+  "pdf_page": 17,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p017-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܵܘܚܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉള്ളിൽ അടങ്ങിയിരിക്കുന്നു. ഉള്ളിൽ അടയ്ക്കപ്പെട്ടിരിക്കുന്നു.\n",
+        {
+          "gap": "untranscribed"
+        },
+        " പിടി. കൈപ്പിടി.\n",
+        {
+          "gap": "untranscribed"
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": [
+        "Verify the headword's points and the two Syriac examples."
+      ]
+    },
+    {
+      "id": "p017-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܵܐܚܲܕܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " വളയം. വട്ടക്കണ്ണി. കൊളുത്തു്. മോതിരത്തിന്റെ കല്ലുവയ്ക്കുന്ന സ്ഥലം."
+      ],
+      "notes": [
+        "Check the points and the long final alaph stroke."
+      ]
+    },
+    {
+      "id": "p017-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܵܘܚܕܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "തീകത്തു്. തീപിടിക്കൽ."
+      ],
+      "notes": [
+        "Check the marks around dalath and nun."
+      ]
+    },
+    {
+      "id": "p017-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܬܲܚܕܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിടിക്കപ്പെടുന്ന. പിടിക്കപ്പെടത്തക്ക."
+      ],
+      "notes": [
+        "Check the taw and dalath points."
+      ]
+    },
+    {
+      "id": "p017-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܬܲܚܕܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിടുത്തം. അടക്കൽ.\n",
+        {
+          "gap": "untranscribed"
+        },
+        " ",
+        {
+          "syr": "ܡܸܬܬܲܚܕܵܢܘܼܬܵܐ"
+        },
+        " സംശയഭാവം. മുൻവിധി. ദുർന്നിർണ്ണയം."
+      ],
+      "notes": [
+        "Check the pointing and read the first word of the indented Syriac phrase."
+      ]
+    },
+    {
+      "id": "p017-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܬܵܘܘܼܚܵܕܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܬܵܘܚܵܕܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܬܵܘܚܵܕܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "തീകത്തു്. തീപിടുത്തം. തീജ്വാല. വേഗം തീകത്തത്തക്ക സാധനം."
+      ],
+      "notes": [
+        "Check all three forms, especially the two waw shapes in the first form."
+      ]
+    },
+    {
+      "id": "p017-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܚܸܕܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܚܸܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܚܸܬܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " സാക്കു്. സഞ്ചി. ചിലാന്തി. ഉത്തരം. താണ്ടു്. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Check the three headword forms and the trailing Syriac cross-reference."
+      ]
+    },
+    {
+      "id": "p017-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܚܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܚܵܬܵܐ"
+        },
+        ": ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܚܵܘܵܬܵܐ"
+        },
+        ") സഹോദരൻ.\n",
+        {
+          "gap": "untranscribed"
+        },
+        " ",
+        {
+          "syr": "ܐܲܚܘܼܢ"
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        " ഇത്യാദി പെരുക്കം."
+      ],
+      "notes": [
+        "Check the plural pointing and the series of Syriac forms after the gloss."
+      ]
+    },
+    {
+      "id": "p017-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܚܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " സഹോദരത്വം. (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܚܵܘܵܬܵܐ"
+        },
+        ") സഖ്യം."
+      ],
+      "notes": [
+        "Check the pointing of the plural."
+      ]
+    },
+    {
+      "id": "p017-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܚܘܿܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܚܘܿܣܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܚܘܿܣܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചെറിയ സഹോദരൻ."
+      ],
+      "notes": [
+        "Check the three diminutive forms, including the consonant before final alaph."
+      ]
+    },
+    {
+      "id": "p017-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܚܘܼܬܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " സഹോദരത്വം."
+      ],
+      "notes": [
+        "Check the points above nun and taw."
+      ]
+    },
+    {
+      "id": "p017-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܚܝܼ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܬܐܲܚܝܼ"
+        }
+      ],
+      "gloss": [
+        "സഹോദരനായി. സഹോദരന്റെ മുറയ്ക്കു പെരുമാറി."
+      ],
+      "notes": [
+        "Verify both forms and whether the right-hand form ends in he."
+      ]
+    },
+    {
+      "id": "p017-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "സംബന്ധി. ബന്ധു. ശേഷക്കാരൻ. (",
+        {
+          "syr": "ܐ̄ܚܝܵܢܬܵܐ"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        ")"
+      ],
+      "notes": [
+        "Check the feminine form and the mark on the initial alaph."
+      ]
+    },
+    {
+      "id": "p017-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܵܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐ̄ܚܝܵܢܬܵܐ"
+        },
+        ") ബന്ധത്തിൽപ്പെട്ടു."
+      ],
+      "notes": [
+        "Check the points that distinguish this headword from the preceding entry."
+      ]
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p017-r-015",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܝܵܢܵܐܝܼܬ"
+        }
+      ],
+      "gloss": [
+        "സഹോദരമുറയ്ക്കു്."
+      ],
+      "notes": [
+        "Check the final adverbial pointing."
+      ]
+    },
+    {
+      "id": "p017-r-016",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܚܲܝܸܢ"
+        }
+      ],
+      "gloss": [
+        "സംബന്ധിപ്പിച്ചു. സംബന്ധത്തിൽ യോജിപ്പിച്ചു."
+      ],
+      "notes": [
+        "Check the vowel points."
+      ]
+    },
+    {
+      "id": "p017-r-017",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܚܲܝܲܢ"
+        }
+      ],
+      "gloss": [
+        "തുല്യപ്പെട്ടു."
+      ],
+      "notes": [
+        "Check the middle points."
+      ]
+    },
+    {
+      "id": "p017-r-018",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܝܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സംബന്ധം. ബന്ധുത്വം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p017-r-019",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܲܚܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "സംബന്ധി."
+      ],
+      "notes": [
+        "Check the points above mim and nun."
+      ]
+    },
+    {
+      "id": "p017-r-020",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܲܚܝܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സംബന്ധം. യോഗ്യത."
+      ],
+      "notes": [
+        "Check the points on the headword."
+      ]
+    },
+    {
+      "id": "p017-r-021",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܚܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܚܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܘܚܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഒരു ചെടി. ശരീരം, വസ്ത്രം, മുതലായതു ശുദ്ധീകരിക്കുന്നതിനുള്ള ഒരു തരം ചുണ്ണമുണ്ടാക്കുന്ന ചെടി."
+      ],
+      "notes": [
+        "Check the three headword variants and the marks around lamadh."
+      ]
+    },
+    {
+      "id": "p017-r-022",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܚܲܪ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "മൂ. ധാ.",
+          "expanded": "മൂലധാതു:"
+        },
+        " ",
+        {
+          "syr": "ܐܚܪ"
+        },
+        ") താമസിച്ചു. താമസിപ്പിച്ചു. വൈകി. നാൾനീക്കം അഥവാ നേരനീക്കം വന്നു.\n",
+        {
+          "syr": "ܐܵܘܚܲܪ ܒܚܲܡܪܵܐ"
+        },
+        " വീഞ്ഞിൽ മുഴുകി. വീഞ്ഞാൽ മയങ്ങി. ",
+        {
+          "syr": "ܒܡܲܡܠܠܵܐ"
+        },
+        " - പ്രസംഗം ദീർഘിപ്പിച്ചു."
+      ],
+      "notes": [
+        "Check the printed root label and vowels in the two Syriac examples."
+      ]
+    },
+    {
+      "id": "p017-r-023",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܬܵܘܚܲܪܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܬܵܘܘܼܚܵܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܬܵܘܚܵܪܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܬܵܘܚܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "താമസം. അമാന്തം."
+      ],
+      "notes": [
+        "Check all four variants in printed order."
+      ]
+    },
+    {
+      "id": "p017-r-024",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܵܘܚܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " ",
+        {
+          "syr": "ܐܵܘܚܲܪ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": [
+        "Check the vowel points in both words."
+      ]
+    },
+    {
+      "id": "p017-r-025",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܵܘܘܼܚܵܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܵܘܚܲܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "താമസം. മടി."
+      ],
+      "notes": [
+        "Check the double waw in the first form and the points in the second."
+      ]
+    },
+    {
+      "id": "p017-r-026",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܬܵܘܚܲܪ"
+        }
+      ],
+      "gloss": [
+        "താമസിച്ചു."
+      ],
+      "notes": [
+        "Check the two opening consonants and their pointing."
+      ]
+    },
+    {
+      "id": "p017-r-027",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഒടുവിലത്തെ. കടശിയുള്ള. (",
+        {
+          "syr": "ܐ̄ܚܪܵܝܬܵܐ"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        ") അവസാനം.\n",
+        {
+          "syr": "ܐ̄ܚܪܵܝܬ ܟܠ"
+        },
+        " ഏറ്റവും ഒടുവിലത്തെ.\n",
+        {
+          "syr": "ܒܲܐ̄ܚܪܵܝܬܵܐ"
+        },
+        " പിന്നിട്ടു്. അവസാനത്തിൽ.\n",
+        {
+          "syr": "ܒܝܼܫ ܐ̄ܚܪܵܝܬܵܐ"
+        },
+        " ഏറ്റവും മോശം."
+      ],
+      "notes": [
+        "Check the points and ordering of the three indented Syriac examples."
+      ]
+    },
+    {
+      "id": "p017-r-028",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܪܵܝܵܐܝܼܬ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐ̄ܚܪܵܝܬ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐ̄ܚܪܵܝܲܬ݂"
+        }
+      ],
+      "gloss": [
+        "ഒടുവിൽ; അവസാനത്തിൽ."
+      ],
+      "notes": [
+        "Check the final points on all three variants."
+      ]
+    },
+    {
+      "id": "p017-r-029",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܪܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ",
+          "expanded": "സ്ത്രീലിംഗം"
+        },
+        " അന്ത്യത. അന്ത്യം. ഒടുക്കം. പിമ്പു്."
+      ],
+      "notes": [
+        "Check the Malayalam spelling of the last gloss."
+      ]
+    },
+    {
+      "id": "p017-r-030",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܪܹܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐ̄ܚܪܹܢܹ̈ܐ"
+        },
+        " ",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܐ̄ܚܪܹܢ"
+        },
+        ") (",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐ̄ܚܪܹܢܬܵܐ"
+        },
+        ") അന്യൻ. വേറൊരുത്തൻ. വേർ വിട്ടവൻ; ",
+        {
+          "syr": "ܒܲܩܠܝܼܠ ܐ̄ܚܪܹܢ"
+        },
+        " അല്പം കഴിഞ്ഞു്. ",
+        {
+          "syr": "ܐ̄ܚܪܹܢܵܐ ܘܲܐ̄ܚܪܹܢܵܐ"
+        },
+        " കൂടം. ",
+        {
+          "syr": "ܒܲܙܢܵܐ ܐ̄ܚܪܹܢܵܐ ܘܲܐ̄ܚܪܹܢܵܐ"
+        },
+        " വളരെ വ്യത്യാസപ്പെട്ട വിധം."
+      ],
+      "notes": [
+        "Check the plural and feminine pointing and the two Syriac examples at the top of printed page 16. Verify the short Malayalam gloss before the last example."
+      ],
+      "continuation": "p018-left.xml#left"
+    }
+  ]
+}

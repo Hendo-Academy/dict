@@ -1,0 +1,953 @@
+{
+  "schema": 1,
+  "id": "p023-right",
+  "number": 27,
+  "pdf_page": 23,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p023-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܲܢܩܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആവശ്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܲܢܩܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " മറപ്പുര, കക്കൂസ്സു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܲܢܩܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ആവശ്യമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܐܢܲܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܢܲܣ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܢܸܐܢܘܿܣ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܢܲܣ"
+        },
+        ") ഞെരുക്കി, നിർബ്ബന്ധിച്ചു. ",
+        {
+          "syr": "ܐܲܠܲܨ"
+        },
+        ". ",
+        {
+          "syr": "ܥܲܛܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the order and points of the four verb forms and the final synonym."
+      ]
+    },
+    {
+      "id": "p023-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܢܲܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ",
+        {
+          "syr": "ܐܸܬܐܲܢܲܣ ܠܹܗ"
+        },
+        " (അകർ. ",
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        ") അവന്നു ദുഃഖമായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܘܿܣܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "syr": "ܐܲܢܘܿܣܝܼܬܵܐ"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        ") (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܢܘܿܣܝܵܐܣ"
+        },
+        ") ദുഃഖം, ഞെരുക്കം. ആധി, മനോവ്യഥ, വീർമ്മിട്ടം."
+      ],
+      "notes": [
+        "Verify the points on the plural and the final Malayalam spelling."
+      ]
+    },
+    {
+      "id": "p023-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܦܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " നരച്ചിൽ, ഒരുപക്ഷി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܦܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܦܹ̈ܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܦܲܝܢ"
+        },
+        ") മൂക്കു, നാസാരന്ധ്രം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܐܢܲܩ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܢܲܩ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " നെടുവീർപ്പിട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܢܲܩ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܲܩܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നെടുവീർപ്പു്, പീഡ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܵܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആധി, നെടുവീർപ്പു്, ദീർഘശ്വാസം വിടുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܩܘܿܩܠܝܼܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܢܩܘܿܩܠܝܼܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ചാക്രികലേഖനം, വേദപുസ്തകം, ഗാനവൃത്തം. Encyclical."
+      ],
+      "notes": [
+        "Check both headword vowel patterns."
+      ]
+    },
+    {
+      "id": "p023-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܩܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " നങ്കൂരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܩܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܝܩܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܢܩܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ബട്ടൻ ദ്വാരം."
+      ],
+      "notes": [
+        "Check the first two variants and the spacing in the gloss."
+      ]
+    },
+    {
+      "id": "p023-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܢܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ദ്വിലി.",
+          "expanded": "ദ്വിലിംഗം:"
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐ̄ܢܵܫܝܼܢ"
+        },
+        ". ",
+        {
+          "syr": "ܐ̄ܢܵܫܹ̈ܐ"
+        },
+        ") മനുഷ്യൻ. ഗ. ",
+        {
+          "printed": "ന.",
+          "expanded": "നാമം."
+        },
+        " മനുഷ്യർ, ചാർച്ചക്കാർ, പൗരന്മാർ, കുടുംബം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܢܵܫ"
+        }
+      ],
+      "gloss": [
+        "(ദ്വിലി) യാതൊരുത്തൻ. യാതൊരുത്തി. ",
+        {
+          "syr": "ܐܲܢ̄ܬܬܵܐ ܐ̄ܢܵܫ"
+        },
+        " ഒരു ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐ̄ܢܵܫ ܐ̄ܢܵܫ"
+        },
+        " ഓരോരുത്തൻ. ",
+        {
+          "syr": "ܟܠܢܵܫ"
+        },
+        " ഓരോരുത്തരും, ഓരോരുത്തരായി എല്ലാവരും. ",
+        {
+          "syr": "ܐ̄ܢܵܫܹ̈ܐ ܠܸܒܵܐ"
+        },
+        " ജ്ഞാനികൾ."
+      ],
+      "notes": [
+        "Check the final Syriac expression."
+      ]
+    },
+    {
+      "id": "p023-r-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܢܵܫܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാനുഷികം, മനുഷ്യവർഗ്ഗം, പൗരന്മാർ, പട്ടണവാസികൾ, വീട്ടുകാർ, സംബന്ധികൾ."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p023-r-019",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܢܵܫܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കുഞ്ഞു മനുഷ്യൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-020",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܢܵܫܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാനുഷിക. മനുഷ്യനടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-021",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܢܵܫܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "മനുഷ്യമുറയ്ക്കു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-022",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢ̄ܬ݁"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "syr": "ܐܲܢ̄ܬ݁ܝ"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        ") നീ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-023",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢ̄ܬ݁ܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " (",
+        {
+          "syr": "ܐܲܢ̄ܬܹܝܢ"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        ") നിങ്ങൾ. ",
+        {
+          "syr": "ܡܲܠܟܵܐ ܐܲܢ̄ܬ݁"
+        },
+        " നീ രാജാവാകുന്നു. (ഇങ്ങനെ പ്രതിനാമങ്ങൾ ക്രിയായായും ഉപയോഗമുണ്ടു്.)"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-024",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢ̄ܬܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܢܸܫܹ̈ܐ"
+        },
+        ") ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " നാരി. ഭാര്യ. ",
+        {
+          "syr": "ܐܲܢ̄ܬܬܘܿܢܝܼܬܵܐ"
+        },
+        " ചെറിയ ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-025",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܫܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്ത്രീക്കടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-026",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢ̄ܬܬܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്ത്രീത്വമുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-027",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܬܘܿܡܘܿܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദ്വിമുഖന്യായം."
+      ],
+      "notes": [
+        "Check the medial vowels."
+      ]
+    },
+    {
+      "id": "p023-r-028",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܐܣܸܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܣܝܼ"
+        }
+      ],
+      "gloss": [
+        "(ധാതു. ",
+        {
+          "syr": "ܐܣܐ"
+        },
+        ") സുഖമാക്കി. ഭേദപ്പെടുത്തി. കേടുതീർത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-029",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܣܝܼ"
+        }
+      ],
+      "gloss": [
+        "സുഖം പ്രാപിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-030",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܣܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്വസ്ഥാനമാക്കൽ. ഔഷധം."
+      ],
+      "notes": [
+        "Check the first Malayalam word."
+      ]
+    },
+    {
+      "id": "p023-r-031",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܣܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܵܣܵܘܵܬ݂ܵܐ"
+        },
+        ") വൈദ്യൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-032",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܣܝܵܬ݂ܵܐ ܐܲܣܵܘܵܬ݂ܵܐ"
+        },
+        ") സൗഖ്യമാക്കൽ, ഔഷധം. സൗഖ്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-033",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܣܝܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഔഷധത്തിന്നടുത്ത. വൈദ്യനടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-034",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܲܐܣܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "സുഖപ്പെടുത്തുന്നവൻ. വൈദ്യൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-035",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܲܐܣܝܵܢܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܲܐܣܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൗഖ്യമാക്കൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p023-r-036",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܣܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കൊഴുത്ത വൃക്ഷം. – ",
+        {
+          "syr": "ܐܵܣܬܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܦܘܪܲܬ݂ ܐܵܣܵܐ"
+        },
+        " അഗ്രചർമ്മം."
+      ],
+      "notes": [
+        "Check the two Syriac examples."
+      ]
+    },
+    {
+      "id": "p023-r-037",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܛܪܲܛܝܼܘܿܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܣܛܪܲܛܝܼܘܿܬ̈ܵܐ"
+        },
+        ") കരിശുയുദ്ധത്തിന്നേർപ്പെട്ടിരുന്നവരുടെ കൂട്ടം."
+      ],
+      "notes": [
+        "Verify the final syllables and the Malayalam compound at the line break."
+      ]
+    },
+    {
+      "id": "p023-r-038",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܵܠܘܿܣܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " അത്താഴം. സാക്ഷാ."
+      ],
+      "notes": [
+        "Check the consonant before waw."
+      ]
+    },
+    {
+      "id": "p023-r-039",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܣܵܪܹ̈ܐ"
+        },
+        ") തലയിണ. ",
+        {
+          "syr": "ܩܪܸܒ݂"
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        " ",
+        {
+          "syr": "ܠܐܸܣܵܪܹܗ"
+        },
+        " മരണമടുത്തു."
+      ],
+      "notes": [
+        "Read the middle word of the Syriac expression and verify the points."
+      ]
+    },
+    {
+      "id": "p023-r-040",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܐܣܲܛ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܣܲܛ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ധാ.",
+          "expanded": "ധാതു:"
+        },
+        " ",
+        {
+          "syr": "ܐܣܛ"
+        },
+        ") ദുർവ്യയം ചെയ്തു. വശീകരിച്ചു. തെറിച്ചു്."
+      ],
+      "notes": [
+        "Check if the gloss continues onto printed page 28."
+      ]
+    }
+  ]
+}

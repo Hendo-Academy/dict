@@ -1,0 +1,915 @@
+{
+  "schema": 1,
+  "id": "p025-right",
+  "number": 31,
+  "pdf_page": 25,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p025-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܝܼܪܹ̈ܐ ܡܲܝ̈ܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആയുധപാണികൾ."
+      ],
+      "notes": [
+        "Check the spelling of the second word."
+      ]
+    },
+    {
+      "id": "p025-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "കെട്ടു്. ചങ്ങല. വിലങ്ങു്. വിലങ്ങിടൽ. കടമ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܣܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "കെട്ടുന്നവൻ. സമുച്ചയപദം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܘܿܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബന്ധനം. വിലങ്ങിടൽ. കടമ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബന്ധിതൻ. (ആയുധ) ധാരി. ",
+        {
+          "syr": "ܒܹܝܬ݂ ܐܲܣܝܼܪܹ̈ܐ"
+        },
+        " ",
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " കാരാഗൃഹം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܝܼܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബന്ധനം. അടിമസ്ഥാനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܵܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܲܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബന്ധനം. കെട്ടു്. നേർച്ച. കടമ. രാശിചക്രം. ദശവത്സരം. ഒരു ചെറുനാണയം. കാശു്. പ്രായശ്ചിത്തം. കൂട്ടുകെട്ടു്. ദുരാലോചന. (വ്യാ) അവ്യയം. സമുച്ചയപദം. ",
+        {
+          "syr": "ܐܸܣܲܪ ܟܸܬܵܪܵܐ"
+        },
+        " തോൽവസ്ത്രം. വേദശാസ്താ."
+      ],
+      "notes": [
+        "Check the last Syriac example and the final Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p025-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܹܐܣܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബന്ധനം. ",
+        {
+          "syr": "ܡܹܐܣܲܪ ܚܲܨܵܐ"
+        },
+        " അരക്കെട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܹܐܣܲܪܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܲܐܣܲܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കെട്ടു്. കൂട്ടം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܣܹ̈ܐ"
+        },
+        ") മതിൽ. ചുമരു്. ",
+        {
+          "syr": "ܫܲܬܸܐܣܹ̈ܐ"
+        },
+        ". ",
+        {
+          "syr": "ܫܲܬܸܐܣܬܵܐ"
+        },
+        " അടിസ്ഥാനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܬܘܿܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിളർപ്പു്. വാക്കുകളുടെ ഉല്പത്തി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܬܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ഒരു നാണയം. ഉദ്ദേശം പത്തണ വിലപിടിക്കുന്ന ഒരു നാണയം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܬܲܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ധ്രുവനാടു്. ധ്രുവമുനയോടു ചേർന്ന നാടു്. ഉത്തരപ്രദേശം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܬܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പിടി. കൈപിടി."
+      ],
+      "notes": [
+        "Verify the consonant before the last vowel."
+      ]
+    },
+    {
+      "id": "p025-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܬܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " മരംകൊണ്ടുള്ള പൊള്ളരൂപം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܥܝܼܦܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܥܸܦ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " ",
+        {
+          "syr": "ܥܲܦ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܥܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " ",
+        {
+          "syr": "ܥܝܼܪ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܦ"
+        }
+      ],
+      "gloss": [
+        "ഉം – ഉം, കൂടെയും. ",
+        {
+          "syr": "ܐܵܦܠܵܐ ܡܸܕܸܡ"
+        },
+        " ഒരുത്തൻപോലുമില്ല."
+      ],
+      "notes": [
+        "Verify the inline Syriac. The gloss continues at the top of the right column."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p025-r-019",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܦܸܢ"
+        }
+      ],
+      "gloss": [
+        "അ. (",
+        {
+          "syr": "ܐܵܦ ܐܸܢ"
+        },
+        ") എങ്കിലും. എന്നാലും."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-020",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܹ̈ܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "എ.",
+          "expanded": "ഏകവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܦܲܐܬܵܐ"
+        },
+        ") ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-021",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܦܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܦܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܝܲܦܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ഭ.",
+          "expanded": "ഭാവികാലം:"
+        },
+        " ",
+        {
+          "syr": "ܢܹܐܦܸܐ"
+        },
+        ") അപ്പം ചുട്ടു. പാകംചെയ്തു. (വിധി. ",
+        {
+          "syr": "ܐܲܦܝܼ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܦܝܼ"
+        },
+        ")"
+      ],
+      "notes": [
+        "Check the exact points of the root and its inflections."
+      ]
+    },
+    {
+      "id": "p025-r-022",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܸܦܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി. കർമ്മ.",
+          "expanded": "കർമ്മണിക്രിയ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-023",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܦܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അപ്പം ചുടീൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-024",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܝܲܦܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܦܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "അപ്പം ചുടുന്നവൻ. അപ്പക്കാരൻ. ",
+        {
+          "syr": "ܢܲܚܬܘܿܡܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-025",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പാകം ചെയ്യപ്പെട്ടവൻ. ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܲܦܝܼܬܵܐ"
+        },
+        " അപ്പം."
+      ],
+      "notes": [
+        "Distinguish the two printed variants."
+      ]
+    },
+    {
+      "id": "p025-r-026",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അപ്പം ചുടീൽ. അപ്പക്കാരന്റെ തൊഴിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-027",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܹܐܦܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അപ്പം ചുടീൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-028",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܬܲܦܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܬܲܦܘܵܬ݂ܵܐ"
+        },
+        ") അടുപ്പു്. ചൂള. അപ്പം ചുടുന്ന ഹോമം. അടുക്കള."
+      ],
+      "notes": [
+        "Check the plural and the Malayalam noun before അടുക്കള."
+      ]
+    },
+    {
+      "id": "p025-r-029",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܪܫܬܵܐ ܗ̄ܘ ܕܫܲܥܢܵܐ"
+        },
+        " മുള്ളു്."
+      ],
+      "notes": [
+        "Check the exact wording of the Syriac definition."
+      ]
+    },
+    {
+      "id": "p025-r-030",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܸܕ݂"
+        }
+      ],
+      "gloss": [
+        "നീക്കിക്കളയുക. ",
+        {
+          "syr": "ܦܲܕ݂"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-031",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܲܕܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܦܵܕܲܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ദ്വിലി",
+          "expanded": "ദ്വിലിംഗം"
+        },
+        ") രാജകൊട്ടാരം. അരമന. മാളിക. ",
+        {
+          "syr": "ܣܸܢܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-032",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܘܿܕܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܦܘܿܕܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "എ. ",
+        {
+          "printed": "ന.",
+          "expanded": "നാമം."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " യഹൂദ മേൽപ്പട്ടക്കാരന്റെ അംസവസ്ത്രം. മാർ കവചം. Ephod."
+      ],
+      "notes": [
+        "Verify the variants and the historical spelling of the last gloss."
+      ]
+    },
+    {
+      "id": "p025-r-033",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܘܿܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܦܘܿܕܝܼܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരുതരം വാദ്യക്കരു."
+      ],
+      "notes": [
+        "Check the medial consonants and the printed variants."
+      ]
+    },
+    {
+      "id": "p025-r-034",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܘܿܕܝܼܟܣܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ഉദാഹരണം. പ്രദർശനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-035",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܘܿܕܝܼܩܛܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " പ്രദർശനപരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-036",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܘܿܕܝܼܩܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܦܘܿܕܝܼܩܵܢܘܿ"
+        },
+        ") അഞ്ചാം പട്ടക്കാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-037",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܘܿܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "കുപ്പി. ചെറിയ കുപ്പി. കൂത്തു്."
+      ],
+      "notes": [
+        "Check the third Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p025-r-038",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܘܿܠܘܿܓܝܼܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രതിവാദം. ഏറ്റുപറച്ചിൽ. ന്യായം പറച്ചിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-039",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܘܿܠܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "ഒരു വിഗ്രഹം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-040",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܘܿܣܛܘܿܠܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "പ്രേഷിതൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-041",
+      "row": 23,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܘܿܣܛܘܿܠܝܼܩܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "ശ്ലൈഹികം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p025-r-042",
+      "row": 24,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܵܣܛܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "നീരു്. വീക്കം."
+      ],
+      "notes": []
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "schema": 1,
+  "id": "p030-left",
+  "number": 40,
+  "pdf_page": 30,
+  "spread_side": "left",
+  "content": [
+    {
+      "letter": "ܒ"
+    },
+    {
+      "column": "left"
+    },
+    {
+      "id": "p030-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒ"
+        }
+      ],
+      "gloss": [
+        "സുറിയാനി അക്ഷരമാലയിലെ രണ്ടാമത്തെ അക്ഷരം; ഓഷ്ഠ്യങ്ങളിലൊന്നു്; ",
+        {
+          "syr": "ܦ"
+        },
+        " യെക്കാൾ മൃദുവായി ഓഷ്ഠത്തിൽനിന്നു പുറപ്പെടുന്നു; ക്രൂരമൃദോച്ചാരണങ്ങളുള്ള അക്ഷരങ്ങളിൽ ഒന്നു്; മൃദോച്ചാരണത്തിൽ ",
+        {
+          "gap": "untranscribed"
+        },
+        " നു തുല്യപ്പെടുന്നു; മൃദോച്ചാരണചിഹ്നം അടിയിൽ ഒരു ചെറിയ പുള്ളി. ",
+        {
+          "printed": "ദൃ:",
+          "expanded": "ദൃഷ്ടാന്തം:"
+        },
+        " ",
+        {
+          "syr": "ܒܥܸܠܕܵܒ݂ܵܒ݂ܵܐ"
+        },
+        ". ക്രൂരോച്ചാരണത്തിനു മീതെ ഒരു ചെറിയ പുള്ളി. വിഭക്ത്യക്ഷരങ്ങളിലൊന്നു്. ",
+        {
+          "printed": "ദൃ:",
+          "expanded": "ദൃഷ്ടാന്തം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܪܢܵܫܵܐ"
+        },
+        " – സ്ഥലം; സമയം; കാരണം; മദ്ധ്യസ്ഥത; സഹിതത്വം; ഇളക്കം; സാധനം; വിധം; സ്ഥിതി; വില; പുണ്യം എന്നിവയെ കാണിക്കുന്നതിനായി ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " വിഭക്തി ഉപയോഗിക്കുന്നു. ",
+        {
+          "syr": "ܒܪܝܼܟ݂ܬ݂ ܒܢܸܫܹ̈ܐ"
+        },
+        " ഏറ്റവും അനുഗ്രഹീത. ",
+        {
+          "syr": "ܒܲܫܡܵܐ ܕ"
+        },
+        " പേരിൽ മാത്രം. ",
+        {
+          "syr": "ܥܪܲܩ ܒܢܲܦܫܹܗ"
+        },
+        " ജീവരക്ഷക്കായി ഓടി. അക്കത്തിൽ ",
+        {
+          "syr": "ܒ"
+        },
+        " 2; ",
+        {
+          "syr": "ܕܒ"
+        },
+        " രണ്ടാമത്തേതു്. ഇതിനെ രണ്ടായിരം, ഇരുപതിനായിരം എന്നൊക്കെ ആക്കുവാൻ രേഖകൾ ഇടുന്ന വിധം ",
+        {
+          "syr": "ܐ"
+        },
+        " ൽ നോക്കുക."
+      ],
+      "notes": [
+        "Read the printed phonetic symbol before നു. It resembles വം. Check the vowel points of the Syriac examples."
+      ]
+    },
+    {
+      "id": "p030-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܐܲܒܲܪܝܼܢ"
+        }
+      ],
+      "gloss": [
+        "പോലെ. തുടർച്ചയായി."
+      ],
+      "notes": [
+        "Verify the last consonants and vowel marks."
+      ]
+    },
+    {
+      "id": "p030-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܐܪܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " അനം. അഹോ! വിസ്മയം!"
+      ],
+      "notes": [
+        "Check the headword and the abbreviation after the language label."
+      ]
+    },
+    {
+      "id": "p030-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܐܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വെളുത്ത. മുള്ളു്. ഒരു മുൾച്ചെടി. ചക്കിൻകണ. ഒരളവു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p030-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܐܘ"
+        }
+      ],
+      "gloss": [
+        {
+          "syr": "ܦܲܪܚܬܵܐ ܠܹܠܵܝܬܵܐ"
+        },
+        " മൂങ്ങാ. നത്തു്."
+      ],
+      "notes": [
+        "Check the spelling of the headword and the compound."
+      ]
+    },
+    {
+      "id": "p030-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܐܛܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " മുൾച്ചെടി. ",
+        {
+          "syr": "ܩܲܝܵܐ"
+        },
+        " ഒരളവു്. ",
+        {
+          "syr": "ܡܲܬܪܵܝܵܐ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": [
+        "Verify the two Syriac forms after the headword."
+      ]
+    },
+    {
+      "id": "p030-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܟܣܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܐܟܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "മഷിക്കുപ്പി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p030-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܝܡܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܐܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "സിംഹാസനം."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p030-l-009",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܐܢܵܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കുളിക്കുന്നതിന്നു (ചൂടു്) വെള്ളം ഇടുന്ന സ്ഥലം."
+      ],
+      "notes": [
+        "Verify the first medial consonant of the Syriac loan."
+      ]
+    },
+    {
+      "id": "p030-l-010",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܣܝܼܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܵܐܣܝܼܣ"
+        }
+      ],
+      "gloss": [
+        "ചുവടു്. മൂട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p030-l-011",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܐܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܹܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "(ക. എ. അ.) കിണറു്. കൂപം. വാപി."
+      ],
+      "notes": [
+        "Check the points and the three abbreviated labels."
+      ]
+    },
+    {
+      "id": "p030-l-012",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܐܪܘܿܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉപ്പുകല്ലു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p030-l-013",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܝܼܪܘܿܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܐܪܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "മിത്രം. പട്ടുവസ്ത്രം. കാഴ്ച."
+      ],
+      "notes": [
+        "Check the medial vowels of both forms."
+      ]
+    },
+    {
+      "id": "p030-l-014",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܐܝܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܦܲܩܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܸܐܪ"
+        },
+        ") ഭ്രാന്തൻ. കോപിഷ്ഠൻ. തിരസ്കൃതൻ. ഫലശൂന്യൻ. ",
+        {
+          "printed": "ധാ.",
+          "expanded": "ധാതു:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܪ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": [
+        "Verify equivalent forms and notes in parentheses."
+      ]
+    },
+    {
+      "id": "p030-l-015",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܐܪܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ഉടനെ. ഇപ്പോൾ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p030-l-016",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒ݂ܐܲܫ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܐܸܫ"
+        }
+      ],
+      "gloss": [
+        "ഇഷ്ടുകേടായി. മോശമായി. ദുഷ്ടനായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p030-l-017",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܸܐܸܫ"
+        }
+      ],
+      "gloss": [
+        "ശ: കർമ്മ: ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p030-l-018",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܐܸܫ"
+        }
+      ],
+      "gloss": [
+        "തിന്മചെയ്തു. ദ്രോഹിച്ചു. ഉപദ്രവിച്ചു. പീഡിപ്പിച്ചു. ദുഷ്ടനായി."
+      ],
+      "notes": [
+        "Distinguish the points of the two printed variants."
+      ]
+    },
+    {
+      "id": "p030-l-019",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܐܫܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " തിന്മ. ആപത്തു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p030-l-020",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܝܼܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "തണ്യവൻ. ദുഷ്ടൻ. നീചൻ. അശുഭൻ. മോശമായവൻ. കഠിനദുഃഖിതൻ. ഖിന്നൻ. പിശാചു്. സാത്താൻ. ",
+        {
+          "syr": "ܒܝܼܫ ܒܝܼܫ"
+        },
+        " ഏറ്റവും മോശമായിട്ടു്. തണ്യമായിട്ടു്. ",
+        {
+          "syr": "ܒܝܼܫ ܓܲܕܵܐ"
+        },
+        " ദുർഭഗൻ."
+      ],
+      "notes": [
+        "Verify the two initial spellings and the exact first Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p030-l-021",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܝܼܫܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "തിന്മ. ദുർഭഗത. ദുഷ്ടത. പാപം. ദ്രോഹം. ഉപദ്രവം. ശിക്ഷ. സങ്കടം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p030-l-022",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܝܼܫܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "തിന്മയായിട്ടു്. മോശമായിട്ടു്. നീചമായിട്ടു്."
+      ],
+      "notes": []
+    }
+  ]
+}

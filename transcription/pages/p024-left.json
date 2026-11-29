@@ -1,0 +1,936 @@
+{
+  "schema": 1,
+  "id": "p024-left",
+  "number": 28,
+  "pdf_page": 24,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p024-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܣܲܛ"
+        }
+      ],
+      "gloss": [
+        "തെറ്റി, വഴിതെറ്റി, അമിതമായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܘܿܛܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܣܘܿܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܲܣܘܿܛܬܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܣܘܿܛܵܝܵܐ"
+        },
+        ") ധൂർത്തൻ. ധൂളിമാൻ, ഭക്ഷണപ്രിയൻ. ",
+        {
+          "syr": "ܐܲܣܘܿܛܵܐܝܼܬ݂"
+        },
+        " അമിതമായി. ",
+        {
+          "syr": "ܦܲܪܨܵܢܵܐܝܼܬ݂"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the feminine variants and the points of the last Syriac adverb."
+      ]
+    },
+    {
+      "id": "p024-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܘܿܛܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "രൂ.",
+          "expanded": "രൂപകാർത്ഥം."
+        },
+        " ",
+        {
+          "syr": "ܐܲܣܘܿܛܵܝܵܐ"
+        },
+        ") ധൂർത്തു്. പന്തമില്ലായ്മ, അമിതത്വം."
+      ],
+      "notes": [
+        "Check the unusual Malayalam spelling and the inline Syriac."
+      ]
+    },
+    {
+      "id": "p024-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܘܿܡܵܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " അശരീരി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܘܿܡܵܛܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി: അശരീരി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പൊടിക്കുന്നവൻ, ഭക്ഷണശേഖരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܒܠܝܼܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܲܒܠܝܼܛ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܲܒܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തൊഴുത്തു്, ലായം."
+      ],
+      "notes": [
+        "Check the end of the first two variants."
+      ]
+    },
+    {
+      "id": "p024-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܒܠܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " ലായക്കാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܒܲܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "അറബി. വളഞ്ഞ വടി."
+      ],
+      "notes": [
+        "Check the medial consonants."
+      ]
+    },
+    {
+      "id": "p024-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܕܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܣܛܲܕܘܵܬ݂ܵܐ"
+        },
+        ") ഒരളവു്, ഒരു നാഴികയുടെ പതിനൊന്നിൽ ഒരംഗം, നൂറ്റിരുപത്താറടി അകലം."
+      ],
+      "notes": [
+        "Verify the printed fraction and distance."
+      ]
+    },
+    {
+      "id": "p024-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܕܝܼܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " യുദ്ധക്കളം, ഓട്ടക്കളം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܕܝܼܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܣܛܲܕܘܵܬ݂ܵܐ"
+        },
+        ") യുദ്ധക്കളം, മല്ലുപിടിക്കുന്നസ്ഥലം. ഓട്ടക്കളം, ഒരളവു്. ",
+        {
+          "syr": "ܐܸܣܛܲܕܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܘܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മണ്ഡപം, പ്രസംഗസ്ഥലം. (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܣܛܘܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܣܛܘܵܬ݂ܵܐ"
+        },
+        ")"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܘܿܩܝܼܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܘܿܐܝܼܩܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܣܛܘܿܩܝܼܘܿ"
+        },
+        ") ",
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " മണ്ഡപത്തിൽ നടന്നുപഠിക്കുന്നവർ. Stoici. സേനോന്റെ പഠനത്തെ അനുസരിച്ചു്, ദേഹാത്മാവു് പാടുപീഡകൾക്കാകട്ടെ സന്തോഷസന്താപങ്ങൾക്കാകട്ടെ കീഴ്പെടുന്നില്ല എന്നു പഠിപ്പിക്കുന്നവർ."
+      ],
+      "notes": [
+        "Check the Syriac plural and the exact wording of the philosophical explanation."
+      ]
+    },
+    {
+      "id": "p024-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܘܿܟ݂ܣܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഭൂതം, മൂലം, അക്ഷരമാല, യാതൊരു ഭാഷയുടെയും അക്ഷരമാല, ശേഷി, പ്രാപ്തി."
+      ],
+      "notes": [
+        "The definition continues at the top of the right column."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p024-l-016",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܛܘܿܟ݂ܣܝܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܘܿܟ݂ܣܝܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܘܿܟ݂ܣܝܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "gap": "untranscribed"
+        },
+        " ഭൗതിക."
+      ],
+      "notes": [
+        "Check the pointing of the three transcribed forms. The right-hand form on the second line remains unclear."
+      ]
+    },
+    {
+      "id": "p024-l-017",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܘܿܡܵܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തീൻവണ്ടി, ആമാശയം."
+      ],
+      "notes": [
+        "Verify the first gloss against the enlarged scan."
+      ]
+    },
+    {
+      "id": "p024-l-018",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തൂണു്, സ്തംഭം, സന്ന്യാസികളുടെ കപ്പേള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-019",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܘܿܢܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܘܿܢܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "തൂണിന്നടുത്ത, തൂണിന്മേൽ പുണ്യവാൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-020",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܘܿܦܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " നെയ്ത്തു തടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-021",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܘܿܦܪܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܣܛܘܿܦܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܣܛܘܿܦܪܵܝܹ̈ܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܣܛܘܿܦܵܪܵܣ"
+        },
+        ") കാലം, സമയം. ",
+        {
+          "syr": "ܙܲܒܢܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܥܸܕܵܢܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the vowel points of the second singular and the two plurals."
+      ]
+    },
+    {
+      "id": "p024-l-022",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܒܪܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܘܿܪܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "കരിത്തു്."
+      ],
+      "notes": [
+        "Check both spellings and the Malayalam reading."
+      ]
+    },
+    {
+      "id": "p024-l-023",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܘܿܪܵܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " മീറാ, ഒരുതരം സുഗന്ധമരം, അതിന്റെ പശ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-024",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܘܿܪܦܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ഗ്രീസിലെ ഒരുതരം അധികാരികൾ."
+      ],
+      "notes": [
+        "Check the headword ending."
+      ]
+    },
+    {
+      "id": "p024-l-025",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܛܝܼܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        " പാദം, നിത്തു്."
+      ],
+      "notes": [
+        "The Malayalam reads നിത്തു്. Read the two Syriac terms in the headword line and the one before പാദം."
+      ]
+    },
+    {
+      "id": "p024-l-026",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " വലിയ ഉറാൽ, നെടിയ അങ്കി, വസ്ത്രം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-027",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܠ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " ",
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        ") ഉടുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-028",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܵܡܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܲܡܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഉരുക്കു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-029",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܵܐܣܝܼܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܵܣܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " കലഹം, സേന. ",
+        {
+          "syr": "ܒܝܼܫܬܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܕܠܘܼܚܝܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܕܓܘܼܫܵܝܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܫܓܘܼܫܵܝܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the vowels of the Syriac equivalents."
+      ]
+    },
+    {
+      "id": "p024-l-030",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܵܣܝܼܢܝܼܛܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܵܣܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " കലഹക്കാരൻ, ഏഷണിക്കാരൻ."
+      ],
+      "notes": [
+        "Check the medial consonants and variant endings."
+      ]
+    },
+    {
+      "id": "p024-l-031",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܦܠܝܼ"
+        },
+        {
+          "type": "variant",
+          "text": "ܓܲܙܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരുതരം കിഴങ്ങു്."
+      ],
+      "notes": [
+        "Check the Syriac reading of the first form."
+      ]
+    },
+    {
+      "id": "p024-l-032",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܩܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മീറാസത്തു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-033",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܪܟ݂ܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܲܪܒܘܿܠܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "syr": "ܐܲܣܛܲܪܒܵܝܵܐ"
+        },
+        " കാരകിൽ."
+      ],
+      "notes": [
+        "Check all three printed forms."
+      ]
+    },
+    {
+      "id": "p024-l-034",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܪܘܿܠܘܿܓܝܼܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ജ്യോതിഷം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-l-035",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܪܘܿܠܘܿܓܝܼܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܛܲܪܘܿܠܘܿܓܝܼܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഗണിതശാസ്ത്രി. ജ്യോത്സ്യൻ."
+      ],
+      "notes": [
+        "Verify the two Syriac endings. The gloss continues on printed page 29."
+      ],
+      "continuation": "p024-right.xml#left"
+    }
+  ]
+}

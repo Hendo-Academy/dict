@@ -1,0 +1,7 @@
+{
+  "dsn": "mysql:host=localhost;dbname=ACCOUNT_dictionary;charset=utf8mb4",
+  "user": "ACCOUNT_dictionary_editor",
+  "password": "DATABASE_PASSWORD",
+  "editors": ["REVIEW_LOGIN"],
+  "approvers": ["OWNER_REVIEW_LOGIN"]
+}

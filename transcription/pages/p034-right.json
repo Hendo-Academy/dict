@@ -1,0 +1,774 @@
+{
+  "schema": 1,
+  "id": "p034-right",
+  "number": 49,
+  "pdf_page": 34,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p034-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܪܸܥܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "മേച്ചിൽസ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܪܲܦܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "തോളുകളുടെ സന്ധിയിൽ മുതുകെല്ലിന്റെ ഒരുഭാഗം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܪܹܨܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചവിട്ടുകല്ലു്."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the points of the headword."
+      ]
+    },
+    {
+      "id": "p034-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܫܵܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൂചി ഘടികാരം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܕܒܹܝܬ݂ ܬܐܘܿܡܵܣ"
+        }
+      ],
+      "gloss": [
+        "(മയിലാപ്പൂർക്കാർ,) നസ്രാണികൾ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܬܵܦܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പാചക സ്ഥലം, അടുക്കള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܬܲܪܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "മണ്ഡപം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܝܢܵܬ݂"
+        }
+      ],
+      "gloss": [
+        "വി. ഇടയ്ക്കു്, കൂടെ, നേരെ, അപ്പോൾ. ",
+        {
+          "syr": "ܕܒܹܝܬ݂"
+        },
+        " മുതലായ, ആദിയായ. ",
+        {
+          "syr": "ܒܹܝܬ݂"
+        },
+        " – ",
+        {
+          "syr": "ܠܒܹܝܬ݂"
+        },
+        ". ",
+        {
+          "syr": "ܒܹܝܬ݂"
+        },
+        " – ",
+        {
+          "syr": "ܒܲܝܢܵܬ݂"
+        },
+        " – ",
+        {
+          "syr": "ܠܒܹܝܬ݂"
+        },
+        " ഉം – ഉം മദ്ധ്യേ."
+      ],
+      "notes": [
+        "Check the construction in both sets of examples."
+      ]
+    },
+    {
+      "id": "p034-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܒܵܬܹ̈ܐ"
+        }
+      ],
+      "gloss": [
+        "വീടുതോറും."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܝܼܬ݂ ܠܚܲܝ"
+        }
+      ],
+      "gloss": [
+        "അർദ്ധപ്രാണൻ."
+      ],
+      "notes": [
+        "Check the exact Syriac expression."
+      ]
+    },
+    {
+      "id": "p034-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܝܼܕܲܝ"
+        }
+      ],
+      "gloss": [
+        "സഹായത്താൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐ̄ܢܵܫ ܠܢܲܦܫܹܗ"
+        }
+      ],
+      "gloss": [
+        "ഓരോരുത്തനും സ്വയം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܓܲܒܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "നെറ്റി."
+      ],
+      "notes": [
+        "Check the second element against the first line of page 48."
+      ]
+    },
+    {
+      "id": "p034-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܒܲܝܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܝܬܝܼ"
+        }
+      ],
+      "gloss": [
+        "വീട്ടിൽ കൈക്കൊണ്ടു, വീട്ടുകാരനാക്കി, തനതാക്കി, യോജിപ്പിച്ചു, പ്രവേശിപ്പിച്ചു, ഇണക്കി."
+      ],
+      "notes": [
+        "Check the first form’s medial letters."
+      ]
+    },
+    {
+      "id": "p034-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܝܬܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ഒന്നിച്ചു, ചേർന്നു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܬܵܝܵܐܝܼܬ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܝܬܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ഭവനത്തിൽ, രഹസ്യമായിട്ടു്, തനിയെ, ഒത്തപോലെ, ചേർന്നവിധത്തിൽ, ചിതമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܬܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വീട്ടിന്നടുത്ത, പരിചയമുള്ള, ബന്ധുത്വമുള്ള, സംബന്ധമുള്ള, സമൻ, പ്രത്യേകിച്ചുള്ള, വീട്ടുകാരൻ, അടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܬܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "രക്തസംബന്ധം, അറിവു്, പരിചയം, ബന്ധുത്വം, ഉഴിയം, ചേർച്ച, സാമ്യം, ഉടമസ്ഥത. ",
+        {
+          "syr": "ܒܲܪ ܒܲܝܬܵܝܘܼܬܵܐ"
+        },
+        " കൂട്ടുകാരൻ, പരിചയമുള്ളവൻ."
+      ],
+      "notes": [
+        "Check the Malayalam between ബന്ധുത്വം and ചേർച്ച."
+      ]
+    },
+    {
+      "id": "p034-r-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܬܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കുടിൽ, ചെറുവീടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-020",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܬܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാഴ്ചസ്ഥത."
+      ],
+      "notes": [
+        "Check the Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p034-r-021",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܝܬܵܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "സംബന്ധക (നാമം)."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-022",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܝܬܵܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " സംബന്ധിത, വിശേഷണ (നാമം)."
+      ],
+      "notes": [],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p034-r-023",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܝܬܵܝܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഐക്യം, അന്യോന്യത, യോഗ്യത."
+      ],
+      "notes": [
+        "The circular stamp crosses the first gloss and the headword."
+      ]
+    },
+    {
+      "id": "p034-r-024",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܘܿܙ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܙ"
+        }
+      ],
+      "gloss": [
+        "(കമ്മത്തിനു സാധാരണം) കവർന്നു, ബലമായി എടുത്തു, തട്ടിപ്പറിച്ചെടുത്തു. നിന്ദിച്ചു. ",
+        {
+          "printed": "ദൃ:",
+          "expanded": "ദൃഷ്ടാന്തം:"
+        },
+        " ",
+        {
+          "syr": "ܫܡܝܼ"
+        },
+        " (",
+        {
+          "syr": "ܒܵܙܹܝܬܘܿܢ"
+        },
+        ") എന്റെ നാമത്തെ നിങ്ങൾ നിന്ദിക്കുന്നു."
+      ],
+      "notes": [
+        "The stamp crosses the quoted example. Check the points and the first letters of the verb against the scan."
+      ]
+    },
+    {
+      "id": "p034-r-025",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܸܙܙ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " ",
+        {
+          "syr": "ܐܸܬܚܛܸܦ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-026",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܸܙ"
+        }
+      ],
+      "gloss": [
+        "ബലാൽക്കാരമായി എടുത്തു, തട്ടിപ്പറിച്ചെടുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-027",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܸܙ"
+        }
+      ],
+      "gloss": [
+        "കൊള്ളചെയ്യിച്ചു, കൊള്ളയിട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-028",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܒܸܙ"
+        }
+      ],
+      "gloss": [
+        "പലപ്രാവശ്യം കവർന്നു, കൊള്ളയിട്ടെടുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-029",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܙܒܲܙ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-030",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܙܘܿܙܵܐ"
+        }
+      ],
+      "gloss": [
+        "കവച്ചക്കാരൻ, പിടിച്ചുപറിക്കാരൻ, കൊള്ളയിടുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-031",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܙܘܿܙܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "കൊള്ളയായിട്ടു്, കവച്ചക്കാരുടെ മുറയ്ക്കു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-032",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܙܘܿܙܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കവച്ച, പിടിച്ചുപറിക്കൽ, കൊള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-033",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܙܘܿܙܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "കൊള്ള, കവച്ച."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-034",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܙܙܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-035",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܝܼܙܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " അപഹരണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-036",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܙܙܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܒܲܙܙܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിടിച്ചുപറിക്കുന്നവൻ, കൊള്ളയിടുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-037",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܙܙܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കവച്ച ചെയ്യപ്പെടത്തക്ക, കവച്ച ചെയ്യപ്പെടുന്ന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-038",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܙܙܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കവച്ച ചെയ്യപ്പെടത്തക്ക സ്ഥിതി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-r-039",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܙܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിളപ്പു്, വിള്ളൽ. ",
+        {
+          "syr": "ܒܸܙܥܵܐ"
+        },
+        " ഒ."
+      ],
+      "notes": [
+        "Check the exact first Malayalam gloss and the points."
+      ]
+    },
+    {
+      "id": "p034-r-040",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܝܼ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܙܵܐ"
+        }
+      ],
+      "gloss": [
+        "(അ: പെ:) പുള്ളു്. ഒരുതരം പരുന്തു്."
+      ],
+      "notes": [
+        "Check the language abbreviation and points."
+      ]
+    },
+    {
+      "id": "p034-r-041",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܵܐ"
+        }
+      ],
+      "gloss": [
+        "(അ) ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മുലക്കണ്ണു്. മൃഗങ്ങളുടെ അകിടു്. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") മലയുടെ കൊടുമുടി. പർവ്വതശിഖരം."
+      ],
+      "notes": []
+    }
+  ]
+}

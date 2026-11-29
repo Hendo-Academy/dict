@@ -1,0 +1,317 @@
+{
+  "schema": 1,
+  "id": "p017-left",
+  "number": 14,
+  "pdf_page": 17,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p017-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬ݂ܬ݂ܚܸܕ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܐܸܬܹܐܚܸܕ"
+        },
+        " ന്നു പകരം.) ചിട്ടി വീണു. പിടിക്കപ്പെട്ടു.\n",
+        {
+          "syr": "ܐܸܬ݂ܬ݂ܚܸܕ ܒܪܸܚܡܬܵܐ"
+        },
+        " സ്നേഹിക്കപ്പെട്ടു. അനുരക്തനായി.\n",
+        {
+          "syr": "ܒܡܸܠܬܹܗ"
+        },
+        " – വിധിക്കപ്പെട്ടു.\n",
+        {
+          "syr": "ܡܸܠܬܹܗ"
+        },
+        " – സംസാരിപ്പാൻ കഴിഞ്ഞില്ല."
+      ],
+      "notes": [
+        "Check the parenthesized variant and the prefixes and points in the examples, and ചിട്ടി against the print."
+      ]
+    },
+    {
+      "id": "p017-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܚܸܕ"
+        }
+      ],
+      "gloss": [
+        "പിടിപ്പിച്ചു. സ്വാധീനപ്പെടുത്തി കൊടുത്തു. ചേർത്തടച്ചു.\n",
+        {
+          "syr": "ܐܲܚܸܕܹܗ ܨܒܘܼܬܵܐ"
+        },
+        " കാര്യം അവനെ ഏല്പ്പിച്ചു.\n",
+        {
+          "syr": "ܡܲܐܚܸܕ ܥܲܝܢܹ̈ܐ"
+        },
+        " കൺകെട്ടുകാരൻ."
+      ],
+      "notes": [
+        "Check the Syriac consonants and points in the example for entrusting a matter."
+      ]
+    },
+    {
+      "id": "p017-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܚܸܕ"
+        }
+      ],
+      "gloss": [
+        "പിടിപ്പിച്ചു. അടച്ചു. മൂടി. പൊതിഞ്ഞുവച്ചു.\n",
+        {
+          "syr": "ܐܵܘܚܸܕ ܣܘܼܛܵܪܵܐ"
+        },
+        " അദ്ദേഹത്തെ മെത്രാനായി വാഴിച്ചു.\n",
+        {
+          "syr": "ܢܘܼܪܵܐ"
+        },
+        " – തീകത്തിച്ചു. ദീനം ഉണ്ടാക്കി. അരിശപ്പെടുത്തി.\n",
+        {
+          "syr": "ܠܹܗ ܒܲܝܬܵܐ"
+        },
+        " – അവന്നു വീടു കൂലിക്കു കൊടുത്തു. ",
+        {
+          "syr": "ܐܵܘܓܲܪ"
+        }
+      ],
+      "notes": [
+        "Check the long Syriac noun in the bishop example and verify the pointing on all examples."
+      ]
+    },
+    {
+      "id": "p017-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܚܵܕܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വാതിലിന്റെറ സാക്ഷ. താഴു്. പൂട്ടു്. ",
+        {
+          "syr": "ܣܘܼܟܵܪܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܡܲܚܠܵܐ"
+        }
+      ],
+      "notes": [
+        "Check the point on the second consonant and both Syriac equivalents."
+      ]
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p017-l-005",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܚܵܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "വാതിൽ. പിടുത്തം. ",
+        {
+          "syr": "ܐܸܚܲܕ ܐܝܼܕܵܐ"
+        },
+        " കൈപിടി. സഹായം. ആദരവു്. അത്താഴപ്പൊത്തു്."
+      ],
+      "notes": [
+        "Check whether the verb of the example is pointed identically to the head verb and the last Malayalam compound."
+      ]
+    },
+    {
+      "id": "p017-l-006",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܚܕܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിടിക്കാറുള്ളശക്തി. ശക്തി. അധികാരം. ഭരണം. വാഴ്ച. കൈവശം. സ്വാധീനത. സംസ്ഥാനം. നാടു്. ദേശം. രാജ്യഭാരം. അധികാരത്തിൽപ്പെട്ട സ്ഥലം. അതിർത്തി."
+      ],
+      "notes": [
+        "Check the exact spelling of പിടിക്കാറുള്ളശക്തി and the final region terms."
+      ]
+    },
+    {
+      "id": "p017-l-007",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܚܕܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܚܘܼܕܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിടിക്കൽ. അടക്കിക്കൊള്ളൽ."
+      ],
+      "notes": [
+        "Verify the placement of the two waw points in both printed forms."
+      ]
+    },
+    {
+      "id": "p017-l-008",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܚܸܕܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܘܼܚܲܕܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കടംകഥ. മറുപൊരൾ. പ്രഹേളിക."
+      ],
+      "notes": [
+        "Verify the two variants against the scan, especially the medial dalath points."
+      ]
+    },
+    {
+      "id": "p017-l-009",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܚܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിടിക്കുന്ന, അടയ്ക്കുന്ന, അടക്കുന്ന, ഓർക്കുന്ന, കൈവശപ്പെടുത്തുന്ന, സ്വാധീനമുള്ള, ഭരിക്കുന്ന – വൻ. മൺപാത്രം. ഭരണി. പാത്രം.\n",
+        {
+          "syr": "ܣܲܡ ܐܵܚܘܿܕܵܐ"
+        },
+        " വിഷമുള്ള ഔഷധം. കൊടിയമരുന്നു്.\n",
+        {
+          "gap": "untranscribed"
+        },
+        " സമുച്ചയപദം. കൂടി യോജിപ്പിക്കുന്ന പദം."
+      ],
+      "notes": [
+        "Check the headword points and the first compound. Read the Syriac before സമുച്ചയപദം."
+      ]
+    },
+    {
+      "id": "p017-l-010",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܚܝܼܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "അടയ്ക്കപ്പെട്ടു. അടക്കപ്പെട്ടു. പിടിക്കുന്ന, അടയ്ക്കുന്ന – വൻ.\n",
+        {
+          "syr": "ܐܲܚܝܼܕ ܚܸܘܝܵܐ"
+        },
+        " (പാമ്പിനെ പിടിക്കുന്നവൻ) മന്ത്രവാദി.\n",
+        {
+          "syr": "ܟܠ"
+        },
+        " – (സർവ്വത്തെയും അടക്കിക്കൊള്ളുന്നവൻ)ദൈവം.\n",
+        {
+          "syr": "ܬܚܘܼܡܵܐ"
+        },
+        " – (അതിർത്തിയെ അടക്കിക്കൊള്ളുന്നവൻ.) അന്തമില്ലാത്തവസ്തു – ദൈവം.\n",
+        {
+          "syr": "ܕܕܘܼܟܬܵܐ"
+        },
+        " – പ്രതിനിധി. പ്രതിപുരുഷൻ.\n",
+        {
+          "syr": "ܐܲܚܝܼܕܲܬ ܪܲܚܡܵܐ"
+        },
+        " മച്ചി. വന്ധ്യാ."
+      ],
+      "notes": [
+        "Check the Syriac particles, points and printed order in all five examples."
+      ]
+    },
+    {
+      "id": "p017-l-011",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܚܝܼܕܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രഭു. അധികാരി. ",
+        {
+          "syr": "ܐܵܚܘܿܕܵܐ"
+        }
+      ],
+      "notes": [
+        "Check medial points of both Syriac forms."
+      ]
+    },
+    {
+      "id": "p017-l-012",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܚܝܼܕܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിടുത്തം. കരസ്ഥമാക്കൽ. അടക്കൽ. അടയ്ക്കൽ. സാരാർത്ഥം."
+      ],
+      "notes": [
+        "The last Malayalam word continues on the next printed page. Check the headword pointing."
+      ],
+      "continuation": "p017-right.xml#left"
+    }
+  ]
+}

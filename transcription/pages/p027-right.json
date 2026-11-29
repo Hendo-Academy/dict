@@ -1,0 +1,820 @@
+{
+  "schema": 1,
+  "id": "p027-right",
+  "number": 35,
+  "pdf_page": 27,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p027-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܚܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വഴി, പാഥ, പന്ഥാവു്. കടന്നുപോകുന്ന, നടന്നുപോകുന്ന. ",
+        {
+          "syr": "ܒܹܝܬ݂ ܐܲܪܚܵܐ"
+        },
+        " അതിഥിസ്ഥലം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܚܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രയാണം, ദേശസഞ്ചാരം, അതിഥിസൽക്കാരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܪܲܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " പുണ്യം, സുകൃതം, സൽഗുണം. ",
+        {
+          "syr": "ܡܝܲܬܪܘܼܬܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the exact Greek loan and the Syriac synonym."
+      ]
+    },
+    {
+      "id": "p027-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܲܛܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܪܲܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " നല്ല, സുകൃതമുള്ള. ",
+        {
+          "syr": "ܡܝܲܬܪܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܛܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുണ്യാഭ്യാസം, പുണ്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܛܲܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " പതിമ്മുന്ന പാറ."
+      ],
+      "notes": [
+        "Verify the middle consonants and the Malayalam first gloss."
+      ]
+    },
+    {
+      "id": "p027-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܛܝܼܩܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܛܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܪܛܝܼܩܘܿ"
+        },
+        ") പതിതൻ, പാഷണ്ഡി, ഇടത്തുട്ടുകാരൻ."
+      ],
+      "notes": [
+        "Check the exact historical spelling of the final gloss and vowel marks."
+      ]
+    },
+    {
+      "id": "p027-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܛܝܼܩܵܝܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܛܝܼܩܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പതിതത്വം, പാഷണ്ഡത, ഇടത്തുട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܛܘܿܩܘܿܦܵܐ"
+        }
+      ],
+      "gloss": [
+        "അപ്പക്കാരൻ, അപ്പം ചുടുന്നവൻ. ",
+        {
+          "syr": "ܢܲܚܬܘܿܡܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܦܵܝܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܛܵܪܝܼܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " തൊണ്ട, തൊണ്ടവീക്കം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܪ̈ܝܵܘܵܬ݂ܵܐ"
+        },
+        ") സിംഹം, മത്തു്, പെരികാലു്, കുഷ്ഠം. ",
+        {
+          "syr": "ܐܲܪܝܵܐ ܕܢܲܗܪܵܐ"
+        },
+        " സൂര്യപ്രകാശത്തെ അനുസരിച്ചു് വർണ്ണഭേദം വരുന്ന ഒരു ചെടി."
+      ],
+      "notes": [
+        "Check the second Malayalam gloss and the Syriac plant name."
+      ]
+    },
+    {
+      "id": "p027-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܪ̈ܝܵܘܵܬ݂ܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܪܝܘܼܬ̈ܵܬ݂ܵܐ"
+        },
+        ") പെൺസിംഹം."
+      ],
+      "notes": [
+        "Verify the two plural forms."
+      ]
+    },
+    {
+      "id": "p027-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "സിംഹത്തിന്നടുത്ത, സിംഹത്തെ സംബന്ധിച്ച."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കുഷ്ഠരോഗി, പെരികാലൻ. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") ഈയംകൊണ്ടുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കുഷ്ഠം, പെരികാലു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "അരിയുസിന്റെ മതാനുസാരി, വെളുത്തീയം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അരിയുസിന്റെ പാഷണ്ഡമതം."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p027-r-018",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܼܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " കുജൻ, ചൊവ്വാ, ചോപ്പു, ഇരുമ്പു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-019",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܼܬܡܵܛܝܼܩܝܼ"
+        }
+      ],
+      "gloss": [
+        "സംഖ്യാവിദ്യ, കണക്കു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-020",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܹܐܪܲܟ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܝܲܪܲܟ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܲܟ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി:",
+          "expanded": "ക്രിയ:"
+        },
+        " അ: ദീർഘിച്ചു, നീണ്ടു നെടിയതായി."
+      ],
+      "notes": [
+        "Check the distinguishing points and the order of the three forms."
+      ]
+    },
+    {
+      "id": "p027-r-021",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܸܟ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " മയമുള്ളതായി, ആറി."
+      ],
+      "notes": [
+        "Check the headword vowels and the final Malayalam word."
+      ]
+    },
+    {
+      "id": "p027-r-022",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܪܸܟ݂"
+        }
+      ],
+      "gloss": [
+        "നീട്ടി, ദീർഘിപ്പിച്ചു, താമസംവരുത്തി, മനോഗുണം തുടങ്ങിയവ ധാരാളമായി കൊടുത്തു, വിരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-023",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܪܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "നീളം, ദൈർഘ്യം, വിസ്തീർണ്ണം. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") യോഗ്യത, മഹത്വം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-024",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܪܟ݂ܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "നെടുനീളത്തിലുള്ള, നീണ്ട."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-025",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܼܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "നീളമുള്ള, ധാരാളമുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-026",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܼܟ݂ܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "നീളത്തിൽ, ദീർഘമായിട്ടു്. വിസ്തീർണ്ണമായിട്ടു്, ധാരാളമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-027",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܐܲܪܝܼܟ݂ܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ധാരാളമായി, നീണ്ടു്."
+      ],
+      "notes": [
+        "Verify the vowel points."
+      ]
+    },
+    {
+      "id": "p027-r-028",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܝܼܟ݂ܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നീളം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-029",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܟܝܼ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܟܲܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ആരംഭം. ",
+        {
+          "syr": "ܫܘܼܪܵܝܵܐ"
+        },
+        " നായകത്വം. ",
+        {
+          "syr": "ܪܹܫܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܫܘܼܠܛܵܢܵܐ"
+        },
+        ". (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܪܟܘܿܣ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܪܟܵܣ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܪܟܵܐܣ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܪܟܹ̈ܐ"
+        },
+        ")"
+      ],
+      "notes": [
+        "Check the pointing and order of the plural forms."
+      ]
+    },
+    {
+      "id": "p027-r-030",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܒܹܝܬ݂ ܐܲܪܟܵܐ"
+        },
+        " റിക്കാർട്ടുമുറി, പുസ്തകശാല."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-031",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "റിക്കാർട്ടുകീപ്പർ. പുസ്തകശാലക്കാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-032",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " പ്രഭു, അധിപതി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-033",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܘܿܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രഭുവിന്നടുത്ത, പ്രധാന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-034",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܘܿܢܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " പ്രഭു, പ്രധാനി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-035",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܘܿܢܝܼܣܛܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܟܘܿܢܝܼܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ചെറിയ പ്രഭു, ചെറിയ അധിപതി."
+      ],
+      "notes": [
+        "Check both variant endings."
+      ]
+    },
+    {
+      "id": "p027-r-036",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " മാലാഖാമാരുടെ ഒരു ഗണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p027-r-037",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܝܼܕܝܼܩܘܿܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܟܝܼܕܝܼܩܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " അർക്കദിയാക്കോൻ, ഒരു വൈദികസ്ഥാനം. ",
+        {
+          "syr": "ܪܹܫ ܡܫܲܡܫܵܢܹ̈ܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the consonants and pointing of both loan forms and the historical Malayalam spelling."
+      ]
+    }
+  ]
+}

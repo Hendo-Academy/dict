@@ -1,0 +1,717 @@
+{
+  "schema": 1,
+  "id": "p041-left",
+  "number": 62,
+  "pdf_page": 41,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p041-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܥܪܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ: കം:",
+          "expanded": "ശബ്ദകർമ്മണി:"
+        },
+        " മൃഗതുല്യമായി. ക്രൂരതയുള്ളതായി. കോപിച്ചു. ഇണക്കമില്ലാത്തതായി. അരിശത്താൽ അഥവാ കാമത്താൽ എരിഞ്ഞു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܥܪܵܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "മൃഗസ്വഭാവമുള്ള. ക്രൂര. കോപവെറിയുള്ള. മദമുള്ള. നാശികര. ഹിംസ്രസ്വഭാവമുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܥܪܵܪܵܝܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ക്രൂരതയോടെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܥܪܵܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ക്രൂരത. മൂർഖത. മൃഗസ്വഭാവം. ദുസ്സ്വഭാവം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܥܲܬ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܥܸܬ݂"
+        }
+      ],
+      "gloss": [
+        "പേടിച്ചു. ഭയപ്പെട്ടു. ഭ്രമിച്ചു. ",
+        {
+          "syr": "ܕܚܸܠ"
+        },
+        ". ",
+        {
+          "syr": "ܕܗܸܫ"
+        },
+        ". ",
+        {
+          "syr": "ܣܲܒܲܪ"
+        },
+        ". സ: ഭയപ്പെടുത്തി. ഭ്രമിപ്പിച്ചു."
+      ],
+      "notes": [
+        "Check the three Syriac equivalents."
+      ]
+    },
+    {
+      "id": "p041-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܥܸܬ݂"
+        }
+      ],
+      "gloss": [
+        "ഭയപ്പെടുത്തി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܥܵܬ݂ܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭീതി. ഭയം. ഞെട്ടക്കം. ഭ്രമം. ശിക്ഷ. ചവിട്ടു്, മെതി. ഇടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܥܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭയപ്പെടുത്തൽ. ഭയം. ഞെട്ടക്കം. ശിക്ഷ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܥܲܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " മുട്ട. ",
+        {
+          "syr": "ܒܲܝܥܬܵܐ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܨܹܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܨܵܐ"
+        }
+      ],
+      "gloss": [
+        "അന്വേഷിച്ചു. പരിശോധിച്ചു. പര്യാലോചിച്ചു. അനുവദിച്ചു. ",
+        {
+          "syr": "ܦܲܬܸܫ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܕܸܩ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the second Syriac cross-reference and the Malayalam before it."
+      ]
+    },
+    {
+      "id": "p041-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܨܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " പരിശോധിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܨܝܼ"
+        }
+      ],
+      "gloss": [
+        "പരിശോധിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܨܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " അന്വേഷിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܨܘܿܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരിശോധകൻ. കാഴ്ചസ്ഥൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܨܘܿܝܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܨܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരിശോധന. അന്വേഷണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܨܝܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܨܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܨܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരിശോധന. അന്വേഷണം. പരീക്ഷണം. തർക്കം. ചോദ്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܨܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "അന്വേഷകൻ. പരിശോധകൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܨܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി: പരിശോധനീയം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-020",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܨܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉള്ളി. ഈരുള്ളി. സവോള."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p041-l-021",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܨܒܸܨ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܨ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " അ. ചീഞ്ഞു. തളർന്നു. മെലിഞ്ഞു."
+      ],
+      "notes": [
+        "Check the exact form of both headwords."
+      ]
+    },
+    {
+      "id": "p041-l-022",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܨܒܲܨ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " മെലിഞ്ഞു. ക്ഷീണിച്ചു. തളർന്നു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-023",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܨܒܝܼܨܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܵܨܘܿܨܵܐ"
+        }
+      ],
+      "gloss": [
+        "മെലിഞ്ഞ. ക്ഷീണിച്ച. രോഗമുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-024",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܨܒܝܼܨܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മെലിച്ചിൽ. ക്ഷീണം. തളർച്ച."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-025",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܨܲܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܢܸܒܨܘܿܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܨܲܪ"
+        }
+      ],
+      "gloss": [
+        "കുറച്ചു. ചെറുതാക്കി. കുറഞ്ഞു. ചെറുതായി. (",
+        {
+          "printed": "വി.",
+          "expanded": "വിഭക്തി."
+        },
+        " ",
+        {
+          "syr": "ܡܸܢ"
+        },
+        ") മാറി. വിട്ടുമാറി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-026",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܨܸܪ"
+        }
+      ],
+      "gloss": [
+        "ഹരിക്കപ്പെട്ടു. ഹനിക്കപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-027",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܨܲܪ"
+        }
+      ],
+      "gloss": [
+        "കുറച്ചു. ഹരിച്ചു. ഉപേക്ഷിച്ചു. നിസ്സാരമാക്കി. അ: കുറഞ്ഞവനായി. കീഴുള്ളവനായി. ",
+        {
+          "syr": "ܒܲܨܪܸܬ݂ ܠܝܼ"
+        },
+        " ഞാൻ ചെറിയവനായി. കീഴുള്ളവനായി. കുറച്ചിലുള്ളവനായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-028",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܨܲܪ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "വി.",
+          "expanded": "വിഭക്തി."
+        },
+        " ",
+        {
+          "syr": "ܡܸܢ"
+        },
+        ". ",
+        {
+          "syr": "ܒ"
+        },
+        ") ",
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-029",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܨܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഊനം. കുറവു്. ചെറിയ അംശം. നുറുക്കു്. മോതിരവിരൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-030",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܨܘܿܪܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܨܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " അർത്ഥം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-031",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܨܪܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " വേനൽക്കാലത്തു വെള്ളം തണുപ്പുള്ളതായി സൂക്ഷിക്കുന്നതിനു ഭൂമിക്കടിയിൽ ഉണ്ടാക്കിയിരിക്കുന്ന സ്ഥലം. ഭൂമിക്കടിയിലുള്ള സ്ഥലം. ഭൂഗർഭാലയം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p041-l-032",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܨܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഊനം. കുറവു്. തെറ്റു്. പിഴ. പാപം. ദോഷം. ",
+        {
+          "syr": "ܒܠܵܐ ܬܘܼܣܵܦܵܐ ܘܒܘܼܨܵܪܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܕܠܵܐ ܬܘܼܣܵܦܵܐ ܘܒܘܼܨܵܪܵܐ"
+        },
+        " ",
+        {
+          "printed": "ക്രി: വി:",
+          "expanded": "ക്രിയാവിശേഷണം:"
+        },
+        " ഏറ്റക്കുറവുകൂടാതെ. കൃത്യമായി."
+      ],
+      "notes": [
+        "Check the Syriac expressions against the right edge."
+      ]
+    },
+    {
+      "id": "p041-l-033",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܨܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഊനമുള്ള. കുറവുള്ള. അപ്പണ്ണു്. (",
+        {
+          "printed": "വി.",
+          "expanded": "വിഭക്തി."
+        },
+        " ",
+        {
+          "syr": "ܕ"
+        },
+        ". ",
+        {
+          "syr": "ܒ"
+        },
+        ". ",
+        {
+          "syr": "ܡܸܢ"
+        },
+        ") ഒന്നിനെക്കാൾ ചെറിയ. താഴെയുള്ള. എത്രയും ചെറിയ. ചുരുങ്ങിയ, ഹീന. നിന്ദ്യ. അധമ."
+      ],
+      "notes": [
+        "Verify the Malayalam word broken at the right edge."
+      ]
+    },
+    {
+      "id": "p041-l-034",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܨܝܼܪ"
+        }
+      ],
+      "gloss": [
+        "ചുരുക്കമായിട്ടു്. അല്പമായിട്ടു്. ",
+        {
+          "syr": "ܝܲܬܝܼܪ ܒܨܝܼܪ"
+        },
+        ". ",
+        {
+          "syr": "ܝܲܬܝܼܪ ܐܵܘ ܒܨܝܼܪ"
+        },
+        " ഏറക്കുറെ. ",
+        {
+          "syr": "ܒܨܝܼܪ ܡܲܠܝܼܠ"
+        },
+        " ഉദ്ദേശം, മിക്കവാറും. ",
+        {
+          "syr": "ܥܲܕ݂ ܩܲܠܝܼܠ"
+        },
+        " സ്വല്പം കഴിഞ്ഞു്. ",
+        {
+          "syr": "ܠܵܐ ܡܸܕܸܡ ܒܨܝܼܪ"
+        },
+        " ഒട്ടും കുറവില്ല."
+      ],
+      "notes": [
+        "The examples continue on page 63. Check the points and the second word before ഉദ്ദേശം."
+      ],
+      "continuation": "p041-right.xml#left"
+    }
+  ]
+}

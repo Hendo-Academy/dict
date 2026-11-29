@@ -1,0 +1,778 @@
+{
+  "schema": 1,
+  "id": "p031-left",
+  "number": 42,
+  "pdf_page": 31,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p031-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܓܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആവലാതി. വിലാപം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܓܘܿܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ. വി.",
+          "expanded": "നാമവിശേഷണം:"
+        },
+        " വിലാപ (അവ്യയം.) ഓ! എന്ന വിലാപസൂചകപദം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܓܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിലവിളി. ഉച്ചത്തിലുള്ള നിലവിളി. സഹായത്തിനായുള്ള അപേക്ഷ. ആവലാതി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܓܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിലാപശബ്ദം. ഓ! എന്ന വിലാപസൂചകപദം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܓܢܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܓܲܢ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܓܢ"
+        },
+        ") സഹായത്തിനായുള്ള യാചന. ",
+        {
+          "syr": "ܩܲܪܒ݂"
+        },
+        " – അപ്പീൽ ബോധിപ്പിച്ചു."
+      ],
+      "notes": [
+        "Check the form of the shortened readings and the verb introducing the last example."
+      ]
+    },
+    {
+      "id": "p031-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܲܒܓܵܢܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കലഹിക്കുന്ന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܒܓܘܿܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܓܲܪ"
+        }
+      ],
+      "gloss": [
+        "അടച്ചു. വെള്ളം വറ്റിച്ചു. കൂലി പറഞ്ഞൊത്തു. തടഞ്ഞുനിർത്തി. ക്ഷീണിച്ചു. ",
+        {
+          "gap": "untranscribed"
+        },
+        " ",
+        {
+          "syr": "ܐܲܡܸܪ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܓܲܪ"
+        },
+        ". ",
+        {
+          "syr": "ܐܘܿܓܸܪ"
+        },
+        ". ",
+        {
+          "syr": "ܫܠܸܦ"
+        },
+        "."
+      ],
+      "notes": [
+        "Read the first equivalent and check the vowel points of the next four."
+      ]
+    },
+    {
+      "id": "p031-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܓܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " കുറഞ്ഞു. മെലിഞ്ഞു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܓܲܪ"
+        }
+      ],
+      "gloss": [
+        "അടച്ചു. തടഞ്ഞുനിർത്തി. കുറച്ചു. ക്ഷീണിപ്പിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܓܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി. കർമ്മ.",
+          "expanded": "കർമ്മണിക്രിയ."
+        },
+        " ",
+        {
+          "syr": "ܐܸܬܡܲܨܲܪ"
+        },
+        "."
+      ],
+      "notes": [
+        "Verify the Syriac synonym."
+      ]
+    },
+    {
+      "id": "p031-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܓܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "സാക്ഷാ. അത്താഴം. കല്ലിന്റെയോ ഓട്ടാൻകത്തിയുടെയോ നുറുക്കുകൾ. ",
+        {
+          "syr": "ܦܲܟܪܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the instrument name and the Syriac synonym."
+      ]
+    },
+    {
+      "id": "p031-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܓܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "മെലിച്ചിലുള്ള. ബന്ധിക്കപ്പെട്ട. ",
+        {
+          "syr": "ܢܲܚܝܼܪܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Read the exact Syriac equivalent."
+      ]
+    },
+    {
+      "id": "p031-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܓܝܼܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മെലിച്ചിൽ. ഉണക്കു്. വരൾച്ച."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܓܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "സാക്ഷാ. അത്താഴം. ഉണക്കു്. വരൾച്ച. കൂലിപറഞ്ഞൊക്കൽ. ചെറിയ കല്ലുകൾ. ജര."
+      ],
+      "notes": [
+        "Check the form of the word after വരൾച്ച."
+      ]
+    },
+    {
+      "id": "p031-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܓܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "വരണ്ട. ഉണങ്ങിയ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܓܲܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܓܲܫ"
+        }
+      ],
+      "gloss": [
+        "അടച്ചു."
+      ],
+      "notes": [
+        "Check the final consonant of the second printed reading."
+      ]
+    },
+    {
+      "id": "p031-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܓܵܫܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܓܲܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "വാതിൽ അടയ്ക്കുന്നതിനുള്ള കല്ലു്. ",
+        {
+          "syr": "ܒܲܟܫܵܐ"
+        },
+        " ഒ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܓܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "വലിയ കല്ലു്. അടിസ്ഥാനം. അഞ്ജിവാരം."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p031-l-019",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕ݂"
+        }
+      ],
+      "gloss": [
+        "അ: അതുകൊണ്ടു്. എന്തുകൊണ്ടെന്നാൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-020",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܒܘܿܕ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܕ݂"
+        }
+      ],
+      "gloss": [
+        "കലക്കി. മിശ്രമാക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-021",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܕܸܕ݂"
+        }
+      ],
+      "gloss": [
+        "കർമ്മ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-022",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܒܸܕ݂"
+        }
+      ],
+      "gloss": [
+        "തകർത്തു. കലക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-023",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܕܒܸܕ݂"
+        }
+      ],
+      "gloss": [
+        "കർമ്മ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-024",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܕܒܵܕܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കലക്കൽ. കലക്കം. അമളി. അമ്പരപ്പു്. കലഹം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-025",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܕܒܕܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കലക്കം. ഭ്രാന്തു്. ബുദ്ധിഭ്രമം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-026",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܐܕܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരു മുള്ളു്. ചക്കക്കണ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-027",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܒܕܸܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܕܝܼ"
+        }
+      ],
+      "gloss": [
+        "പിച്ചുപറഞ്ഞു. കളവുപറഞ്ഞു. കഥയില്ലാതെ സംസാരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-028",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "കെട്ടിയുണ്ടാക്കിയ. കള്ളമായ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-029",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܕܝܼ"
+        }
+      ],
+      "gloss": [
+        "കർമ്മ. ",
+        {
+          "syr": "ܐܸܬܗܲܪ"
+        },
+        ". ",
+        {
+          "syr": "ܡܸܬܒܲܕܲܥ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the final consonants and vowels of the Syriac equivalents."
+      ]
+    },
+    {
+      "id": "p031-l-030",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܝܼ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܒܕܝܼ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "പലപ്രാവശ്യം പിച്ചുപറഞ്ഞു, കളവുപറഞ്ഞു."
+      ],
+      "notes": [
+        "Check the position of the first printed form."
+      ]
+    },
+    {
+      "id": "p031-l-031",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിച്ചുപറച്ചിൽ. മൗഢ്യവർത്തമാനം. കഥയില്ലാത്ത സംസാരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-032",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܘܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "നാടുതെണ്ടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-033",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܕܘܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിച്ചുപറയുന്നവൻ, ബുദ്ധിഹീനമായി സംസാരിക്കുന്നവൻ."
+      ],
+      "notes": [
+        "Verify the two form endings."
+      ]
+    },
+    {
+      "id": "p031-l-034",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܕܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പെ. വസ്ത്രത്തിന്റെ ഞൊങ്ങൽ. വിളുമ്പു്."
+      ],
+      "notes": [
+        "The gloss spans two lines at the right edge. Confirm the first syllable of ഞൊങ്ങൽ."
+      ]
+    },
+    {
+      "id": "p031-l-035",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܓܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "ആകയാൽ. ഇതിനാൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-036",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܘܿܠ"
+        }
+      ],
+      "gloss": [
+        "വിഭക്ത്യക്ഷരങ്ങൾ."
+      ],
+      "notes": [
+        "Check the pointing of the headword."
+      ]
+    },
+    {
+      "id": "p031-l-037",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܕܲܚ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܕܲܚ"
+        }
+      ],
+      "gloss": [
+        "ശ: കർമ്മ: സന്തോഷിച്ചു. ആനന്ദിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-038",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܕܵܚܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആനന്ദം. സന്തോഷം. ഇമ്പം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-039",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܒܕܘܿܠ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܕܲܠ"
+        }
+      ],
+      "gloss": [
+        "പിച്ചുപറഞ്ഞു. കഥയില്ലാതെ സംസാരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-040",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܕܠܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܕܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "രസമറ്റ സംസാരം. പിച്ചുപറച്ചിൽ. ബുദ്ധിമയക്കം. ഭ്രമം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p031-l-041",
+      "row": 23,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܘܿܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "അബദ്ധമായുള്ള. നിരർത്ഥകമായുള്ള. നിസ്സാരമായ. അബദ്ധഭാഷണമുള്ള."
+      ],
+      "notes": [
+        "The gloss continues on printed page 43."
+      ],
+      "continuation": "p031-right.xml#left"
+    }
+  ]
+}

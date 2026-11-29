@@ -1,0 +1,951 @@
+{
+  "schema": 1,
+  "id": "p028-right",
+  "number": 37,
+  "pdf_page": 28,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p028-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܦܵܐ"
+        }
+      ],
+      "gloss": [
+        "പക്ഷിക്കൂടു്. പക്ഷിക്കൂട്ടം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܛܪܲܚܝܼܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܪܘܼܫܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܣܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܦܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബാർലി. ബാർലിവെള്ളം."
+      ],
+      "notes": [
+        "A diagonal mark crosses two of the printed forms. Verify all four readings."
+      ]
+    },
+    {
+      "id": "p028-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܩܲܥܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܩܝܼܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആകാശമണ്ഡലം. ",
+        {
+          "syr": "ܪܩܲܥ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܩܝܼܣܛܵܐ"
+        }
+      ],
+      "gloss": [
+        "നടൻ. ",
+        {
+          "syr": "ܐܲܪܟܝܼܣܛܵܐ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܐܪܘܿܫ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܲܫ"
+        }
+      ],
+      "gloss": [
+        "ചതച്ചു. ഒടിച്ചു. മുടി. അടിച്ചു. പൊടിച്ചു. ഞെരിച്ചു. ",
+        {
+          "syr": "ܪܲܬ݂"
+        },
+        ". ",
+        {
+          "syr": "ܪܲܥ"
+        },
+        ". ",
+        {
+          "syr": "ܡܚܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܪܲܣ"
+        },
+        ". ഒ."
+      ],
+      "notes": [
+        "Check the points and the final consonant of the fourth reference."
+      ]
+    },
+    {
+      "id": "p028-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܪܘܿܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചുരികകൊണ്ടടിക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܪܘܿܫܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മർദ്ദനം. ചതയ്ക്കൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܲܪܩܲܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܲܪܲܫܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉരൽ."
+      ],
+      "notes": [
+        "Check the first variant's medial letters."
+      ]
+    },
+    {
+      "id": "p028-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܫܲܩܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܪܲܒܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܪܹܫܵܝܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܥܸܠܵܝܵܢܵܐ"
+        },
+        " വലിയവൻ. പ്രധാനി. മുഖ്യൻ."
+      ],
+      "notes": [
+        "Verify the headword and the three Syriac synonyms."
+      ]
+    },
+    {
+      "id": "p028-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܬܘܿܕܘܿܩܣܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " യഥാസ്ഥിതികൻ. മാമൂൽപ്രിയൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܬܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിറയൽ. ഭയം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܬܠܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܬܲܠܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܡܲܪܓܘܿܕܬܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܟܲܦܵܐ"
+        },
+        " കൈൽ. തവി."
+      ],
+      "notes": [
+        "Reread both variants and the Syriac equivalents."
+      ]
+    },
+    {
+      "id": "p028-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܬܝܼܣܘܿ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܬܝܼܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "പട്ടാളം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܣܵܣܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചിതൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܫܲܐ"
+        }
+      ],
+      "gloss": [
+        "പൊറുപ്പിച്ചു. സുഖമായി."
+      ],
+      "notes": [
+        "Check the root's final alaph and the first Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p028-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܝܼ"
+        }
+      ],
+      "gloss": [
+        "സുഖപ്പെടുത്തി. ശാസിച്ചു. ആശ്വസിപ്പിച്ചു. സ്വസ്ഥമാക്കി. സമാധാനപ്പെടുത്തി. കറപ്പെരുത്തി."
+      ],
+      "notes": [
+        "Check the last Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p028-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "സമാധാനപ്പെടുത്തുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്വസ്ഥമാക്കൽ. സമാധാനമാക്കൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܲܒ݂"
+        }
+      ],
+      "gloss": [
+        "ഊതി. ",
+        {
+          "printed": "ധാ.",
+          "expanded": "ധാതു:"
+        },
+        " ",
+        {
+          "syr": "ܢܫܲܒ݂"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-020",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܹܐܫܘܿܕ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܫܲܕ݂"
+        }
+      ],
+      "gloss": [
+        "ചിന്തി. ഒഴിച്ചു. തളിച്ചു. ",
+        {
+          "syr": "ܐܸܫܲܕ݂ ܨܸܒܝܵܢܹܗ ܠ"
+        },
+        " .. അ: മനസ്സായി. ",
+        {
+          "syr": "ܐܲܪܕܝܼ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܚܸܠ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܫܸܦܝܼ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the pointing of the idiom and the middle equivalent."
+      ]
+    },
+    {
+      "id": "p028-r-021",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܸܫܲܕ݂"
+        }
+      ],
+      "gloss": [
+        "ശ: കർമ്മ: (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") പൊഴിഞ്ഞു. വീണു. ",
+        {
+          "syr": "ܠ"
+        },
+        " പാഞ്ഞു. ",
+        {
+          "syr": "ܒܵܬܲܪ"
+        },
+        " അനുസരിച്ചു. ചാഞ്ഞു. പിന്തെന്നു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-022",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܫܘܿܕ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചിന്തുന്നവൻ. ഒഴിക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p028-r-023",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܫܘܿܕ݂ܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചിന്തൽ. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") ധാരാളത്വം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-024",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܝܼܕ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചിന്തപ്പെട്ട. ദ്രാവകമായ. അലിഞ്ഞു, ഒഴുകുന്ന. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") അത്യുദ്യുക്തനായ. ഒന്നിൽ മുഴുകിയിരിക്കുന്ന. ",
+        {
+          "syr": "ܐܲܫܝܼܕ݂ ܡܸܢ"
+        },
+        " ഒന്നിൽ നിന്നും മാറിയിരിക്കുന്ന. ",
+        {
+          "syr": "ܠܸܒܵܢܵܐ ܐܲܫܝܼܕ݂ܵܐ"
+        },
+        " ചഞ്ചലഹൃദയം."
+      ],
+      "notes": [
+        "Check the second Syriac phrase against the scan."
+      ]
+    },
+    {
+      "id": "p028-r-025",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܝܼܕ݂ܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചിന്തൽ. ദ്രാവകമാക്കൽ. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") ധാരാളത്വം. ",
+        {
+          "syr": "ܐܲܫܝܼܕ݂ܘܼܬ݂ ܚܙܵܬܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܫܝܼܕ݂ܘܼܬ݂ ܨܒܵܬܵܐ"
+        },
+        " തുറന്നനോട്ടം. തുറിച്ചുനോക്കൽ. കറപ്പാടു്."
+      ],
+      "notes": [
+        "Check the points and the initial consonant of the last word of the second expression."
+      ]
+    },
+    {
+      "id": "p028-r-026",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܫܕ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܫܲܕ݂"
+        },
+        ") ചിന്തൽ. ഒഴിക്കൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-027",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܐܲܫܕ݂ܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദ്രാവകമായുള്ള. ഒഴുകുന്ന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-028",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܐܲܫܕ݂ܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദ്രവം. അലിച്ചിൽ, ഉരുകൽ. ഒഴുകൽ. ലയം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-029",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܛܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കടപ്പത്രം. ",
+        {
+          "syr": "ܫܛܵܪܵܐ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-030",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܝܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " അറിവില്ലാത്തവൻ. സങ്കല്പിതൻ. ",
+        {
+          "syr": "ܒܵܒܵܐ ܐܲܫܝܼܠܵܐ"
+        },
+        " സങ്കല്പിതപിതാവു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-031",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܝܼܠܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " തെറ്റായ അറിവു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-032",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܝܼܠܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " അനൃതം. നാട്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-033",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܝܼܡܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "വനം. ആരണ്യം."
+      ],
+      "notes": [
+        "Check the final letters of the headword."
+      ]
+    },
+    {
+      "id": "p028-r-034",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܝܼܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പ്രാവു് തിന്നുന്ന ഒരുതരം ചെറിയ പുല്ലു്. ചെങ്ങാലിപ്പുല്ലു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-035",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܝܼܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ശാന്തി. ",
+        {
+          "printed": "ധാ.",
+          "expanded": "ധാതു:"
+        },
+        " ",
+        {
+          "syr": "ܫܲܝܸܢ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-036",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܫܝܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܫܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " മതിൽ. ",
+        {
+          "syr": "ܐܸܣܬܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-037",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܟܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܫܟܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܫܟܹ̈ܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܫܟܵܬ݂ܵܐ"
+        },
+        ") വൃഷണം. അണ്ഡം. ",
+        {
+          "syr": "ܐܲܫܟܲܝ ܓܲܠܘܿܪܵܐ"
+        },
+        " നീർനായയുടെ അണ്ഡം കൊണ്ടുണ്ടാക്കിയ ഒരൗഷധം. ",
+        {
+          "syr": "ܐܲܫܟܲܝ ܟܲܠܒܵܐ"
+        },
+        " പട്ടിപ്പുല്ലു്."
+      ],
+      "notes": [
+        "Check both plant and animal names in the Syriac examples."
+      ]
+    },
+    {
+      "id": "p028-r-038",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܟܲܚ"
+        }
+      ],
+      "gloss": [
+        "കണ്ടെത്തി. ",
+        {
+          "printed": "ധാ.",
+          "expanded": "ധാതു:"
+        },
+        " ",
+        {
+          "syr": "ܫܟܲܚ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-039",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܟܲܦ"
+        }
+      ],
+      "gloss": [
+        "ചെരുപ്പുകുത്തി. ",
+        {
+          "printed": "ധാ.",
+          "expanded": "ധാതു:"
+        },
+        " ",
+        {
+          "syr": "ܫܟܲܦ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-r-040",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܫܟܲܪܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܫܟܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "(അസ്സി) ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " നിലം. കണ്ടം. വയൽ. 70 സെന്റുള്ള ഭൂമി."
+      ],
+      "notes": []
+    }
+  ]
+}

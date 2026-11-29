@@ -6,21 +6,15 @@ from pathlib import Path
 import re
 import sys
 import unicodedata
-import xml.etree.ElementTree as ET
+from dictionary_json import GAP, page_paths, read_page, viewer_pages
 
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "transcription"
-TEI = DATA / "tei"
+PAGES = DATA / "pages"
 REVIEW = ROOT / "review"
 LAST_PAGE = 347
-GAP = "⟦…⟧"
 BIDI_CONTROLS = frozenset("\u061c\u200e\u200f\u202a\u202b\u202c\u202d\u202e\u2066\u2067\u2068\u2069")
-NS = {"t": "http://www.tei-c.org/ns/1.0"}
-XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
-PAGE_NAME = re.compile(r"p(\d{3})-(left|right)")
-LETTER_TAG = f"{{{NS['t']}}}milestone"
-ENTRY_TAG = f"{{{NS['t']}}}entryFree"
 SYRIAC_LETTERS = frozenset("ܐܒܓܕܗܘܙܚܛܝܟܠܡܢܣܥܦܨܩܪܫܬ")
 
 
@@ -50,88 +44,12 @@ def search_key(headword):
     )
 
 
-def read_location(reference, path):
-    filename, column = reference.split("#", 1)
-    match = PAGE_NAME.fullmatch(Path(filename).stem if filename else path.stem)
-    if match is None:
-        raise ValueError(f"invalid source location {reference!r}")
-    return {"pdf_page": int(match[1]), "spread_side": match[2], "column": column}
-
-
-def transcription_text(node, *, expand=False):
-    parts = [node.text or ""]
-    for child in node:
-        if child.tag == f"{{{NS['t']}}}gap":
-            parts.append(GAP)
-        elif child.tag == f"{{{NS['t']}}}choice":
-            abbreviation = child.find("t:abbr", NS)
-            expansion = child.find("t:expan", NS)
-            if abbreviation is None or expansion is None:
-                raise ValueError("each abbreviation choice requires abbr and expan")
-            parts.append(transcription_text(expansion if expand else abbreviation))
-        else:
-            parts.append(transcription_text(child, expand=expand))
-        parts.append(child.tail or "")
-    return "".join(parts)
-
-
-def read_tei():
-    pages = []
-    letter = None
-    for path in sorted(TEI.glob("p[0-9][0-9][0-9]-*.xml")):
-        scan_sections = [letter] if letter else []
-        root = ET.parse(path).getroot()
-        division = root.find("t:text/t:body/t:div", NS)
-        if division is None:
-            raise ValueError(f"{path.name}: missing dictionary page")
-        location = read_location("#left", path)
-        page = {
-            "id": path.stem,
-            "number": int(division.attrib["n"]),
-            "pdf_page": location["pdf_page"],
-            "spread_side": location["spread_side"],
-            "letters": [],
-            "entries": [],
-        }
-        for position, node in enumerate(division):
-            if node.tag == LETTER_TAG and node.get("unit") == "letter":
-                letter = node.get("n")
-                if letter not in SYRIAC_LETTERS:
-                    raise ValueError(f"{path.name}: invalid dictionary section {letter!r}")
-                if position == 0 or division[position - 1].tag == f"{{{NS['t']}}}pb":
-                    scan_sections.clear()
-                if letter not in scan_sections:
-                    scan_sections.append(letter)
-            if node.tag != ENTRY_TAG:
-                continue
-            if letter and letter not in page["letters"]:
-                page["letters"].append(letter)
-            source = {"column_row": int(node.attrib["n"]), **read_location(node.attrib["facs"], path)}
-            continuation = node.find("t:ref[@type='continuation']", NS)
-            if continuation is not None:
-                source["ends_at"] = read_location(continuation.attrib["target"], path)
-            body = node.find("t:dictScrap", NS)
-            if body is None:
-                raise ValueError(f"{path.name}: entry has no transcription text")
-            status = node.attrib["ana"]
-            page["entries"].append({
-                "id": node.attrib[XML_ID],
-                "letter": letter,
-                "source": source,
-                "headwords": [orth.text for orth in node.findall("t:form/t:orth", NS)],
-                "text": transcription_text(body),
-                "expanded_text": transcription_text(body, expand=True),
-                "status": status[1:] if status.startswith("#") else status,
-                "notes": [transcription_text(note) for note in node.findall("t:note", NS)],
-            })
-        if not page["entries"]:
-            page["letters"] = scan_sections
-        pages.append(page)
-    return pages
-
-
-def load_entries():
-    pages = read_tei()
+def load_entries(overrides=None):
+    overrides = overrides or {}
+    pages = viewer_pages([overrides[path] if path in overrides else read_page(path)
+                          for path in page_paths(PAGES)])
+    if any(letter not in SYRIAC_LETTERS for page in pages for letter in page["letters"]):
+        raise ValueError("invalid dictionary section letter")
     entries = []
     seen = set()
     previous = (0, 0, 0)
@@ -178,7 +96,7 @@ def load_entries():
             seen.add(entry_id)
             entries.append(entry)
     if not entries:
-        raise ValueError(f"no entries found in {TEI}")
+        raise ValueError(f"no entries found in {PAGES}")
     return entries, pages
 
 
@@ -226,7 +144,7 @@ def main():
             write_review_data(entries, pages, args.github_repo)
             print(f"Built the review data for {len(pages)} printed pages")
             return
-    except (OSError, ValueError, KeyError, TypeError, ET.ParseError) as exc:
+    except (OSError, ValueError, KeyError, TypeError) as exc:
         sys.exit(str(exc))
 
     reviewed = sum(entry["status"] == "reviewed" for entry in entries)

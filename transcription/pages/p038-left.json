@@ -1,0 +1,744 @@
+{
+  "schema": 1,
+  "id": "p038-left",
+  "number": 56,
+  "pdf_page": 38,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p038-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܠܸܡ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " മൂകനായി. ഊമനായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܠܲܡ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " മൂകനാക്കപ്പെട്ടു. ഊമനാക്കപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "മുഖത്തണ്ടി. കടിഞ്ഞാൺ. കടിവാളം. ",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " പനി സുഖപ്പെട്ടിട്ടു ചുണ്ടിനുചുറ്റും വരണ്ടു ഉണ്ടാകുന്ന പരുക്കൾ. പോളങ്ങൾ."
+      ],
+      "notes": [
+        "Check the first Malayalam equivalent and the last sentence against the slanted print."
+      ]
+    },
+    {
+      "id": "p038-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܠܵܢܵܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܠܵܢܝܼ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܠܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܠܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "syr": "ܒܲܢܝܵܢܵܬ݂ܵܐ"
+        },
+        " സ്നാനം. കുളിപ്പുര."
+      ],
+      "notes": [
+        "Check the exact set of forms and the Syriac word preceding the definition."
+      ]
+    },
+    {
+      "id": "p038-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܵܢܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കുളിപ്പുകാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܠܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܠܲܣ"
+        }
+      ],
+      "gloss": [
+        "വീണു. ",
+        {
+          "syr": "ܠܲܣ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the form after the Malayalam."
+      ]
+    },
+    {
+      "id": "p038-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܵܣܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܠܵܣܵܣ"
+        }
+      ],
+      "gloss": [
+        "കാൽ അങ്കുലത്തിന്റെ 25 അംശം."
+      ],
+      "notes": [
+        "Check the two headwords and wording of the measure."
+      ]
+    },
+    {
+      "id": "p038-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܣܡܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "തീപ്പൊരി."
+      ],
+      "notes": [
+        "Check the headword and gloss in the slanted print."
+      ]
+    },
+    {
+      "id": "p038-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܣܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܸܠܣܵܐ"
+        },
+        ") വെള്ളക്കഴുകു്."
+      ],
+      "notes": [
+        "Check the exact Syriac and the Malayalam compound."
+      ]
+    },
+    {
+      "id": "p038-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܣܛܸܡ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܠܣܛܝܼܣ"
+        }
+      ],
+      "gloss": [
+        "(കല്ലു്, അമ്പു്, അസ്ത്രം മുതലായവ എയ്യുന്ന യന്ത്രമുള്ള) മാറാപ്പി. കപ്പൽ."
+      ],
+      "notes": [
+        "Check the spellings and the final Malayalam glosses."
+      ]
+    },
+    {
+      "id": "p038-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܣܡܝܼ"
+        }
+      ],
+      "gloss": [
+        "പരിമളദ്രവ്യം. ബാൽസം."
+      ],
+      "notes": [
+        "Check the Greek loanword and the Malayalam."
+      ]
+    },
+    {
+      "id": "p038-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܠܲܥ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܠܲܥ"
+        }
+      ],
+      "gloss": [
+        "വിഴുങ്ങി. വലിച്ചുകുടിച്ചു. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") അടികൊണ്ടു. ശിക്ഷിക്കപ്പെട്ടു. നശിച്ചു. മുങ്ങി. ",
+        {
+          "syr": "ܒܠܲܥ ܛܲܝܒܘܼܬܵܐ"
+        },
+        " ഉപദ്രവത്തിന്റെ അനുഭവിച്ചു. ",
+        {
+          "syr": "ܒܠܲܥ ܒܝܲܡܵܐ"
+        },
+        " കടലിൽ മുങ്ങി. ",
+        {
+          "gap": "untranscribed"
+        },
+        " Stage Manager."
+      ],
+      "notes": [
+        "Several Syriac examples are printed below the words for swallowing. The lower margin is blurred. Check the first two examples and read the rest before Stage Manager."
+      ]
+    },
+    {
+      "id": "p038-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܠܸܥ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " ഗ്രസിച്ചു. വിഴുങ്ങപ്പെട്ടു. അടികൊണ്ടു. നശിച്ചു."
+      ],
+      "notes": [
+        "Check the Malayalam verbs in the warped print."
+      ]
+    },
+    {
+      "id": "p038-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܸܥ"
+        }
+      ],
+      "gloss": [
+        "വിഴുങ്ങി. മൂടി. നശിപ്പിച്ചു."
+      ],
+      "notes": [
+        "Check the Malayalam middle gloss."
+      ]
+    },
+    {
+      "id": "p038-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܠܲܥ"
+        }
+      ],
+      "gloss": [
+        "അടിച്ചു. വിഴുങ്ങിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p038-l-016",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܝܼܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിഴുങ്ങൽ. സ്വാംശീകരണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-017",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܠܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിഴുങ്ങൽ. അക്ഷരത്തിന്റെ നിരുച്ചാരണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-018",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܠܘܿܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിഴുങ്ങുന്നവൻ. ",
+        {
+          "syr": "ܒܵܠܘܿܥܬܵܐ"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കാണ. ഓവു്. തോടു്. ചുഴി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-019",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܠܘܿܥܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ചൂണ്ടക്കൊളുത്തു്. മുള്ളു്. ചൂണ്ടൽ."
+      ],
+      "notes": [
+        "The second synonym wraps at the curved right edge. Check the initial syllable of മുള്ളു്."
+      ]
+    },
+    {
+      "id": "p038-l-020",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܲܒܠܘܿܥܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "തൊണ്ട. അണ്ണാക്കു്."
+      ],
+      "notes": [
+        "Check the Syriac pointing."
+      ]
+    },
+    {
+      "id": "p038-l-021",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܠܥܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിഴുങ്ങൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-022",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܝܼܥܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അത്യാശ. അതിഭക്ഷണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-023",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܠܥܵܕ݂"
+        }
+      ],
+      "gloss": [
+        "കൂടാതെ. ഇല്ലാതെ. (",
+        {
+          "printed": "പ്ര. നാ.",
+          "expanded": "പ്രതിനാമം."
+        },
+        " ",
+        {
+          "syr": "ܒܸܠܥܵܕܲܝ"
+        },
+        ") ",
+        {
+          "syr": "ܡܸܢ"
+        },
+        " പലപ്പോഴും ഇതിനു മുൻപു വരുന്നു. ",
+        {
+          "printed": "ദൃ:",
+          "expanded": "ദൃഷ്ടാന്തം:"
+        },
+        " ",
+        {
+          "syr": "ܡܸܢ ܒܸܠܥܵܕ݂ ܢܵܫܵܐ"
+        },
+        ". ചിലപ്പോൾ ഇതിന്റെ പിന്നാലെ ",
+        {
+          "syr": "ܡܸܢ"
+        },
+        " വരും: ",
+        {
+          "syr": "ܒܸܠܥܵܕ݂ ܡܸܢ ܡܲܪܝܵܐ"
+        },
+        ". ചില സ്ഥലങ്ങളിൽ ഇതിന്റെ ശേഷം ",
+        {
+          "syr": "ܗ̄ܘ ܕ"
+        },
+        "… വരും. ",
+        {
+          "printed": "ദൃ:",
+          "expanded": "ദൃഷ്ടാന്തം:"
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        "."
+      ],
+      "notes": [
+        "The first two examples place ܡܸܢ on either side of the preposition. Check the clipped final example after ܗ̄ܘ ܕ."
+      ]
+    },
+    {
+      "id": "p038-l-024",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܠܘܿܨ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܠܲܨ"
+        }
+      ],
+      "gloss": [
+        "മുളച്ചു. പുഷ്ടിച്ചു. മുളയ്ക്കപ്പെട്ടു. കാണപ്പെട്ടു. ",
+        {
+          "syr": "ܝܲܥܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the older spelling of the third gloss and final Syriac term."
+      ]
+    },
+    {
+      "id": "p038-l-025",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܠܸܨ"
+        }
+      ],
+      "gloss": [
+        "വിവരിക്കപ്പെട്ടു. തെളിവാക്കപ്പെട്ടു. (അക്ഷരം) ഉച്ചരിക്കപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-026",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܸܨ"
+        }
+      ],
+      "gloss": [
+        "മുളപ്പിച്ചു. ",
+        {
+          "syr": "ܐܲܘܥܝܼ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-027",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܠܲܨ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " ",
+        {
+          "syr": "ܐܸܬܒܠܸܨ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-028",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܠܸܨ"
+        }
+      ],
+      "gloss": [
+        "വിവരിച്ചു. വെളിപ്പെടുത്തി. തെളിവാക്കി. മുളപ്പിച്ചു. ഉച്ചരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-029",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܬܲܒܠܲܨ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " ഉച്ചരിക്കപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-030",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܠܨܵܐ"
+        }
+      ],
+      "gloss": [
+        "മുള. കിളുർപ്പു്. കരു. അരി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-031",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܠܵܨܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " (അക്ഷര) ഉച്ചാരണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-032",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܝܼܨܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിവരിക്കപ്പെട്ട. തെളിവിക്കപ്പെട്ട. ഉച്ചരിക്കപ്പെട്ട. മുളച്ച."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-033",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܨܘܼܨܝܵܬ݂ܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܠܨܘܼܨܝܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " തീപ്പൊരി. അഗ്നി സ്ഫുലിംഗം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-l-034",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܠܘܿܩ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܠܲܩ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܢܸܒܠܲܩ"
+        },
+        ") സംഭവിച്ചു. യാദൃച്ഛികമായി വന്നു. ",
+        {
+          "syr": "ܨܲܚܝܼ"
+        },
+        ". ",
+        {
+          "syr": "ܩܠܲܩ"
+        },
+        " ആശിച്ചു."
+      ],
+      "notes": [
+        "The final gloss and synonyms start printed page 57. Check the exact Syriac forms."
+      ],
+      "continuation": "p038-right.xml#left"
+    }
+  ]
+}

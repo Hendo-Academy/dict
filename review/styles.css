@@ -253,3 +253,41 @@ h1 {
   .page-label { display: none; }
   .workspace.split .panel-header { min-height: 9.2rem; }
 }
+
+.header-actions { display: flex; flex-wrap: wrap; gap: .45rem; }
+.header-actions a { text-decoration: none; }
+.header-actions a:hover { background: var(--gold); }
+.entry-editor label { display: block; margin-block: .55rem; color: var(--quiet); }
+.entry-editor textarea[lang="syr"],
+.edit-diff [lang="syr"] { font: 1.2rem "Review Syriac", serif; }
+.entry-editor textarea[lang="ml"],
+.edit-diff [lang="ml"] { font-family: "Review Malayalam", sans-serif; }
+.edit-controls { display: flex; flex-wrap: wrap; gap: .45rem; }
+.edit-controls button {
+  border: 1px solid var(--gold);
+  background: var(--gold-light);
+  color: var(--black);
+  padding: .35rem .55rem;
+}
+.edit-history { margin-top: .6rem; color: var(--quiet); }
+.edit-history ol { padding-inline-start: 1.25rem; }
+.edit-history li + li { margin-top: .65rem; }
+.edit-note, .edit-diff dd { white-space: pre-wrap; overflow-wrap: anywhere; }
+.edit-diff { margin: .3rem 0; }
+.edit-diff dd { display: grid; gap: .25rem; margin: .2rem 0 .5rem; }
+.edit-diff del, .edit-diff ins { display: block; padding: .15rem .35rem; }
+.edit-diff del { background: #f4e7e9; }
+.edit-diff ins { background: #f0ead9; }
+
+#approval-queue {
+  width: min(90vw, 32rem);
+  max-height: 75vh;
+  border: 2px solid var(--gold);
+  padding: 1rem;
+  color: var(--text);
+  background: var(--bg);
+}
+#approval-queue::backdrop { background: #17171988; }
+#approval-queue ul { padding-inline-start: 1.25rem; }
+#approval-queue li { margin-block: .45rem; }
+#approval-queue form { margin-top: .75rem; }

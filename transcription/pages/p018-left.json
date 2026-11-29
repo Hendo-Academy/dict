@@ -1,0 +1,821 @@
+{
+  "schema": 1,
+  "id": "p018-left",
+  "number": 16,
+  "pdf_page": 18,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p018-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܪܹܢܵܐܝܼܬ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܐ̄ܚܪܹܢܵܝܵܐܝܼܬ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܐ̄ܚܪܵܢܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "മറ്റു വിധത്തിൽ. പ്രത്യുത."
+      ],
+      "notes": [
+        "Verify the middle vowels and ordering of the three adverbial forms."
+      ]
+    },
+    {
+      "id": "p018-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܪܹܢܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐ̄ܚܪܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐ̄ܚܪܹܢܵܝܹ̈ܐ"
+        },
+        ") ",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܐ̄ܚܪܵܢܵܝ"
+        },
+        ". മറ്റൊരുത്തൻ. അന്യൻ. ഈരൾത്ഥമുള്ള."
+      ],
+      "notes": [
+        "Check the shortened form and final Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p018-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܪܹܢܵܝܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐ̄ܚܪܵܢܵܝܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        ")"
+      ],
+      "notes": [
+        "Check the points and read the two shortened forms and their plural."
+      ]
+    },
+    {
+      "id": "p018-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ̄ܚܪܵܢܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വൈവിധ്യം. അന്യത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܚܲܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܚܲܪ̈ܬܵܐ"
+        },
+        ") അറ്റം. അന്ത്യം. അവസാനം. ഒടുക്കം. ശിഷ്ടം. മരണം. ഭവിഷ്യ ജീവിതം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܫܲܘܚܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "താമസമുള്ള. മന്ദഗതിയുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܫܲܘܚܪܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "താമസമായിട്ടു്. മെല്ലെ. മന്ദമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܫܬܵܘܚܪܵܢܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܫܲܘܚܪܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܸܫܬܲܚܪܵܢܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܵܘܚܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "താമസം. വിളംബം. സാവധാനം."
+      ],
+      "notes": [
+        "Recheck the pointing of all four forms."
+      ]
+    },
+    {
+      "id": "p018-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܫܬܲܚܲܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܫܬܲܐܚܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "gap": "untranscribed"
+        },
+        " ശേഷിച്ചു."
+      ],
+      "notes": [
+        "Check the differences among the three printed forms."
+      ]
+    },
+    {
+      "id": "p018-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܫܬܲܚܪܝܼ"
+        }
+      ],
+      "gloss": [
+        "ഒടുവിലത്തെതായി. കുറഞ്ഞു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܫܘܼܚܵܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܫܘܼܘܚܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " അലസത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܬܵܘܚܲܪܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܫܘܼܚܲܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " ",
+        {
+          "printed": "ന.",
+          "expanded": "നാമം."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܲܕܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܛܲܕܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഒരുചെടി. മുൾച്ചെടി. ",
+        {
+          "syr": "ܗܲܛܛܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܘܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മൂടൽ. മറ. മൂടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܘܿܡܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " അഭേദ്യവസ്തു. തനിയെ നില്ക്കുന്നതു്. ആൾ, ജഡം. സാധനം. അണു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܘܿܡܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രത്യേകമുള്ള അവസ്ഥ. വ്യക്തി. മൂർത്തിത്വം. തത്ത്വം. ",
+        {
+          "syr": "ܕܫܘܼܥܵܐ"
+        },
+        " – കല്ലിന്റെ കാഠിന്യം."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p018-l-017",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܘܿܡܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രത്യേകമായുള്ള. തനിച്ചുള്ള. ആളിന്നടുത്ത. ഒറ്റ. അവിഭക്തം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-018",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܘܿܡܵܛܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " അദൃഷ്ടം. ചായം. ആകസ്മികം. ",
+        {
+          "syr": "ܓܸܕܫܵܐ"
+        },
+        ". ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Read the second Syriac synonym and check the spelling of the second Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p018-l-019",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܥܸܩܵܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܫܸܪܫܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܛܘܿܡܘܿܠܘܿܓܝܼܐ"
+        }
+      ],
+      "gloss": [
+        "ധാതുമൂലം. ",
+        {
+          "syr": "ܫܸܪܫܵܐܝܼܬ݂"
+        },
+        " – ",
+        {
+          "syr": "ܐܲܛܘܿܡܘܿܠܘܿܓܝܼܩܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the vowels of the two Greek forms and the punctuation between the printed forms."
+      ]
+    },
+    {
+      "id": "p018-l-020",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " സമമായ പള്ളകൾ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-021",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܝܼܡܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܛܡ"
+        }
+      ],
+      "gloss": [
+        "(അനാദവകാലംമാത്രം) ",
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " നിസ്സാര. ഹീന. അഗണ്യ. കട്ടിയാസമുള്ള. പൊള്ളയില്ലാത്ത. നിബിഡമായ. ഇടുങ്ങിയ. തിങ്ങിയ. ",
+        {
+          "syr": "ܫܡܵܐ ܐܲܛܝܼܡܵܐ"
+        },
+        " ക്രിയാരൂപമില്ലാത്ത നാമം. ",
+        {
+          "gap": "untranscribed"
+        },
+        " സംക്ഷേപമായിട്ടു്."
+      ],
+      "notes": [
+        "Check the Malayalam parenthesis and the final Syriac adverb."
+      ]
+    },
+    {
+      "id": "p018-l-022",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܝܼܡܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കട്ടി. ഒതുക്കം. നിബിഡത. സംക്ഷേപം. വറ്റൽ. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Read the final Syriac synonym."
+      ]
+    },
+    {
+      "id": "p018-l-023",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " പൂശൽ. വെള്ളയടിക്കൽ – ",
+        {
+          "syr": "ܡܠܵܛܵܐ"
+        },
+        ". ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Check the second Syriac gloss after the line break."
+      ]
+    },
+    {
+      "id": "p018-l-024",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܠܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "അറ.",
+          "expanded": "അറബി ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മിനുക്കമുള്ള പട്ടുതുണ്ടു്. കറ. ചായം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-025",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܛܪܘܿܓܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പേർ.",
+          "expanded": "പേർഷ്യൻ ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " മധുരനാരങ്ങ. ചെറുനാരങ്ങ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-026",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܛܪܘܼܓܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܛܪܘܼܓܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരു വാസനച്ചെടി. സുഗന്ധമുള്ള ഒരുചെടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-027",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝ"
+        }
+      ],
+      "gloss": [
+        "ചില പുച്ഛകപദത്തിൻ ആദ്യഭാഗം. ",
+        {
+          "printed": "ദൃ.",
+          "expanded": "ദൃഷ്ടാന്തം."
+        },
+        " ",
+        {
+          "syr": "ܐܲܝܢܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܝ"
+        },
+        " – ",
+        {
+          "syr": "ܢܵܐ"
+        },
+        " ഏതവൻ. ",
+        {
+          "syr": "ܐܲܝܟܲܢܵܐ"
+        },
+        " എങ്ങനെ."
+      ],
+      "notes": [
+        "Check the printed spelling of the word before പദത്തിൻ and the division of the examples."
+      ]
+    },
+    {
+      "id": "p018-l-028",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܕܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ഏതവൾ. എന്തു്. ഏതു്. (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܝܠܹܝܢ"
+        },
+        ")"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-029",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܕܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കരം. ",
+        {
+          "syr": "ܝܲܕ݂"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-030",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܕܘܿ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " പ്രത്യേകത. ",
+        {
+          "syr": "ܒܐܲܝܕܘܿ"
+        },
+        " പ്രത്യേകമായി. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Read the two following Syriac forms."
+      ]
+    },
+    {
+      "id": "p018-l-031",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܘ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " കൊള്ളാം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-l-032",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܙܓܲܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാര്യസ്ഥൻ. സ്ഥാനപതി. പ്രതിപുരുഷൻ. നിയുക്തൻ."
+      ],
+      "notes": []
+    }
+  ]
+}

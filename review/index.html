@@ -7,7 +7,8 @@
   <title>Kalappurackal Dictionary · Review</title>
   <link rel="stylesheet" href="styles.css?v=6">
   <script src="data.js?v=11" defer></script>
-  <script src="review.js?v=5" defer></script>
+  <script src="editor.js?v=1" defer></script>
+  <script src="review.js?v=6" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -15,7 +16,11 @@
       <h1>Syriac–Malayalam Dictionary</h1>
       <p class="edition">Kalappurackal Anthreyos Malpan <span aria-hidden="true">/</span> 1940</p>
     </div>
-    <button type="button" class="export" id="download" disabled>Download review notes</button>
+    <div class="header-actions">
+      <button type="button" class="export" id="download" disabled>Download review notes</button>
+      <button type="button" class="export" id="edit-queue" hidden>Pending edits</button>
+      <a class="export" id="export-edits" href="editor.php?export=1" hidden>Download approved edits</a>
+    </div>
   </header>
   <main>
     <nav class="letter-nav" aria-label="Syriac dictionary sections">
@@ -64,6 +69,11 @@
       </section>
     </div>
   </main>
+  <dialog id="approval-queue" aria-labelledby="approval-heading">
+    <h2 id="approval-heading">Pending edits</h2>
+    <div id="approval-list"></div>
+    <form method="dialog"><button>Close</button></form>
+  </dialog>
   <noscript>This review interface requires JavaScript.</noscript>
 </body>
 </html>

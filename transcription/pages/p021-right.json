@@ -1,0 +1,698 @@
+{
+  "schema": 1,
+  "id": "p021-right",
+  "number": 23,
+  "pdf_page": 21,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p021-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܲܨ"
+        },
+        {
+          "type": "variant",
+          "text": "ܢܲܐܠܘܿܨ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܠܲܨ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܠܨܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഞെരുക്കം. പീഡനം. ദുഃഖം. ദുരിതം. നിർബ്ബന്ധം. രോഗം. വ്യാധി. ഇടുക്കുള്ള സ്ഥലം. ആവശ്യം. ഇടുക്കം. ",
+        {
+          "syr": "ܕܠܵܐ ܡܸܢ ܐܘܼܠܨܵܢܵܐ"
+        },
+        " നിർബ്ബന്ധം കൂടാതെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܠܘܿܨܵܐ"
+        }
+      ],
+      "gloss": [
+        "പീഡിപ്പിക്കുന്നവൻ. ഞെരുക്കം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܝܼܨܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിർബ്ബന്ധിക്കപ്പെട്ടവൻ. പീഡിപ്പിക്കപ്പെട്ടവൻ. ഇടുക്കുള്ള. അടിയന്തിരമുള്ള. ",
+        {
+          "syr": "ܐܲܠܝܼܨ̈ܵܬ݂ܵܐ"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " പ്രത്യേകം ആവശ്യപ്പെട്ടവ. ",
+        {
+          "syr": "ܟܪܝܼܗܵܐ ܐܲܠܝܼܨܵܐ"
+        },
+        " മരിക്കാറായവൻ. ",
+        {
+          "syr": "ܐܵܬܘܼܬܵܐ ܐܲܠܝܼܨܬܵܐ"
+        },
+        " ഹ്രസ്വാക്ഷരം. ",
+        {
+          "syr": "ܐܲܠܝܼܨ ܝܸܨܪܵܐ"
+        },
+        " ആഗ്രഹവശഗൻ. ",
+        {
+          "syr": "ܒܹܝܬ݂ ܐܲܠܝܼܨܵܐ"
+        },
+        " കാരാഗൃഹം."
+      ],
+      "notes": [
+        "Check the pointing in the examples after the feminine plural."
+      ]
+    },
+    {
+      "id": "p021-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܝܼܨܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഞെരുക്കം. ഇടുക്കം. ആവശ്യകത. നിർഗ്ഗതി. കഠിനവ്യാധി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܝܼܨܵܐܝܼܬ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܠܨܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ആവശ്യമായിട്ടു്. നിർബ്ബന്ധമായിട്ടു്. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Read the Syriac expression that wraps onto the next line."
+      ]
+    },
+    {
+      "id": "p021-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܠܨܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആവശ്യമുള്ള. ",
+        {
+          "syr": "ܐܵܠܨܵܝ̈ܵܬ݂ܵܐ"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " കൂടിയേ കഴിയൂ എന്നുള്ളവ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܠܨܵܝ ܐܝܼܬ݂ܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉണ്ടായേ കഴിയൂ എന്ന വസ്തു. അവശ്യസത്യം. ദൈവം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܠܨܵܝܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܠܨܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആവശ്യം. ആവശ്യകത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܡܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܡܵܘܵܬܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܡܵܗܹ̈ܐ"
+        },
+        ") അമ്മ. അധിപ. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") കിരീടം. ഉച്ചി. ആരംഭം. ഉറവ. ",
+        {
+          "syr": "ܐܸܡܵܐ ܕܐ̄ܪ̈ܵܙܹܐ"
+        },
+        " ദിവ്യകൂദാശകളുടെ – ദിവ്യരഹസ്യങ്ങളുടെ തള്ള – ഉറവ, അതായതു്: ജ്ഞാനസ്നാനം. ",
+        {
+          "syr": "ܐܸܡܵܐ ܕܲܡܕܝܼ̈ܢܵܬ݂ܵܐ"
+        },
+        " പ്രധാന പട്ടണം. തലസ്ഥാനപട്ടണം. ",
+        {
+          "syr": "ܐܸܡܵܐ ܕܡܲܝ̈ܵܐ"
+        },
+        " കുളം. വെള്ളപ്പാത്തി. ",
+        {
+          "syr": "ܐܸܡܵܐ ܕܲܡܗܲܝܡܢ̈ܵܢܹܐ"
+        },
+        " തിരുസഭ. ",
+        {
+          "gap": "untranscribed"
+        },
+        " കന്യകാസ്ത്രീ മറിയം. ",
+        {
+          "gap": "untranscribed"
+        },
+        " – കിഴക്കു്. ",
+        {
+          "syr": "ܕܪܹܫܵܐ"
+        },
+        " – തലയുടെ ഉച്ചി. ",
+        {
+          "syr": "ܕܫܲܬ݂ܝܘܼܬܵܐ"
+        },
+        " – ഭോജനപ്രിയം. ദുരാഗ്രഹം. ",
+        {
+          "gap": "untranscribed"
+        },
+        " – കടൽ. ",
+        {
+          "gap": "untranscribed"
+        },
+        " – ഒരു വാദ്യക്കരു."
+      ],
+      "notes": [
+        "The examples continue in the right column. Check the pointing of the compounds and read the four marked Syriac expressions."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p021-r-011",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܡܵܗܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാതൃക. അമ്മയ്ക്കടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-012",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܒܵܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഇൻഡ്യൻ പഴങ്ങൾ കൊണ്ടുണ്ടാക്കുന്ന ഒരുതരം ഭക്ഷണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-013",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܒܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പ്രസംഗപീഠം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-014",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܒܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܸܡܦܵܐ ܘܫܪܵܓܵܐ"
+        },
+        " വിളക്കു്."
+      ],
+      "notes": [
+        "Check the first Syriac synonym and the form after waw."
+      ]
+    },
+    {
+      "id": "p021-r-015",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܒܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܩܲܢܝܵܐ"
+        },
+        " ചൂരൽച്ചെടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-016",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܒܲܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കൂമ്പാരം. കൂട്ടം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-017",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܐܡܲܕ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܡܲܕ"
+        }
+      ],
+      "gloss": [
+        "ഓടിയൊളിച്ചു. ഓടിമാറി. ഒഴിഞ്ഞുപോയി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-018",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܲܕ"
+        }
+      ],
+      "gloss": [
+        "ഒഴിവാക്കി. സ്വാതന്ത്ര്യപ്പെടുത്തി. കഴിവുണ്ടായി. മതിയായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-019",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܝܼܕܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്വാതന്ത്ര്യപ്പെടുത്തപ്പെട്ടവൻ. ഒഴിവാക്കപ്പെട്ടവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-020",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܝܼܕܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒഴിവു്. മാറ്റം. സ്വാതന്ത്ര്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-021",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܘܿܠܘܿܓܝܼܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " വിശ്വാസപ്രഖ്യാപനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-022",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܘܿܡܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܡܘܿܡܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മാതൃക. അച്ചു്. കര. മോതിരത്തിന്റെ കല്ലു വയ്ക്കുന്ന സ്ഥലം. മൃഗങ്ങളുടെ മുഖത്തൊട്ടി. (കടിക്കാതിരിക്കാൻ)"
+      ],
+      "notes": [
+        "Check the third Malayalam gloss and the first vowel of each Syriac form."
+      ]
+    },
+    {
+      "id": "p021-r-023",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരുതരം പല്ലി. ",
+        {
+          "syr": "ܥܲܪܘܿܪܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-024",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܘܿܢܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ചെറിയഗ്രാമം. ചെറിയ വാസസ്ഥലം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-025",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܘܿܣܛܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരു തരം ചീര."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-026",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܵܙܘܿܢܵܐܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " കചച്ഛേദം ചെയ്യപ്പെട്ട സ്ത്രീകൾ."
+      ],
+      "notes": [
+        "Check whether the first Malayalam word has a doubled consonant in print."
+      ]
+    },
+    {
+      "id": "p021-r-027",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܙܲܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പൊക്കം കുറഞ്ഞവൻ. (",
+        {
+          "syr": "ܐܲܫܬܵܐ ܘܙܲܪܬܵܐ"
+        },
+        ")"
+      ],
+      "notes": [
+        "Check the pointing of the two words in parentheses."
+      ]
+    },
+    {
+      "id": "p021-r-028",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܹܝܢ"
+        }
+      ],
+      "gloss": [
+        "ആമ്മേൻ. ",
+        {
+          "syr": "ܐܸܡܹܝܢ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-029",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܝܼܫܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കുളം. ഓലി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-r-030",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܡܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܡܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " തെരുവു്. അടിക്കുന്ന ചൂലു്. തീക്കരണ്ടി. തീമാറ്റുന്ന ചട്ടുകം. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Read the final word at the top of printed page 24 and verify the points on all three forms."
+      ],
+      "continuation": "p022-left.xml#left"
+    }
+  ]
+}

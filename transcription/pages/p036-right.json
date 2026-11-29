@@ -1,0 +1,718 @@
+{
+  "schema": 1,
+  "id": "p036-right",
+  "number": 53,
+  "pdf_page": 36,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p036-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܢܵܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " ചവിട്ടുപടി. വാതിൽപ്പടി."
+      ],
+      "notes": [
+        "The letter before final alaph reads qoph. Check the vowel points."
+      ]
+    },
+    {
+      "id": "p036-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܣܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ:",
+          "expanded": "സ്ത്രീലിംഗം:"
+        },
+        " ചെറിയ സുഗന്ധ തൈലക്കുപ്പി. പളുങ്കുപാത്രം. കുടം. കലശം."
+      ],
+      "notes": [
+        "Check the exact form before taw."
+      ]
+    },
+    {
+      "id": "p036-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܥܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܥܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ:",
+          "expanded": "സ്ത്രീലിംഗം:"
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܹܝܥܹ̈ܐ"
+        },
+        " മുട്ടകൾ. ",
+        {
+          "syr": "ܒܹܥܹ̈ܐ"
+        },
+        " വൃഷണങ്ങൾ. ",
+        {
+          "syr": "ܒܹܥܵܬ݂ܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܝܥܵܬ݂ܵܐ"
+        },
+        ") മുട്ട. അണ്ഡം. വൃഷണം. ഉച്ചി. അറ്റം. മുകൾഭാഗം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܥܬܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "അണ്ഡാകാരമായുള്ള. നേരേ ഉച്ചിയിലുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܥܬܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി: മുട്ടയ്ക്കു തുല്യമായ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ:",
+          "expanded": "സ്ത്രീലിംഗം:"
+        },
+        " പുള്ളിക്കുത്തു്. മറുകു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܐܪܘܿܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܝܪܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ:",
+          "expanded": "ഗ്രീക്ക് ഭാഷ:"
+        },
+        " ",
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " ഒരുവസ്ത്രം. സന്യാസവസ്ത്രം. മെത്രാൻമുടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܐܪܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܝܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ:",
+          "expanded": "സ്ത്രീലിംഗം:"
+        },
+        " കോട്ട. കൊത്തളം. അരമന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܘܪܲܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " സന്യാസവസ്ത്രം ധരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഫലശൂന്യമായ. മരുഭൂമിയായ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܝܼܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദുഷ്ടൻ. ദുഃഖിതൻ. നിർഭാഗ്യൻ. ",
+        {
+          "syr": "ܒܝܼܫ ܓܲܕܵܐ"
+        },
+        " ദുർഭഗൻ. ",
+        {
+          "syr": "ܒܝܼܫ ܒܝܼܫ"
+        },
+        " വളരെമോശമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܝܼܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "സാധു. നിർദ്ധനൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܝܼܫܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܝܼܫܲܬ݂ ܓܲܕܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൂത്രി."
+      ],
+      "notes": [
+        "Check both printed Syriac forms and the Malayalam word."
+      ]
+    },
+    {
+      "id": "p036-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂"
+        }
+      ],
+      "gloss": [
+        "സുറിയാനി അക്ഷരമാലയിലെ രണ്ടാം അക്ഷരം. ",
+        {
+          "syr": "ܒܲܝܬܵܐ"
+        },
+        " ന്റെ ലോപം. ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " അ. പക്കൽ. ആൽ. വഴിയായി. ഉള്ളിൽ. കൂടെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܟܹܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "കരഞ്ഞു. കേണു. ",
+        {
+          "syr": "ܒܹܝܬ݂ ܒܟ݂ܵܐ"
+        },
+        " കരയുന്നവരുടെ ഭവനം. വിലാപം. മരിച്ചവരെക്കുറിച്ചുള്ള പ്രലാപം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܟ݂ܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ: കം:",
+          "expanded": "ശബ്ദകർമ്മണി:"
+        },
+        " പ്രലപിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟ݂ܝܼ"
+        }
+      ],
+      "gloss": [
+        "അധികം കരഞ്ഞു. വാവിട്ടു നിലവിളിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p036-r-018",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܟ݂ܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-019",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܟ݂ܝܼ"
+        }
+      ],
+      "gloss": [
+        "കരയിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-020",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܟ݂ܵܬ݂ܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܟ݂ܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "രോദനം. കരച്ചിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-021",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "കരയിക്കുന്നവൻ. കരച്ചിൽ വരുത്തുന്നവൻ. ",
+        {
+          "syr": "ܢܸܫܹ̈ܐ ܒܲܟܵܝܵܬ݂ܵܐ"
+        },
+        " (മരിച്ച വീട്ടിൽ) കൂലിക്കായി കരയുന്ന സ്ത്രീകൾ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-022",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܟ݂ܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കരച്ചിൽ വരുത്തുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-023",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܟ݂ܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "പൂവൻകോഴി. (",
+        {
+          "printed": "സ്ത്രീ:",
+          "expanded": "സ്ത്രീലിംഗം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܟ݂ܬܵܐ"
+        },
+        ")."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-024",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟܠܘܿܪ̈ܝܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ:",
+          "expanded": "സ്ത്രീലിംഗം:"
+        },
+        " (",
+        {
+          "printed": "ഏക.",
+          "expanded": "ഏകവചനം."
+        },
+        " ഇല്ല) പഴുക്കാത്ത മുന്തിരിങ്ങാകൾ. പുളിയുള്ള ഭക്ഷാഫലങ്ങൾ."
+      ],
+      "notes": [
+        "Check the full headword and the older spelling of the last gloss."
+      ]
+    },
+    {
+      "id": "p036-r-025",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "എത്രയ്ക്കു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-026",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟܡܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܹܐܟ݂ܡܘܿܣ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܐܟ݂ܡܘܿܣ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܟ݂ܡܘܿܣ"
+        },
+        ". ",
+        {
+          "syr": "ܒܹܐܟܡܘܿܣ"
+        },
+        ") ",
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " മഷിക്കുപ്പി."
+      ],
+      "notes": [
+        "Check the exact differences among the five spellings."
+      ]
+    },
+    {
+      "id": "p036-r-027",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܟܲܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܟ݂ܲܪ"
+        }
+      ],
+      "gloss": [
+        "ആദ്യമുണ്ടായി. കാലത്തിന്നു മുമ്പു പഴുത്തു. മൂക്കാതെ പഴുത്തു. കടിഞ്ഞൂലായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-028",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܟ݂ܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " കടിഞ്ഞൂൽപുത്രനായി. (അ.) കാലത്തിന്നു മുൻപേ പാകം വന്നു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-029",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟ݂ܲܪ"
+        }
+      ],
+      "gloss": [
+        "ഒന്നാമനായി വന്നു. മുൻകൂട്ടി വന്നു. മുമ്പനായി. കടിഞ്ഞൂൽ ഫലം എടുത്തു. ",
+        {
+          "syr": "ܩܲܕܸܡ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-030",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܟ݂ܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "കടിഞ്ഞൂൽപുത്രൻ. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") കുർബാനയിൽ കൂദാശചെയ്യപ്പെടുന്ന ഓസ്തി. ചെറുപ്രായമുള്ള മൃഗക്കുട്ടികൾ. മിശിഹാ. പ്രഥമൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-031",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܟ݂ܪܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ആദ്യമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-032",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܟ݂ܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കടിഞ്ഞൂൽ സ്ഥാനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-033",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟ݂ܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " ഒട്ടകക്കുട്ടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p036-r-034",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟ݂ܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒന്നാമത്തെ ഫലം. കടിഞ്ഞൂൽ ഫലം. (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ആദ്യ ഫലങ്ങൾ.) ",
+        {
+          "syr": "ܥܹܐܕܵܐ ܒܲܟ݂ܪܵܐ"
+        },
+        " കർത്താവിന്റെ പിറവിത്തിരുന്നാൾ."
+      ],
+      "notes": []
+    }
+  ]
+}

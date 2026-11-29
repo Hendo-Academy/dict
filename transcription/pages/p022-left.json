@@ -1,0 +1,635 @@
+{
+  "schema": 1,
+  "id": "p022-left",
+  "number": 24,
+  "pdf_page": 22,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p022-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܡܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " പരവിതാനി. ചവക്കാളം. രത്നക്കമ്പിളി. പുതപ്പു്."
+      ],
+      "notes": [
+        "Check the two middle Malayalam glosses."
+      ]
+    },
+    {
+      "id": "p022-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܐܡܲܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܡܲܢ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܗܲܡܸܢ"
+        },
+        ". ",
+        {
+          "syr": "ܐܝܼܡܸܢ"
+        },
+        ") ശ്രദ്ധാലുവായി. നിലനിൽപ്പുള്ളവനായി. നിരന്തരനായി. ",
+        {
+          "syr": "ܩܲܘܝܼ"
+        },
+        ". ",
+        {
+          "syr": "ܟܲܬܲܪ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬ݂ܐܸܡܲܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " (വി. ",
+        {
+          "syr": "ܠ"
+        },
+        ". ",
+        {
+          "syr": "ܒ"
+        },
+        ". ",
+        {
+          "syr": "ܥܲܠ"
+        },
+        ")"
+      ],
+      "notes": [
+        "Check the vowels and the label before the three prepositions."
+      ]
+    },
+    {
+      "id": "p022-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬ݂ܐܲܡܲܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܡܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കരകൗശലക്കാരൻ. താന്ത്രികൻ. പണിക്കാരൻ. നിപുണൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܡܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിദ്യ. നിപുണത. കരകൗശലം. സൂത്രപ്പണി. തൊഴിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܡܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിദ്യയ്ക്കടുത്ത. സൂത്രപ്പണിക്കടുത്ത. ന: സാധ്യകാരണം. വിദ്യാനിപുണൻ."
+      ],
+      "notes": [
+        "Check the first Malayalam gloss and the word before കാരണം."
+      ]
+    },
+    {
+      "id": "p022-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܡܵܢܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "സൂത്രത്തിൽ. ശാസ്ത്രപ്രകാരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܝܼܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഇടവിടാതെയുള്ള. ശാശ്വതമായ. സ്ഥിരതയുള്ള. ജാഗ്രതയുള്ള. ",
+        {
+          "syr": "ܗ̄ܘ ܕܠܵܐ ܦܵܣܸܩ ܡܸܢ"
+        },
+        "."
+      ],
+      "notes": [
+        "Verify the verb in the final Syriac phrase."
+      ]
+    },
+    {
+      "id": "p022-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܝܼܢܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ശാശ്വതമായി. സദാ. സ്ഥിരമായി. വിശ്വസ്തതയോടെ. മുഴുവനെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܡܹܝܢ"
+        }
+      ],
+      "gloss": [
+        "സത്യമായിട്ടു്. നിശ്ചയമായിട്ടു്. സമ്മതവാക്കു്. ആമ്മേൻ. അങ്ങനെയാകട്ടെ. ",
+        {
+          "syr": "ܒܐܸܡܹܝܢ ܕܲܦܠܵܢ"
+        },
+        " ഇന്നവന്റെ സമ്മതത്തോടെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܝܼܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിലനിൽപ്പു്. സ്ഥിരത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ശാസ്ത്രം. ",
+        {
+          "syr": "ܪܲܒܬܵܐ"
+        },
+        " – (വലിയ വിദ്യ.) രസവാദം. രസസിദ്ധി. ",
+        {
+          "syr": "ܕܐܲܣܝܘܼܬܵܐ"
+        },
+        " – വൈദ്യശാസ്ത്രം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "നദി. മല. മല്ലൻ, നിവാസി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പ്രകൃതി. തരം. പദവി. വിദ്യ. സൂത്രപ്പണി. തൊഴിൽ. ക്രമം. പ്രവൃത്തി. ഉദ്യോഗം. നില. സ്ഥിതി. ",
+        {
+          "syr": "ܐܲܩܡܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p022-l-016",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പണിക്കാരൻ. ",
+        {
+          "syr": "ܐܘܼܡܵܢܵܐ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-017",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܵܢܹ̈ܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ഒരു ജനത്തിന്റെ പേരു്. മല്ലന്മാർ."
+      ],
+      "notes": [
+        "Check the vowels and the placement of the plural points."
+      ]
+    },
+    {
+      "id": "p022-l-018",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܝܼܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "വെള്ളത്തടാകം. ജലാശയം. ",
+        {
+          "syr": "ܕܒܹܝܢܵܐ"
+        },
+        " (ചണം മുതലായവ ചീകുന്ന, പല്ലുള്ള) ഇരുമ്പു ചീപ്പു്."
+      ],
+      "notes": [
+        "Verify the final consonant of the Syriac compound."
+      ]
+    },
+    {
+      "id": "p022-l-019",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܝܼܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " ",
+        {
+          "syr": "ܐܵܡܝܼܬܵܐ"
+        },
+        " ഒ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-020",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܩܘܿܣܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വീടുകളും മതിലുകളും പൂശുന്ന ഒരുതരം കുമ്മായം. ജനൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-021",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܩܘܿܣܵܐ ܡܲܝ"
+        }
+      ],
+      "gloss": [
+        "നാരങ്ങാവെള്ളം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-022",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܩܘܿܦܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഒരുതരം വെളുത്ത കല്ലു്. വെള്ളീയം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-023",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܦܲܪܟܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കാവൽപ്പടയാളികൾ."
+      ],
+      "notes": [
+        "Verify pe and the pointing on kaph."
+      ]
+    },
+    {
+      "id": "p022-l-024",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܨܵܐ"
+        }
+      ],
+      "gloss": [
+        "പച്ചമാംസം. അച്ചാർ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-l-025",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܩܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " അളുക്കു്. പല്ലി. അരണ. ഓന്തു്."
+      ],
+      "notes": [
+        "Check the initial Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p022-l-026",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܐܡܲܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܡܲܪ"
+        }
+      ],
+      "gloss": [
+        "പറഞ്ഞു. പാടി. വിവരിച്ചു. അറിയിച്ചു. ചോദിച്ചു. ഉത്തരം നൽകി. കല്പിച്ചു. ",
+        {
+          "syr": "ܐܸܡܲܪ ܡܸܢ ܠܸܒܹܗ"
+        },
+        " മനഃപാഠം ചൊല്ലി. നിശ്ചയമില്ലാത്ത സംഗതി സംസാരിച്ചു. ",
+        {
+          "syr": "ܡܸܢ ܨܒܘܼܬ݂ ܢܲܦܫܹܗ"
+        },
+        " – സ്വയമേവ പറഞ്ഞു. ",
+        {
+          "syr": "ܒܢܲܦܫܹܗ"
+        },
+        ". ",
+        {
+          "syr": "ܒܠܸܒܹܗ"
+        },
+        " – വിചാരിച്ചു. ",
+        {
+          "syr": "ܒܡܸܠܬܵܐ"
+        },
+        " – ഒരു (സംഗതി) വചനം മാത്രം പറഞ്ഞു. ",
+        {
+          "syr": "ܐܵܡܲܪ ܐ̄ܢܵܐ"
+        },
+        " അതായതു്. ",
+        {
+          "syr": "ܠܡܹܐܡܲܪ"
+        },
+        " അതായതു്. ",
+        {
+          "syr": "ܐܸܡܲܪ ܒܲܩܕܲܡ"
+        },
+        " പ്രവചിച്ചു. ",
+        {
+          "gap": "untranscribed"
+        },
+        " ഒറ്റ വാക്കായി പറഞ്ഞാൽ. ",
+        {
+          "syr": "ܡܟܲܐ ܠܡܹܐܡܲܪ"
+        },
+        " ചുരുക്കിപ്പറഞ്ഞാൽ. ",
+        {
+          "gap": "untranscribed"
+        },
+        " എങ്ങനെയെന്നാൽ. ",
+        {
+          "syr": "ܐܲܝܟ݂ ܕܠܡܹܐܡܲܪ"
+        },
+        " ദൃഷ്ടാന്തമായി പറഞ്ഞാൽ."
+      ],
+      "notes": [
+        "Check the vowel points in the phrases and read the two marked examples."
+      ]
+    },
+    {
+      "id": "p022-l-027",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬ݂ܐܲܡܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " ",
+        {
+          "syr": "ܡܸܬ݂ܐܲܡܪܵܢܵܐ ܕ"
+        },
+        " .... പോൽ. എന്നു പറയപ്പെടുന്നു."
+      ],
+      "notes": [
+        "Check the consonant before the final alaph of the inline form."
+      ]
+    },
+    {
+      "id": "p022-l-028",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പറയുന്നവൻ. പ്രസംഗി. പാട്ടുകാരൻ. ഒരു കാര്യത്തിൽ ഉത്സാഹി."
+      ],
+      "notes": [
+        "The final Malayalam gloss continues on printed page 25."
+      ],
+      "continuation": "p022-right.xml#left"
+    }
+  ]
+}

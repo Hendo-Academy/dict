@@ -1,0 +1,852 @@
+{
+  "schema": 1,
+  "id": "p022-right",
+  "number": 25,
+  "pdf_page": 22,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p022-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܡܘܿܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സംസാരം. പ്രസംഗം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പറയപ്പെട്ട. വിവരിക്കപ്പെട്ട. (",
+        {
+          "printed": "പേ",
+          "expanded": "പേർഷ്യൻ ഭാഷ"
+        },
+        ") അധിപതി. സേനാപതി. “അമ്മീറാ” (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܡܝܼܪܹ̈ܐ"
+        },
+        ")"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܝܼܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അലങ്കാരശാസ്ത്രം. വാക്ചാതുര്യം. അമ്മീറായുടെ സ്ഥാനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܹܐܡܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രസംഗം. പ്രസ്താവന. പുസ്തകം. പ്രബന്ധം. വാചകം. പദ്യം. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Read the two Syriac glosses after പദ്യം."
+      ]
+    },
+    {
+      "id": "p022-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬ݂ܐܲܡܪܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പറയപ്പെടുന്ന. വാച്യ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬ݂ܐܲܡܪܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വചനം. വാക്കു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬ݂ܐܲܡܪܵܢܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "വാച്യമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܠܵܐ ܡܸܬ݂ܐܲܡܪܵܢܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "അവാച്യമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " ",
+        {
+          "syr": "ܡܲܪ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܡܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܡܲܪ"
+        },
+        ") കുഞ്ഞാടു്. ചെമ്മരിയാട്ടിൻകുട്ടി. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") നിഷ്കപടൻ. (",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܸܡܲܪܬܵܐ"
+        },
+        ")"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܡܪܘܿܣܘܿܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܡܪܘܿܣܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܡܪܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കൊച്ചുകുഞ്ഞാടു്. ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܸܡܪܘܿܣܬܵܐ"
+        },
+        ". ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܡܪܘܿܣܝܼܬ݂ܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܡܪܘܿܣܵܬ݂ܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the points of the three headwords and the feminine and plural endings."
+      ]
+    },
+    {
+      "id": "p022-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܡܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܡ̈ܘܵܬ݂ܵܐ"
+        },
+        ") ജനം. ജാതി. വംശം, വക, ക്രമം, വിധം, തരം, ക്ലാസ്സു്. ",
+        {
+          "syr": "ܐܲܪܒܲܥ ܐܸܢܹܝܢ ܐܸܡ̈ܘܵܬ݂ܵܐ ܕܒܘܼܥ̈ܵܬ݂ܵܐ"
+        },
+        " ചോദ്യങ്ങൾ നാലുതരമാകുന്നു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܡܵܪܵܐܣ"
+        },
+        ") കാണ. ഓട. ഗട്ടർ."
+      ],
+      "notes": [
+        "Check the points and the suffix of the plural."
+      ]
+    },
+    {
+      "id": "p022-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܡܵܐ"
+        },
+        " ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܡܹ̈ܐ"
+        },
+        ") ഭുജം. മുഴം. കൈത്തണ്ടു്. ",
+        {
+          "gap": "untranscribed"
+        },
+        " വിവിധ പരിമാണമുള്ള വസ്തുക്കൾ."
+      ],
+      "notes": [
+        "Read the pair of Syriac forms after കൈത്തണ്ടു്."
+      ]
+    },
+    {
+      "id": "p022-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܡܗܵܬ݂ܵܐ"
+        },
+        ") ദാസി. ",
+        {
+          "syr": "ܕܪܲܟܘܼܬ݂ ܐܲܡܗܘܼܬܵܐ"
+        },
+        " ദാസിയുടെ തൊഴിൽ, ദാസ്യവൃത്തി."
+      ],
+      "notes": [
+        "Check the first word in the compound and the plural pointing."
+      ]
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p022-r-016",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ന.",
+          "expanded": "നാമം."
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " ",
+        {
+          "syr": "ܐܲܡܝܼܬܵܐ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-017",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܡܲܬ݂ܝ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܡܵܬ݂ܵܐ"
+        },
+        ") ",
+        {
+          "printed": "ക്രി. വി.",
+          "expanded": "ക്രിയാവിശേഷണം:"
+        },
+        " എപ്പോൾ. ",
+        {
+          "syr": "ܐܸܡܲܬ݂ܝ ܠܐܸܡܲܬ݂ܝ"
+        },
+        " എല്ലായ്പ്പോഴും. ",
+        {
+          "syr": "ܐܸܡܲܬ݂ܝ"
+        },
+        " .... ",
+        {
+          "syr": "ܕ"
+        },
+        " ... മ്പോൾ. ",
+        {
+          "syr": "ܐܝܼܬ݂ ܐܸܡܲܬ݂ܝ ܕ"
+        },
+        " ചിലപ്പോൾ. അപ്പോഴെല്ലാം. ",
+        {
+          "syr": "ܟܠ ܐܸܡܲܬ݂ܝ"
+        },
+        " എല്ലാ നേരത്തും. ",
+        {
+          "syr": "ܐܸܡܲܬ݂ܝ ܕܹܝܢ"
+        },
+        " കൊള്ളാമായിരുന്നു. ",
+        {
+          "syr": "ܥܕܲܡܵܐ ܠܐܸܡܲܬ݂ܝ"
+        },
+        " എത്രനാളത്തേക്കു്. ",
+        {
+          "syr": "ܕܐܸܡܲܬ݂ܝ"
+        },
+        " ആ സമയത്തു്."
+      ],
+      "notes": [
+        "Check the inflection in parentheses and the Syriac before കൊള്ളാമായിരുന്നു."
+      ]
+    },
+    {
+      "id": "p022-r-018",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി. വി.",
+          "expanded": "ക്രിയാവിശേഷണം:"
+        },
+        " ഒ. ആയാലും, ഉം, ഏതായാലും, എങ്ങനെയായാലും, എപ്പോഴായാലും. എങ്കിലും."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-019",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܢܗܘܿ ܕ"
+        }
+      ],
+      "gloss": [
+        ".... ",
+        {
+          "printed": "ക്രി. വി.",
+          "expanded": "ക്രിയാവിശേഷണം:"
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-020",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܢ"
+        }
+      ],
+      "gloss": [
+        "ചിലപ്പോൾ ",
+        {
+          "syr": "ܠܵܐ"
+        },
+        " യുടെ സ്ഥാനത്തിൽ വരും. ",
+        {
+          "printed": "ദൃ.",
+          "expanded": "ദൃഷ്ടാന്തം."
+        },
+        " ",
+        {
+          "syr": "ܐܸܢ ܐܸܬܸܠ ܠܥܲܝ̈ܢܲܝ ܫܸܢܬܵܐ"
+        },
+        " എന്റെ കണ്ണുകൾക്കു് ഞാൻ മയക്കം നൽകുകയില്ല."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-021",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܢ ܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-022",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܵܐܒܝܼܒܲܙܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " രാശിചക്രത്തിൻ മുകളിൽ അഥവാ ഭൂഗോളരേഖയുടെ മീതെയുള്ള ഭാഗം."
+      ],
+      "notes": [
+        "The enlarged scan shows a second beth before zayn. Verify the vowel points."
+      ]
+    },
+    {
+      "id": "p022-r-023",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܵܐܠܘܿܓܝܼܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "syr": "ܦܚܲܡܘܼܬܵܐ"
+        },
+        " താരതമ്യപ്പെടുത്തൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-024",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܵܐܠܘܿܓܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "താരതമ്യപ്പെടുത്തുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-025",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܵܐܠܘܿܛܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " വിഭാഗിക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-026",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܵܐܠܘܿܣܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "syr": "ܫܪܵܝܵܐ"
+        },
+        " വിഭാഗം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-027",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܒܲܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܚܘܼܛܵܐ"
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        " തൂക്കുനൂൽ."
+      ],
+      "notes": [
+        "Read the second Syriac word in the gloss."
+      ]
+    },
+    {
+      "id": "p022-r-028",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܓܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മൂക്കു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-029",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പ്ര. നാ.",
+          "expanded": "പ്രതിനാമം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܚܢܲܢ"
+        },
+        ") ",
+        {
+          "printed": "ദ്വിലി.",
+          "expanded": "ദ്വിലിംഗം:"
+        },
+        " ഞാൻ. ",
+        {
+          "syr": "ܐܸܢܵܐ ܐ̱ܢܵܐ"
+        },
+        " ഞാൻ തന്നെ. ഞാൻ തന്നെയാകുന്നു. ",
+        {
+          "syr": "ܐܸܢܵܐ ܗ̄ܘ"
+        },
+        " ഞാനാകുന്നു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-030",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܲܕ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܢܲܕ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p022-r-031",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܕܝܼܩܛܝܼܘܿܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܢܕܸܩܛܝܼܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ല",
+          "expanded": "ലത്തീൻഭാഷ"
+        },
+        ") പതിനഞ്ചു വർഷക്കാലം."
+      ],
+      "notes": [
+        "Check the vowel points that distinguish the two forms."
+      ]
+    },
+    {
+      "id": "p022-r-032",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܢܕܪܘܿܡܝܼܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "നക്ഷത്രരൂപമുള്ള."
+      ],
+      "notes": [
+        "Check the final medial consonant and its points."
+      ]
+    }
+  ]
+}

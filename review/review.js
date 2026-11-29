@@ -15,6 +15,7 @@ const storageKey = "kalappurackal-review-notes-v1";
 let notes = {};
 let zoom = 100;
 let current;
+let editSession = null;
 const alphabet = [
   ["ܐ", "Alap"], ["ܒ", "Beth"], ["ܓ", "Gamal"], ["ܕ", "Dalath"],
   ["ܗ", "He"], ["ܘ", "Waw"], ["ܙ", "Zayn"], ["ܚ", "Heth"],
@@ -123,6 +124,7 @@ function noteEditor(entry) {
 
 function entryCard(entry) {
   const card = element("article", "entry");
+  card.dataset.entry = entry.id;
   const meta = element("div", "entry-meta");
   meta.append(element("span", "entry-id", entry.id));
   if (entry.continued) meta.append(element("span", "entry-location", "Continued"));
@@ -149,7 +151,7 @@ function entryCard(entry) {
     editorial.append(...entry.notes.map(note => element("li", "", note)));
     copy.append(editorial);
   }
-  copy.append(noteEditor(entry));
+  copy.append(editSession ? browserEditor(entry) : noteEditor(entry));
   card.append(copy);
   return card;
 }
@@ -268,3 +270,18 @@ get("split-view").addEventListener("click", event => {
 });
 window.addEventListener("hashchange", () => openPage());
 openPage();
+
+if (location.protocol === "https:" || location.protocol === "http:") {
+  editRequest().then(session => {
+    editSession = session;
+    if (session.approver) {
+      get("export-edits").hidden = false;
+      const queue = get("edit-queue");
+      queue.hidden = false;
+      queue.addEventListener("click", openApprovalQueue);
+    }
+    showEntries();
+  }).catch(() => {
+    // The reader and existing browser notes work without an editor account.
+  });
+}

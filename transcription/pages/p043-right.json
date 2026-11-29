@@ -1,0 +1,842 @@
+{
+  "schema": 1,
+  "id": "p043-right",
+  "number": 67,
+  "pdf_page": 43,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p043-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܪܟ݂ܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആശീർവ്വാദം. വാഴ്ത്തൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܪܲܟ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " വാഴ്വു കൈക്കൊണ്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܪܟ݂ܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആശീർവ്വാദാർഹൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܟܡܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബ്രാഹ്മണൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܟܲܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "മക്കിൾപ്പു്."
+      ],
+      "notes": [
+        "Check the headword points and the Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p043-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܲܡ"
+        }
+      ],
+      "gloss": [
+        "എന്നാൽ. എങ്കിലും. സാക്ഷാൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܪܘܿܡ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܪܲܡ"
+        }
+      ],
+      "gloss": [
+        "പുഴു, ചിതൽ, ചാഴി മുതലായതു കടിച്ചു, കരണ്ടു, ക്ഷയിപ്പിച്ചു. (വഞ്ചം, ദീനം, പരീക്ഷ, ദുഃഖം) ബാധിച്ചു."
+      ],
+      "notes": [
+        "Check the first noun in parentheses."
+      ]
+    },
+    {
+      "id": "p043-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܪܸܡ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܸܡ"
+        }
+      ],
+      "gloss": [
+        "ചിതൽ കരണ്ടു. പുഴുതിന്നു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܪܲܡ"
+        }
+      ],
+      "gloss": [
+        "കർമ്മണി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "കരൾച്ച. പുഴുക്കേടു്. ജീർണ്ണത. (വ്യാക. ",
+        {
+          "syr": "ܦܲܣܩܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܓܲܪܡܵܐ"
+        },
+        " ",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        ")"
+      ],
+      "notes": [
+        "Check the first Malayalam gloss and the two Syriac forms."
+      ]
+    },
+    {
+      "id": "p043-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "അറ",
+          "expanded": "അറബി ഭാഷ"
+        },
+        ") തമക്കുരു. ബ്രുമ്മ. തുളയ്ക്കുന്ന കരു. കൂട്ടിപ്പിരിക്കൽ."
+      ],
+      "notes": [
+        "Check the two historical nouns."
+      ]
+    },
+    {
+      "id": "p043-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܣܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " വല."
+      ],
+      "notes": [
+        "Check the consonant before Taw and the points."
+      ]
+    },
+    {
+      "id": "p043-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܣܝܼ"
+        }
+      ],
+      "gloss": [
+        "തുകൽ ഉറയ്ക്കിട്ടു. തുകൽ ഉറയ്ക്കിടുന്നവന്റെ ജോലി ചെയ്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܥܸܛ"
+        }
+      ],
+      "gloss": [
+        "പിടച്ചു. (കരയ്ക്കിട്ട മത്സ്യത്തെപ്പോലെ) ചാടി. ഇളകി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܲܨ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܢܸܒܪܲܨ"
+        },
+        ") ",
+        {
+          "syr": "ܢܸܒܪܘܿܨ"
+        },
+        " ഉൾപ്രവേശിച്ചു. തുളച്ചു. കിളച്ചു. പ്രസിദ്ധമായി. പുറപ്പെട്ടു. വെളുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܸܨ"
+        }
+      ],
+      "gloss": [
+        "പ്രദർശിപ്പിച്ചു. കാണിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܪܸܨ"
+        }
+      ],
+      "gloss": [
+        "പ്രസിദ്ധമാക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܨܵܐ"
+        }
+      ],
+      "gloss": [
+        "കുഷ്ഠരോഗി. ",
+        {
+          "syr": "ܓܲܪܒܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-020",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܝܼܨܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചിരങ്ങു്. ചൊറി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-021",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܨܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܪܵܨܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܪܵܨܵܐ"
+        }
+      ],
+      "gloss": [
+        "തുളയ്ക്കൽ. കീറൽ. തെളിവാക്കൽ. കുഷ്ഠം."
+      ],
+      "notes": [
+        "Check the pointing of all three printed forms."
+      ]
+    },
+    {
+      "id": "p043-r-022",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܪܨܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "വി.",
+          "expanded": "ക്രിയാവിശേഷണം."
+        },
+        " തെളിവായിട്ടു്. പ്രസിദ്ധമായിട്ടു്. വിശദമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-023",
+      "row": 23,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܪܘܿܩ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܪܲܩ"
+        }
+      ],
+      "gloss": [
+        "മിന്നി. തിളങ്ങി. പ്രകാശിച്ചു. (പല്ലു്) പുളിച്ചു. (കണ്ണു്) മങ്ങി. (നടു, തല) മിന്നി. വെട്ടി."
+      ],
+      "notes": [],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p043-r-024",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മരതകക്കല്ലു്. – ",
+        {
+          "syr": "ܒܲܪܓܵܠܵܐ"
+        },
+        " ഒ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-025",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܪܸܩ"
+        }
+      ],
+      "gloss": [
+        "മിന്നി. മിന്നൽ പുറപ്പെടുവിച്ചു. പ്രകാശിപ്പിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-026",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܬܲܒܪܸܩ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " മിന്നി, പ്രകാശിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-027",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܘܿܩܝܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " പുളിപ്പുള്ളവ. (പല്ലുകൾ)."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-028",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "(നടു, തല) മിന്നൽ. (പല്ലിന്റെ) പുളിപ്പു്. പോളൻ. പഴുക്കാത്ത പരൽ."
+      ],
+      "notes": [
+        "Check the final gloss."
+      ]
+    },
+    {
+      "id": "p043-r-029",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܵܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ചരൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-030",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഇടിമിന്നൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-031",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܩܵܢܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܪܩܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി. ",
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " മിന്നലിന്നടുത്ത. ഇടിമിന്നലിന്നടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-032",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രശ്നം പറയുന്നവൻ. ലക്ഷണം പറയുന്നവൻ. മന്ത്രവാദി. വശീകരിക്കുന്നവൻ. ",
+        {
+          "syr": "ܩܵܨܘܿܡܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-033",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܩܵܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തോടു്. ചാലു്. നദിയും കടലും കൂടിച്ചേരുന്ന സ്ഥലം. വെള്ളത്തറ. വെള്ളക്കുറവുള്ള സ്ഥലം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-034",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܩܘܿܩܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരു വൃക്ഷം. അതിന്റെ പഴം."
+      ],
+      "notes": [
+        "Check the vowels."
+      ]
+    },
+    {
+      "id": "p043-r-035",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ"
+        }
+      ],
+      "gloss": [
+        "തണുത്തു. അയഞ്ഞു. തേഞ്ഞു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-036",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരമാർത്ഥി. നിഷ്കപടൻ. ശുദ്ധൻ. മൂഢൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-037",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܝܼܪܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "വി.",
+          "expanded": "ക്രിയാവിശേഷണം."
+        },
+        " നിഷ്കപടമായി. ചതിവുകൂടാതെ. പരമാർത്ഥതയോടെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-038",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܝܼܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിഷ്കപടത. പരമാർത്ഥത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-039",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭോഷൻ. അജ്ഞൻ. മൂർഖൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-040",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܪܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ഇരച്ചു. കടലിരച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-041",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തരിശുഭൂമി. (",
+        {
+          "syr": "ܒܲܪܵܪܵܐ"
+        },
+        " വനം) പറമ്പു്. പുറമെയുള്ളതു്. പുറവശം. കാടു്. ",
+        {
+          "syr": "ܬܲܪܢܵܓܘܿܠ ܒܲܪܵܐ"
+        },
+        " കാട്ടുകോഴി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-042",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܝܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܪ̈ܵܝܵܬ݂ܵܐ"
+        },
+        ") ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " അർത്ഥങ്ങൾ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-r-043",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܠܒܲܪ"
+        }
+      ],
+      "gloss": [
+        "വി. പുറമെ. പുറത്തു്. ബഹിർഭാഗത്തു്, ",
+        {
+          "syr": "ܕܲܠܒܲܪ"
+        },
+        " പുറമെയുള്ള, അന്യ. ",
+        {
+          "syr": "ܡܸܢ ܠܒܲܪ"
+        },
+        " പുറത്തുനിന്നു്, പുറമെ. ",
+        {
+          "syr": "ܠܒܲܪ ܡܸܢ"
+        },
+        " കൂടാതെ, എന്നിയേ. ",
+        {
+          "syr": "ܥܲܕܲܡܵܐ ܠܒܲܪ"
+        },
+        " നിജമായിട്ടു്, ശാശ്വതമായിട്ടു്."
+      ],
+      "notes": [
+        "The word ബഹിർഭാഗത്തു് crosses into page 68. Check the points of the Syriac examples at the top of that page."
+      ],
+      "continuation": "p044-left.xml#left"
+    }
+  ]
+}

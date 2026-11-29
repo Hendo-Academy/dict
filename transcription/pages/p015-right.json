@@ -1,0 +1,800 @@
+{
+  "schema": 1,
+  "id": "p015-right",
+  "number": 11,
+  "pdf_page": 15,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p015-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܣܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " അസ്ഥി."
+      ],
+      "notes": [
+        "Check the point under waw."
+      ]
+    },
+    {
+      "id": "p015-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܘܣܛܪܵܩܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܘܼܣܛܪܵܚܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ഇഷ്ടിക. ഓടു്. ചുട്ട കളിമണ്ണു്. ഒരു തരം പരിമളം."
+      ],
+      "notes": [
+        "Check the two written forms and their points."
+      ]
+    },
+    {
+      "id": "p015-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܣܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܘܼܣܝܵܣ"
+        },
+        ". ",
+        {
+          "syr": "ܐܘܼܣܝܵܐܣ"
+        },
+        ". ",
+        {
+          "syr": "ܐܘܼܣܝܵܐܣ"
+        },
+        ") സത്യം. സാരം. സത്തു്. കാതൽ. ഗുണം. വസ്തു. സ്വഭാവം. ധനം. സമ്പത്തു്. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Check the three variants in parentheses and the final Syriac form."
+      ]
+    },
+    {
+      "id": "p015-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܣܝܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാതലിന്നടുത്ത."
+      ],
+      "notes": [
+        "Check the headword’s medial points."
+      ]
+    },
+    {
+      "id": "p015-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܣܝܵܝܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "കാതലിന്നടുത്ത പ്രകാരം. കാതലായിട്ടു്. സത്തായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p015-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܬܵܘܣܝܼ"
+        }
+      ],
+      "gloss": [
+        "സ്വഭാവം ധരിക്കപ്പെട്ടു."
+      ],
+      "notes": [
+        "Check whether there is a written alaph before waw."
+      ]
+    },
+    {
+      "id": "p015-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܘܦܲܛܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (കോൺസൽ എന്ന) ഒരു റോമൻ അധികാരി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p015-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܘܦܲܛܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " യാന്റെ ഭാര്യ."
+      ],
+      "notes": [
+        "Check the Syriac points and the printed spelling of യാന്റെ."
+      ]
+    },
+    {
+      "id": "p015-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܘܦܘܿܢܘܿܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "വെള്ളം കൂടിക്കിടക്കുന്ന സ്ഥലം."
+      ],
+      "notes": [
+        "Check the middle Syriac consonants and points."
+      ]
+    },
+    {
+      "id": "p015-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܘܦܘܿܣܛܵܣܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ആൾ. കാതൽ. സ്ഥിതി. മൂർത്തി. (വൈദ്യ) അഴുക്കു്. മട്ടു്."
+      ],
+      "notes": [
+        "Check the spelling of മൂർത്തി and the Syriac vowels."
+      ]
+    },
+    {
+      "id": "p015-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܘܦܘܿܬܹܣܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ഉദ്ദേശ്യം. വാദമുഖം: ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Check the Syriac suffix and transcribe the three following Syriac equivalents."
+      ]
+    },
+    {
+      "id": "p015-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܝܼܪܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܘܿܦܼܪܝܼܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "ഒരു ഔഷധം. കറുപ്പു്. കശകശ. ",
+        {
+          "gap": "untranscribed"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": [
+        "Check both Syriac forms and the cross-reference."
+      ]
+    },
+    {
+      "id": "p015-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܦܼܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܲܪܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܒܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചക്രം. ജലചക്രം."
+      ],
+      "notes": [
+        "Check the consonants and pointing of all three Syriac forms."
+      ]
+    },
+    {
+      "id": "p015-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܦܵܚܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " പൊക്കിളിന്നു താഴെയുള്ള ഭാഗം. നാഭി."
+      ],
+      "notes": [
+        "Check the last consonant before alaph."
+      ]
+    },
+    {
+      "id": "p015-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܦܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        " ചെറു കയിൽ. ഒരുപിന്റു്. സുഗന്ധപ്പെട്ടി. തൈലക്കുപ്പി."
+      ],
+      "notes": [
+        "Check the headword, the four Syriac equivalents, and the old spellings of കയിൽ and പിന്റു്."
+      ]
+    },
+    {
+      "id": "p015-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܘܦܲܪܟܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " കാഴ്ചനിർവ്വാഹകൻ. രാജ്യാധികാരി. അധിപതി."
+      ],
+      "notes": [
+        "Check the headword’s suffix and the Malayalam orthography of the first definition."
+      ]
+    },
+    {
+      "id": "p015-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܘܦܲܪܟܝܼܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " യാന്റെ അധികാരത്തിൽപ്പെട്ട സ്ഥലം. സംസ്ഥാനം."
+      ],
+      "notes": [
+        "Continues at the top of the right column. Check the last three Syriac letters."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p015-r-018",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܨܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പത്തായം. കലവറ."
+      ],
+      "notes": [
+        "Check the marking on ṣadhe."
+      ]
+    },
+    {
+      "id": "p015-r-019",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܩܝܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܘܩܝܼܪܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܘܩܝܼܢܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܘܩܝܼܢܵܐܣ"
+        },
+        ") നങ്കൂരം. ചീനീ. സമുദ്രത്തിന്റെ ആഴം നോക്കുന്ന ചരടു്."
+      ],
+      "notes": [
+        "Check the two forms in parentheses, the Syriac vowels, and the spelling of ചീനീ."
+      ]
+    },
+    {
+      "id": "p015-r-020",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܘܩܝܵܐܢܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܘܩܝܵܢܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " മഹാസമുദ്രം. സാഗരം. വൻകടൽ."
+      ],
+      "notes": [
+        "Check the internal alaph and the vowels of both forms."
+      ]
+    },
+    {
+      "id": "p015-r-021",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܘܩܝܼܢܬܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "ഒരു തരം കുസുമം. പുഷ്പം."
+      ],
+      "notes": [
+        "Check the consonants and internal vowel points."
+      ]
+    },
+    {
+      "id": "p015-r-022",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܿܩܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " തലമുണ്ടു്. Mask. മറവു്. മൊട്ടത്തൊണ്ടു്."
+      ],
+      "notes": [
+        "Check the spelling of മൊട്ടത്തൊണ്ടു്."
+      ]
+    },
+    {
+      "id": "p015-r-023",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കൂട്ടിക്കെട്ടിയ കൈയു്."
+      ],
+      "notes": [
+        "Check the spelling of കൈയു്."
+      ]
+    },
+    {
+      "id": "p015-r-024",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "വെളിച്ചം. പ്രകാശം. ",
+        {
+          "syr": "ܢܘܼܗܪܵܐ"
+        },
+        " (",
+        {
+          "printed": "പേ",
+          "expanded": "പേർഷ്യൻ ഭാഷ"
+        },
+        ") കൈയു്. കരം. ഉള്ളൻകൈയു്. മുഷ്ടി."
+      ],
+      "notes": [
+        "Check whether the second Syriac form is an inline equivalent or a distinct entry."
+      ]
+    },
+    {
+      "id": "p015-r-025",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܘܿܪܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " മണിക്കൂറു്. മണിനേരം. ഘടി. നാഴിക. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Check the two Syriac forms and the final cross-reference."
+      ]
+    },
+    {
+      "id": "p015-r-026",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܪܓܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വിവിധവർണ്ണമുള്ള. പല നിറമുള്ള. ",
+        {
+          "gap": "untranscribed"
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܘܼܪܓܹ̈ܐ"
+        },
+        ") സമുദ്രവർണ്ണക്കല്ലുകൾ."
+      ],
+      "notes": [
+        "Check the headword and its plural, and transcribe the two Syriac forms before the parenthesis."
+      ]
+    },
+    {
+      "id": "p015-r-027",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܿܪܓܵܢܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കരു. ഉപകരണം. അവയവം. കാരണം. മുഖാന്തിരം. (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܘܿܪܓܵܢܹ̈ܐ"
+        },
+        ") ഒരു വാദ്യക്കരു. ഓർഗണം. ",
+        {
+          "gap": "untranscribed"
+        },
+        " വിശറി. ആലവട്ടം. ",
+        {
+          "gap": "untranscribed"
+        },
+        " പഞ്ചേന്ദ്രിയങ്ങൾ."
+      ],
+      "notes": [
+        "Check the points of the plural and the two remaining inline Syriac passages."
+      ]
+    },
+    {
+      "id": "p015-r-028",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܿܪܓܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "വി.",
+          "expanded": "വിശേഷണം:"
+        },
+        " കാരണമായുള്ള. മുഖാന്തിരമായുള്ള. കരുവിന്നടുത്ത. ",
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " ജഡം. ഉടൽ. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Check the Syriac suffix and the final cross-reference."
+      ]
+    },
+    {
+      "id": "p015-r-029",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܪܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " വലിയ സൂചി."
+      ],
+      "notes": [
+        "Check the repeated consonant and the pointing."
+      ]
+    },
+    {
+      "id": "p015-r-030",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܿܪܕܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " തവള. മണ്ഡൂകം; മൃഗങ്ങളുടെ കൊളമ്പിലെ മാർദ്ദവഭാഗം."
+      ],
+      "notes": [
+        "Check the consonants of the headword and the Malayalam spelling of കൊളമ്പിലെ."
+      ]
+    },
+    {
+      "id": "p015-r-031",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܿܪܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മല. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Transcribe the final Syriac equivalent."
+      ]
+    }
+  ]
+}
