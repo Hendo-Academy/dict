@@ -1,1 +1,767 @@
-
+{
+  "schema": 1,
+  "id": "p010-right",
+  "number": 1,
+  "pdf_page": 10,
+  "spread_side": "right",
+  "content": [
+    {
+      "letter": "ܐ"
+    },
+    {
+      "column": "left"
+    },
+    {
+      "id": "p010-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "സ്ത്രീ",
+          "expanded": "സ്ത്രീലിംഗം"
+        },
+        ") സുറിയാനി അക്ഷരമാലയിലെ ആദ്യത്തെ അക്ഷരം; ",
+        {
+          "syr": "ܐ"
+        },
+        " or ",
+        {
+          "syr": "ܐ̄"
+        },
+        " - 1; ",
+        {
+          "syr": "ܐ݈"
+        },
+        " or ",
+        {
+          "syr": "ܐ̖"
+        },
+        " - 1000; ",
+        {
+          "syr": "ܐ̱"
+        },
+        " - 10000; ",
+        {
+          "syr": "ܐ̭"
+        },
+        " - 10000000; എന്നാൽ ഇതിൽ ഏതിന്റെറെയെങ്കിലും മുൻ ഒരു ",
+        {
+          "syr": "ܕ"
+        },
+        " എന്ന അക്ഷരം ചേർത്താൽ, അതു ക്രമസംഖ്യയായി ഭവിക്കും. ",
+        {
+          "printed": "ദൃഷ്ടാ:",
+          "expanded": "ദൃഷ്ടാന്തം:"
+        },
+        " ",
+        {
+          "syr": "ܕܐ"
+        },
+        " ഒന്നാമത്തെ. പദാരംഭത്തിൽ പുള്ളിയില്ലാത്തപ്പോൾ ശബ്ദിക്കയില്ല. ഇത്തരം പദം സമാസിക്കുമ്പോൾ ",
+        {
+          "syr": "ܐ"
+        },
+        " പോകുന്നു. ",
+        {
+          "syr": "ܒܲܪܢܵܫܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "The two marks for 1000 slant in opposite directions. Check the printed spelling after ഇതിൽ."
+      ]
+    },
+    {
+      "id": "p010-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܐܸܟܪܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " പരിശുദ്ധൻ. ദൈവം."
+      ],
+      "notes": [
+        "Check the reading of kaph and the points against the enlarged scan."
+      ]
+    },
+    {
+      "id": "p010-003",
+      "row": 3,
+      "status": "reviewed",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܘܿܠܝܼܣ"
+        }
+      ],
+      "gloss": [
+        "ഏഷ്യാമൈനറിലെ ഒരു ഭാഷ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p010-004",
+      "row": 4,
+      "status": "reviewed",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܘܿܪܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "നാ: വി:",
+          "expanded": "നാമവിശേഷണം:"
+        },
+        " കാലത്തിന്നു മുമ്പുമൂത്ത. കാലത്തിന്നുമുമ്പു പാകംവന്ന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p010-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܘܿܪܲܛܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "നാ: വി:",
+          "expanded": "നാമവിശേഷണം:"
+        },
+        " അദൃശ്യൻ."
+      ],
+      "notes": [
+        "Check the vowel on rish."
+      ]
+    },
+    {
+      "id": "p010-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܘܼܪܼܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܐܘܼܪܼܝܲܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "നാ:",
+          "expanded": "നാമം:"
+        },
+        " അപക്വത. കാലത്തിന്നു മുമ്പുള്ള മൂപ്പു്."
+      ],
+      "notes": [
+        "Verify both Syriac endings and the dots on rish."
+      ]
+    },
+    {
+      "id": "p010-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܙܲܪܟܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചെറിയ പുസ്തകം, കൈപ്പുസ്തകം."
+      ],
+      "notes": [
+        "The consonants are visible in the scan. Recheck the assignment of the small points on zayn and rish."
+      ]
+    },
+    {
+      "id": "p010-008",
+      "row": 8,
+      "status": "reviewed",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܐܲܛܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܐܸܛܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "നാ:",
+          "expanded": "നാമം:"
+        },
+        " രാജാളി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p010-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܐܲܛܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "നാ: വി:",
+          "expanded": "നാമവിശേഷണം:"
+        },
+        " രാജാളിക്കടുത്ത."
+      ],
+      "notes": [
+        "Check whether the subscript dots on alaph are level or angled."
+      ]
+    },
+    {
+      "id": "p010-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "ക്രി: വി:",
+          "expanded": "ക്രിയാവിശേഷണം:"
+        },
+        " സദാ, നിത്യം."
+      ],
+      "notes": [
+        "Check the number of yudhs."
+      ]
+    },
+    {
+      "id": "p010-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܝܼܕܼܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " രാത്രിയിൽ പാടുന്ന ഒരു തരം പക്ഷി."
+      ],
+      "notes": [
+        "Check the assignment of the dots beneath dalath."
+      ]
+    },
+    {
+      "id": "p010-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܝܼܕܸܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܐܝܼܕܼܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "നാ: വി:",
+          "expanded": "നാമവിശേഷണം:"
+        },
+        " ദർശിക്കുന്ന, കാണുന്ന."
+      ],
+      "notes": [
+        "Check the dalath points and the first vowel of the second form."
+      ]
+    },
+    {
+      "id": "p010-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܝܼܕܼܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "നാ:വി:",
+          "expanded": "നാമവിശേഷണം:"
+        },
+        " മധുരമില്ലാത്ത."
+      ],
+      "notes": [
+        "Check the middle dalath/rish distinction."
+      ]
+    },
+    {
+      "id": "p010-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܝܼܕܼܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "നാ: വി:",
+          "expanded": "നാമവിശേഷണം:"
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        " വിരൂപൻ, വികൃതാകാരൻ, പ്രാകൃതൻ."
+      ],
+      "notes": [
+        "Check the middle dalath/rish distinction and the two Syriac words before the Malayalam gloss."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p010-015",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܐܝܼܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " പുത്രൻ, മിക്കവാറും ദൈവപുത്രനെ മാത്രം കാണിക്കുന്ന."
+      ],
+      "notes": [
+        "Check the word ending of കാണിക്കുന്ന."
+      ]
+    },
+    {
+      "id": "p010-016",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܝܼܥܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "ഒരുതരം പുല്ലു്, കാട്ടുവെങ്ങായം."
+      ],
+      "notes": [
+        "The medial letter reads as ʿe in the enlarged scan. Recheck the headword points."
+      ]
+    },
+    {
+      "id": "p010-017",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܸܝܪܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        " സൂക്ഷ്മനോട്ടങ്ങൾ. ഒരു പച്ചമരുന്നു്."
+      ],
+      "notes": [
+        "Check the middle headword letters and transcribe the inline Syriac."
+      ]
+    },
+    {
+      "id": "p010-018",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܐܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "ദ്വിലി:",
+          "expanded": "ദ്വിലിംഗം:"
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        ") വായുമണ്ഡലം, ഇടവിതാനം, വായു, കാറ്റു്."
+      ],
+      "notes": [
+        "Check the abbreviation after ഗ്രീ. and transcribe the plural forms."
+      ]
+    },
+    {
+      "id": "p010-019",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܐܲܪܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܐܲܪܵܐܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܐܲܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ: വി:",
+          "expanded": "നാമവിശേഷണം:"
+        },
+        " വായുമണ്ഡലം സംബന്ധിച്ച, ഇടവിതാനത്തിന്നടുത്ത, ആകാശസംബന്ധമായ, വായുമയമായ, പറന്നുപോകുന്ന."
+      ],
+      "notes": [
+        "Check the points of the three Syriac forms."
+      ]
+    },
+    {
+      "id": "p010-020",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܐܲܪܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വായുമണ്ഡലാവസ്ഥ, ഇടവിതാന സ്ഥിതി."
+      ],
+      "notes": [
+        "Check the extra point below taw."
+      ]
+    },
+    {
+      "id": "p010-021",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܐܵܪܹܐܣܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " മനസ്സാലെ അർപ്പിച്ച ദാനം, ബലി."
+      ],
+      "notes": [
+        "Check the marks of the headword."
+      ]
+    },
+    {
+      "id": "p010-022",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܐܘܿܪܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܐܵܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " അന്ധകാരം, അസ്പഷ്ടത."
+      ],
+      "notes": [
+        "Check the point on the first alaph of the second form."
+      ]
+    },
+    {
+      "id": "p010-023",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܒ݁"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ചിങ്ങമാസം, ആഗസ്തു്."
+      ],
+      "notes": [
+        "Check the spelling and the final Malayalam vowel sign."
+      ]
+    },
+    {
+      "id": "p010-024",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܒܸܐ"
+        },
+        ") പല്ലി, ",
+        {
+          "syr": "ܥܲܒܵܐ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": [
+        "Check the Syriac plural and cross-reference."
+      ]
+    },
+    {
+      "id": "p010-025",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܒ݂ܵܗܵܬ݂ܵܐ"
+        },
+        ") ബാവാ, ഗുരു."
+      ],
+      "notes": [
+        "The dot below taw is visible. Check the remaining plural marks."
+      ]
+    },
+    {
+      "id": "p010-026",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܒ݂ܵܗܵܬܵܐ"
+        },
+        " - ",
+        {
+          "syr": "ܐܲܒ݂ܵܗܸܐ"
+        },
+        ") അപ്പൻ. പിതാവു്, ജനകൻ, സ്ഥാപകൻ; ",
+        {
+          "syr": "ܐܵܒ݂ܝܼܣ ܐܲܒ݂ܘܼܗ"
+        },
+        " എന്ന പെരുക്കം. ",
+        {
+          "syr": "ܐܲܒ݂ܵܐ ܕܒ݂ܪܝܼܬܵܐ"
+        },
+        " സൃഷ്ടൻ, ദൈവം."
+      ],
+      "notes": [
+        "Verify the points of the two plurals and the examples. The first example has two Syriac forms."
+      ]
+    },
+    {
+      "id": "p010-027",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܲܗ"
+        }
+      ],
+      "gloss": [
+        ". (",
+        {
+          "syr": "ܐܲܒܲܗ"
+        },
+        ") അപ്പനാക്കി, പിതാവാക്കി."
+      ],
+      "notes": [
+        "The parenthesized form has an additional initial letter. Check that form and the points."
+      ]
+    },
+    {
+      "id": "p010-028",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬ݂ܐܲܒܲܗ"
+        }
+      ],
+      "gloss": [
+        ", (",
+        {
+          "syr": "ܝܸܬ݂ܐܲܒܲܗ"
+        },
+        ") അപ്പനാക്കപ്പെട്ടു, പിതാവാക്കപ്പെട്ടു."
+      ],
+      "notes": [
+        "Check the initial letter and the small points in the parenthesized form."
+      ],
+      "continuation": "p011-left.xml#left"
+    }
+  ]
+}

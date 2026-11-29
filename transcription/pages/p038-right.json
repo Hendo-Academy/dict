@@ -1,0 +1,860 @@
+{
+  "schema": 1,
+  "id": "p038-right",
+  "number": 57,
+  "pdf_page": 38,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p038-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܠܸܩ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ: കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " പെട്ടെന്നുവന്നു. നേരിട്ടു. വെളിപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܸܩ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "വി.",
+          "expanded": "വിഭക്തി."
+        },
+        " ",
+        {
+          "syr": "ܥܲܠ"
+        },
+        ") ഇളക്കി. പ്രോത്സാഹിപ്പിച്ചു. പ്രേരിപ്പിച്ചു. അടിച്ചു. കാണിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܠܲܩ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ: കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ആശിച്ചു. ആഗ്രഹിച്ചു. അത്യാശിച്ചു. ശ്രമിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܠܵܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "വെളിപാടു്. പ്രത്യക്ഷത. പ്രകാശം. നേരിടൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܵܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "യാദൃച്ഛിക സംഭവം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܵܩܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉത്സാഹം. ആശ. ആഗ്രഹം. താല്പര്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܠܩܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒഴിവു്. ഒഴിക്കൽ. വിരഹം. രാഹിത്യം. ",
+        {
+          "syr": "ܡܲܒܪܩܘܼܬܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the medial letters and the final Syriac word."
+      ]
+    },
+    {
+      "id": "p038-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "കപ്പലിന്റെ പാമരം. ",
+        {
+          "syr": "ܒܠܝܼܩ ܚܲܝܢܵܐ"
+        },
+        " മീശിക്കണ്ണൻ."
+      ],
+      "notes": [
+        "Check the Syriac and the exact last Malayalam compound."
+      ]
+    },
+    {
+      "id": "p038-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܠܩܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആകസ്മികമായ. തീവ്രമുള്ള. ഉഗ്രമായുള്ള."
+      ],
+      "notes": [
+        "Check the middle Malayalam word."
+      ]
+    },
+    {
+      "id": "p038-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܩܲܛܩܵܣ"
+        }
+      ],
+      "gloss": [
+        "പല്ല്യങ്കം. കട്ടിൽ."
+      ],
+      "notes": [
+        "Check the medial letters of the headword."
+      ]
+    },
+    {
+      "id": "p038-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܠܘܿܫ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܠܲܫ"
+        }
+      ],
+      "gloss": [
+        "അടികൊണ്ടു. വിഴുങ്ങപ്പെട്ടു. നശിച്ചു. ഇല്ലാതായി. സ: ഉപദ്രവിച്ചു. പരിശോധിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܠܸܫ"
+        }
+      ],
+      "gloss": [
+        "ക. ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " അർത്ഥം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒടുങ്ങൽ. അഴിവു്. ക്ഷയം. വ്യയം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "കള്ളൻ. മോഷ്ടാവു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܫܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പരിമളപ്പാത്രം. പരിമളക്കുപ്പി. ",
+        {
+          "syr": "ܨܲܪܚܝܼܩܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the points of the Syriac equivalent."
+      ]
+    },
+    {
+      "id": "p038-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܫܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ചൊവ്വാ നക്ഷത്രം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܢܹܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പണിതു. കെട്ടിപ്പൊക്കി. പുണ്യാഭ്യാസത്തിന്നുത്സാഹിപ്പിച്ചു. സൃഷ്ടിച്ചുണ്ടാക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܢܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " ",
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܝܼ"
+        }
+      ],
+      "gloss": [
+        "പണിചെയ്തു. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") ഗുണദോഷിച്ചു. നല്ല ദൃഷ്ടാന്തംകൊണ്ടു സമ്മാനിച്ചു. ധൈര്യപ്പെടുത്തി. പുണ്യാഭ്യാസത്തിന്നു പ്രോത്സാഹിപ്പിച്ചു. ",
+        {
+          "syr": "ܒܢܲܝ ܠܸܒܵܟ݂"
+        },
+        " നീ അധൈര്യമായിരിക്ക."
+      ],
+      "notes": [
+        "The verb സമ്മാനിച്ചു crosses the column boundary. Check the vowel points of the exhortation."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p038-r-020",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܢܝܼ"
+        }
+      ],
+      "gloss": [
+        "ഗുണദോഷിക്കപ്പെട്ടു. സമ്മതം കൊടുക്കപ്പെട്ടു."
+      ],
+      "notes": [
+        "Check the second Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p038-r-021",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പണി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-022",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܢܘܿܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പണിയുന്നവൻ. ശില്പി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-023",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " യാന്റെ തൊഴിൽ. പണിചെയ്യൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-024",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܢܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പണി. കെട്ടിടം. നല്ല ദൃഷ്ടാന്തത്താൽ ഉത്സാഹിപ്പിക്കൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-025",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܢܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പണിയുന്നവൻ. പണിക്കാരൻ. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") നല്ല ദൃഷ്ടാന്തത്താൽ ഉത്സാഹിപ്പിക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-026",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܢܲܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " ",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " (",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܒܢܵܬ݂ܵܐ"
+        },
+        ") ",
+        {
+          "syr": "ܒܪܵܐ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-027",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܢܵܘܵܬ݂ܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܢܹ̈ܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܢܲܝܡܘܿܣ"
+        },
+        ") കുളിമുറി. കുളിപ്പുര."
+      ],
+      "notes": [
+        "Check the printed plural spellings."
+      ]
+    },
+    {
+      "id": "p038-r-028",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കുളിപ്പുരക്കാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-029",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܵܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ടി യാന്റെ ഉദ്യോഗം. തൊഴിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-030",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܕܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܢܕܲܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കൊടി."
+      ],
+      "notes": [
+        "Check the precise reading of the second form."
+      ]
+    },
+    {
+      "id": "p038-r-031",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܝܼܣܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " പൈൻപശ."
+      ],
+      "notes": [
+        "Check the consonants of the Syriac."
+      ]
+    },
+    {
+      "id": "p038-r-032",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കുട. നിഴൽ. പാലിക."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-033",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܢܲܬ݂"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܲܢܬ"
+        },
+        ") ",
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ഉറപ്പിച്ചു. ശക്തിപ്രാപിച്ചു. ബലപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-034",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܦܲܫܓܸܠ"
+        }
+      ],
+      "gloss": [
+        "ജാതിമല്ലിക."
+      ],
+      "notes": [
+        "Check the full headword."
+      ]
+    },
+    {
+      "id": "p038-r-035",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܢܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പട്ടുവസ്ത്രം. (",
+        {
+          "printed": "സ്ത്രീ:",
+          "expanded": "സ്ത്രീലിംഗം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܢܵܪܬܵܐ"
+        },
+        " – ",
+        {
+          "syr": "ܛܠܝܼܬܵܐ"
+        },
+        " പെൺകുട്ടി.)"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-036",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " മേച്ചിൽസ്ഥലം. പുല്ലു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-037",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܣܹܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദിച്ചു. ധിക്കരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-038",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܣܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " നിരസിക്കപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-039",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܝܼ"
+        }
+      ],
+      "gloss": [
+        "ദുഷിച്ചു. വെറുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-040",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܣܝܼ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദിക്കപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p038-r-041",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܣܝܼ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "വി.",
+          "expanded": "വിഭക്തി."
+        },
+        " ",
+        {
+          "syr": "ܥܲܠ"
+        },
+        ". ",
+        {
+          "syr": "ܡܸܢ"
+        },
+        ". ",
+        {
+          "syr": "ܒ"
+        },
+        ") തിരസ്കരിച്ചു, നിന്ദിച്ചു, നിരസിച്ചു, കുറ്റം പറഞ്ഞു."
+      ],
+      "notes": []
+    }
+  ]
+}

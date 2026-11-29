@@ -1,0 +1,1192 @@
+{
+  "schema": 1,
+  "id": "p034-left",
+  "number": 48,
+  "pdf_page": 34,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p034-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܒܸܥܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܹܝܬ݂ ܓܲܒܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "നെറ്റി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the points of the alternatives."
+      ]
+    },
+    {
+      "id": "p034-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܕܓܵܘܓܵܝ"
+        }
+      ],
+      "gloss": [
+        "എട്ടുകാലിയുടെ വല."
+      ],
+      "notes": [
+        "Check the printed Syriac compound."
+      ]
+    },
+    {
+      "id": "p034-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܓܘܼܡܢܵܣܝܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "കളരി. വിദ്യാലയം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܓܝܼܠܵܒܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാവു്, വിഗ്രഹാലയം, ഗണികാലയം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the headword consonants and the points."
+      ]
+    },
+    {
+      "id": "p034-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܓܸܠܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രശ്നാലയം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܓܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉദ്യാനഗൃഹം, വള്ളിക്കുടിൽ."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܕܘܼܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "യുദ്ധത്തിൽ നടക്കുന്ന സംഗതികളെ നോക്കി അറിയുന്നതിനുള്ള ഉയർന്ന കൊത്തളം, നക്ഷത്രബംഗ്ലാവു്."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܣܘܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the initial consonant."
+      ]
+    },
+    {
+      "id": "p034-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܕܘܼܪܵܫܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܹܝܬ݂ ܕܸܒܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "കളരി, സ്ക്കൂൾ. വിദ്യാലയം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܕܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മഷിക്കൂടു്. മഷിക്കുപ്പി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܕܝܼܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കോടതി. ന്യായസ്ഥലം. ന്യായാധിപസ്ഥലം. ന്യായമണ്ഡപം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܕܲܝܵܢܹ̈ܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܕܝܲܩܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "ചമയപ്പുര. സങ്കീർത്തി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the Malayalam after ചമയപ്പുര."
+      ]
+    },
+    {
+      "id": "p034-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܕܝܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "മേച്ചിൽ സ്ഥലം. കന്നുകാലികൾ മേഞ്ഞു നടക്കുന്നസ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac reading."
+      ]
+    },
+    {
+      "id": "p034-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܕܸܢܚܵܐ"
+        }
+      ],
+      "gloss": [
+        "കിഴക്കു്. ദേനഹാ തിരുന്നാൾ."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܕܸܩܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "തെങ്ങിൻതോട്ടം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܗܵܠܟܵܐ ܗܘܼܠܟܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "വരാന്ത. നടപ്പുര."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the two Syriac forms and their relationship."
+      ]
+    },
+    {
+      "id": "p034-l-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܛܘܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "വന്നുകൂടുവാനുള്ള സ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the initial consonant."
+      ]
+    },
+    {
+      "id": "p034-l-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܙܲܒܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "മറപ്പുര. കക്കൂസ്സു്."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-020",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܙܲܝܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൈത്തിൻ തോട്ടം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-021",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܙܲܪܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിതയ്ക്കുന്ന സ്ഥലം, നിലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-022",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܚܒ݂ܘܼܫܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാരാഗൃഹം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-023",
+      "row": 23,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܚܘܼܣܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "കൃപാസനം, സന്നിധിസ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-024",
+      "row": 24,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܣܘܼܦܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്നാനം, സ്നാനപ്പുര."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac consonants."
+      ]
+    },
+    {
+      "id": "p034-l-025",
+      "row": 25,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܣܘܼܟܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഗോവണി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac consonants."
+      ]
+    },
+    {
+      "id": "p034-l-026",
+      "row": 26,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܣܘܼܓܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാഴ്ചസ്ഥലം. നാടകശാല."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac consonants."
+      ]
+    },
+    {
+      "id": "p034-l-027",
+      "row": 27,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܝܲܠܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിറന്നാൾ, പിറന്ന ദിവസം, പിറവി, ജാതകം, ഉദയം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-028",
+      "row": 28,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܟܠܲܠ"
+        }
+      ],
+      "gloss": [
+        "(സകലലക്ഷണമുള്ള ഭവനം) ശവക്കുഴി."
+      ],
+      "notes": [
+        "Verify the full Syriac compound."
+      ]
+    },
+    {
+      "id": "p034-l-029",
+      "row": 29,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܟܢܘܼܫܝܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "തൊഴുത്തു്, കതിരാലയം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the headword and the historical spelling of the second gloss."
+      ]
+    },
+    {
+      "id": "p034-l-030",
+      "row": 30,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܟܪܝܼܗܹ̈ܐ"
+        }
+      ],
+      "gloss": [
+        "ആതുരശാല, ആസ്പത്രി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-031",
+      "row": 31,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܟܬܵܒܹ̈ܐ"
+        }
+      ],
+      "gloss": [
+        "പുസ്തകക്കൂടു്, പുസ്തക അൽമാരി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-032",
+      "row": 32,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܪܟܘܿܚܹ̈ܐ"
+        }
+      ],
+      "gloss": [
+        "പരിമളച്ചെപ്പു്, അങ്ങാടിമരുന്നിൻ പെട്ടി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac."
+      ]
+    },
+    {
+      "id": "p034-l-033",
+      "row": 33,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܪܙܚܵܐ"
+        }
+      ],
+      "gloss": [
+        "വീഞ്ഞുമുതലായ മദ്യങ്ങൾ വിൽക്കുന്നസ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-034",
+      "row": 34,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܘܼܫܝܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിശാലമായ വീടു്."
+      ],
+      "notes": [
+        "Check the Syriac word following ܒܹܝܬ݂."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p034-l-035",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܥܡܘܿܕܝܼܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാമ്മോദീസാപ്പുര."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-036",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܩܕܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "ശുദ്ധസ്ഥലം, ദേവാലയം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-037",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܪܒܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "തൊഴുത്തു്."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the points."
+      ]
+    },
+    {
+      "id": "p034-l-038",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܪܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "കോട്ട, കൊത്തളം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the middle consonants."
+      ]
+    },
+    {
+      "id": "p034-l-039",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܪܕܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിദ്യാലയം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-040",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܪܥܝܼܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "മേച്ചിൽസ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-041",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܫܛܵܚܵܐ"
+        }
+      ],
+      "gloss": [
+        "(വലകൾ) വിരിപ്പിക്കാനുള്ള സ്ഥലം."
+      ],
+      "notes": [
+        "The print abbreviates ܒܹܝܬ݂. Check the vowel points of the word for spreading out the nets."
+      ]
+    },
+    {
+      "id": "p034-l-042",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܫܟܒ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "ശയനമുറി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-043",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܫܪܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിവാസസ്ഥലം, പാളയസ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-044",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܫܬܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "കന്നുകാലികൾക്കു വെള്ളം കൊടുക്കുന്ന സ്ഥലം, വിരുന്നുശാല."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-045",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܢܒ݂ܝܼܹ̈ܐ"
+        }
+      ],
+      "gloss": [
+        "ദീർഘദർശി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the ending of the Syriac."
+      ]
+    },
+    {
+      "id": "p034-l-046",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܢܘܼܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "പള്ളി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-047",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܢܛܘܼܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാരാഗൃഹം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-048",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܢܸܫܒܵܐ"
+        }
+      ],
+      "gloss": [
+        "വല, കണ്ണി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-049",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܣܘܼܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭക്ഷണശാല."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-050",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܣܚܘܿܐ"
+        }
+      ],
+      "gloss": [
+        "കുളം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the pointing of the written form."
+      ]
+    },
+    {
+      "id": "p034-l-051",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܣܝܵܓܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഇടുക്കുള്ള സ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the consonants of the Syriac word."
+      ]
+    },
+    {
+      "id": "p034-l-052",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܣܸܡܵܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "(ഇടത്തുവശത്തുനില്ക്കുന്നവർ) ദുഷ്ടന്മാർ, കുറ്റവിധി ചെയ്യപ്പെട്ടവർ."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-053",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܣܸܬܘܵܐ"
+        }
+      ],
+      "gloss": [
+        "വർഷകാലത്തു താമസിക്കുന്നുള്ള ഭവനം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-054",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܥܘܼܗܕܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "റിക്കാട്ടുമുറി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-055",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܕܒܹܝܬ݂ ܥܲܙܲܪܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "അസറിയാ മുതലായവർ, ബാബേലിൽ വെച്ചു് തീച്ചൂളയിൽ ഇടപ്പെട്ട മൂന്നു പൈതങ്ങൾ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p034-l-056",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܥܸܠܵܘܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "അമ്പലം, വിഗ്രഹങ്ങൾക്കു പൂജിക്കുന്ന സ്ഥലം."
+      ],
+      "notes": [
+        "Check the Syriac vowels and the first letters."
+      ]
+    },
+    {
+      "id": "p034-l-057",
+      "row": 23,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܦܲܚܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "കുശവക്കുടി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-058",
+      "row": 24,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܦܬܲܟܪܹ̈ܐ"
+        }
+      ],
+      "gloss": [
+        "അമ്പലം, വിഗ്രഹാലയം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-059",
+      "row": 25,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܨܸܗܝܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉണങ്ങിയസ്ഥലം, വരണ്ടിരിക്കുന്ന സ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-060",
+      "row": 26,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܨܒ݂ܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വന്നുകൂടേണ്ടുന്നതിനായി നിശ്ചയിക്കപ്പെട്ടിരിക്കുന്നസ്ഥലം, വീടു്, അതൃത്തി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac and the last Malayalam word."
+      ]
+    },
+    {
+      "id": "p034-l-061",
+      "row": 27,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܩܲܒܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്ത്രീകൾ തുണിനെയ്യുന്നസ്ഥലം, നെയ്യുന്നസ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac vowels."
+      ]
+    },
+    {
+      "id": "p034-l-062",
+      "row": 28,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܩܲܝܛܵܐ"
+        }
+      ],
+      "gloss": [
+        "വേനൽക്കാലത്തു താമസിക്കുന്നതിനുള്ള ഭവനം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-063",
+      "row": 29,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܩܲܡܚܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܹܝܬ݂ ܩܲܡܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܹܝܬ݂ ܐܘܼܨܪܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "അറ, ധാന്യങ്ങൾ ശേഖരിക്കുന്ന സ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the exact distinction between the first two printed forms."
+      ]
+    },
+    {
+      "id": "p034-l-064",
+      "row": 30,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܩܲܨܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "കോട്ട, കൊത്തളം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-065",
+      "row": 31,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܩܸܪܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "വേദപുസ്തകം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-066",
+      "row": 32,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܪܓܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "അങ്ങവടി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the first Malayalam word."
+      ]
+    },
+    {
+      "id": "p034-l-067",
+      "row": 33,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܪܸܚܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "തിരികല്ലു്."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p034-l-068",
+      "row": 34,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܕܒܹܝܬ݂ ܡܲܝ̈ܵܐ ܕܪܸܓܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "മറപ്പുര, (കക്കൂസ്സു്)."
+      ],
+      "notes": [
+        "Check the printed Syriac phrase."
+      ]
+    }
+  ]
+}

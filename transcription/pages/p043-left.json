@@ -1,0 +1,784 @@
+{
+  "schema": 1,
+  "id": "p043-left",
+  "number": 66,
+  "pdf_page": 43,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p043-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܪܝܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിർമ്മാണം. സൃഷ്ടിക്കപ്പെടാവുന്ന സ്ഥിതി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܒܲܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "അന്യൻ. കന്നൻ. കാട്ടാളൻ. ദുർഭാചാരമുള്ളവൻ. മുടാളൻ."
+      ],
+      "notes": [
+        "The Malayalam at the right edge reads മുടാളൻ. Check the historical spelling of കന്നൻ."
+      ]
+    },
+    {
+      "id": "p043-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܒܲܪܵܝܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "വി.",
+          "expanded": "ക്രിയാവിശേഷണം."
+        },
+        " ദുർഭാചാരത്തോടെ. അന്യമായിട്ടു്. മ്ലേച്ഛനെപ്പോലെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܒܘܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാസാ. പാനപാത്രം."
+      ],
+      "notes": [
+        "Check the letters before Alaph."
+      ]
+    },
+    {
+      "id": "p043-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܒܘܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കൂത്തു്. ചെറുഭരണി."
+      ],
+      "notes": [
+        "Check the Syriac and the short first gloss."
+      ]
+    },
+    {
+      "id": "p043-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܓܵܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "മരതകം. ",
+        {
+          "syr": "ܒܘܼܪܓܵܠܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܪܩܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the three printed forms."
+      ]
+    },
+    {
+      "id": "p043-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܓܵܠܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചെറിയ മരതകം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܕܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പലവർണ്ണമുള്ള. പുള്ളിയുള്ള."
+      ],
+      "notes": [
+        "Check the middle consonants."
+      ]
+    },
+    {
+      "id": "p043-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܕܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കന്മഴ. ആലിപ്പഴം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܕܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി. ആലിപ്പഴത്തിന്നടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܕܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കോവർകഴുത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܕܘܿܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "(കപ്പലിലെ) കപ്പിത്താൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܕܲܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഒട്ടകക്കുട്ടി. ",
+        {
+          "syr": "ܒܲܪ ܓܲܡܠܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܕܲܥܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܪܕܲܥܵܬ݂ܵܐ"
+        },
+        ") ഒട്ടകജീനിത്തുണി. കുതിരജീനിത്തുണി. കിരിയവസ്ത്രം. ",
+        {
+          "syr": "ܒܘܼܪܕܵܥܵܐ"
+        },
+        " പഴയ വസ്ത്രം."
+      ],
+      "notes": [
+        "Check the last Syriac equivalent and the spelling of കിരിയവസ്ത്രം."
+      ]
+    },
+    {
+      "id": "p043-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܘܼܬܝܼܩܵܣܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " അറിയിപ്പു്. പ്രസംഗം."
+      ],
+      "notes": [
+        "Check the middle consonants of the loanword."
+      ]
+    },
+    {
+      "id": "p043-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܪܘܿܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ‘ബെരൂൽ’, കല്ലു്. ചില്ലു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܪܘܿܠܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മാണിക്കക്കല്ലു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܪܙܢܵܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാൽക്കവചം. വലിയ പാദരക്ഷ. ലോഹത്തകിടുകൊണ്ടുള്ള ഒരുതരം കാൽക്കവചം."
+      ],
+      "notes": [
+        "Verify the middle consonants and vowel marks."
+      ]
+    },
+    {
+      "id": "p043-l-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܸܚ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܪܲܚ"
+        },
+        ") തെളിവാക്കി. വെടിപ്പാക്കി. അരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-020",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܘܼܚܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രകാശം. തെളിവു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-021",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܪܚܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "തെളിവു്. വെണ്മ. പ്രകാശം. ശോഭ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-022",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܚܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കലമാൻ, മുട്ടാടു്, ",
+        {
+          "syr": "ܡܲܪܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the inline Syriac."
+      ]
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p043-l-023",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܝܼܕܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തപാൽ ഓട്ടക്കാരൻ. ശിപായി. ",
+        {
+          "syr": "ܩܲܒܵܠܵܪܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the points and exact consonants of the equivalent."
+      ]
+    },
+    {
+      "id": "p043-l-024",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܝܼܩܝܼܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܪܝܼܩܝܼܢܝܼ"
+        }
+      ],
+      "gloss": [
+        "ഉപവാസം."
+      ],
+      "notes": [
+        "Check the endings."
+      ]
+    },
+    {
+      "id": "p043-l-025",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܪܲܟ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܪܲܟ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܢܸܒܪܘܿܟ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܪܸܟ݂"
+        }
+      ],
+      "gloss": [
+        "മുട്ടുകുത്തി. കുനിഞ്ഞു. വീണു. സാഷ്ടാംഗപ്രണാമം ചെയ്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-026",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܪܸܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി. മുട്ടുകുത്തുന്ന. പ്രണമിക്കുന്ന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-027",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܝܼܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി. ആശീർവ്വദിക്കപ്പെട്ടവൻ. നല്ലവൻ. ഭാഗ്യപ്പെട്ടവൻ. സ്നേഹമുള്ളവൻ. പരമാർത്ഥി. സൗമ്യൻ. സുഖമുള്ളവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-028",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܪܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " അ. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") ദൈവം. (",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܡܒܲܪܲܟ݂ܬܵܐ"
+        },
+        " വാഴ്ത്തപ്പെട്ടവൾ. ",
+        {
+          "printed": "രൂ.",
+          "expanded": "രൂപകാർത്ഥം."
+        },
+        " ദൈവജനനി.)"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-029",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܸܟ݂"
+        }
+      ],
+      "gloss": [
+        "ആശീർവ്വദിച്ചു. സ്തുതിച്ചു. വെഞ്ചരിച്ചു. (",
+        {
+          "printed": "വിഭ.",
+          "expanded": "വിഭക്തി."
+        },
+        " ",
+        {
+          "syr": "ܠ"
+        },
+        ". ",
+        {
+          "syr": "ܥܲܠ"
+        },
+        ") സൽക്കാരം പറഞ്ഞു. സ്വസ്തി പറഞ്ഞു. നന്ദി പറഞ്ഞു. അപേക്ഷിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-030",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܪܲܟ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " ",
+        {
+          "syr": "ܐܸܬܒܲܪܲܟ݂ܘ ܡܸܢ ܚܕܵܕܹ̈ܐ"
+        },
+        " (അന്യോന്യം ആശീർവ്വദിക്കപ്പെട്ടു.) തമ്മിൽ സ്വസ്തി ചൊല്ലി. പരസ്പരം കുശലം പറഞ്ഞു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-031",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܪܸܟ݂"
+        }
+      ],
+      "gloss": [
+        "മുട്ടുകുത്തിച്ചു. സാഷ്ടാംഗം വീഴിച്ചു. തകർത്തു. ",
+        {
+          "syr": "ܐܲܪܒܸܥ"
+        },
+        " കിടത്തി."
+      ],
+      "notes": [
+        "Check the points of the closing Syriac equivalent."
+      ]
+    },
+    {
+      "id": "p043-l-032",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܵܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "മുട്ടുകുത്തൽ. (ആശീർവ്വദിക്കൽ. വാഴ്ത്തൽ.)"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-033",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܒܪܘܼܟ݂"
+        },
+        ") മുട്ടു്. മുട്ടുകുത്തൽ. (",
+        {
+          "printed": "അറ",
+          "expanded": "അറബി ഭാഷ"
+        },
+        ") പൊൻകാരം."
+      ],
+      "notes": [
+        "Check the printed short form in parentheses."
+      ]
+    },
+    {
+      "id": "p043-l-034",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܵܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "വെഞ്ചരിപ്പു്. വാഴ്വു കൊടുക്കൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-035",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܟ݂ܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആശീർവ്വാദം. ദാനം. സമ്മാനം. ധാരാളത്തം. സുഭിക്ഷത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-036",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܟ݂ܬܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആശീർവ്വാദത്തിന്നടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-037",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܟ݂ܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "മുട്ടുകുത്തിനില്ക്കുന്നവൻ. ദണ്ഡനമസ്കാരം ചെയ്യുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p043-l-038",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܪܟ݂ܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആശീർവ്വദിക്കുന്നവൻ."
+      ],
+      "notes": []
+    }
+  ]
+}

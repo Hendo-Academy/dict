@@ -1,0 +1,821 @@
+{
+  "schema": 1,
+  "id": "p021-left",
+  "number": 22,
+  "pdf_page": 21,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p021-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܒܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܠܘܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പ്രസവിച്ചതിന്റെ ശേഷം ആദ്യം ഉണ്ടാകുന്ന പാൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܘܵܝ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܠܘܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചെന്നിനായകം."
+      ],
+      "notes": [
+        "Verify the three Syriac endings."
+      ]
+    },
+    {
+      "id": "p021-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܘܵܗܝܼܡ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܠܘܵܗܝܼܡ"
+        }
+      ],
+      "gloss": [
+        "എ. സത്യദൈവം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܘܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "അവ്യ:",
+          "expanded": "അവ്യയം:"
+        },
+        " ഇല്ലായെങ്കിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ:",
+          "expanded": "ഗ്രീക്ക് ഭാഷ:"
+        },
+        " സമുദ്രം. ഉപ്പു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܘܿܣܝܼܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܠܣܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ശത്രു. വിരോധി."
+      ],
+      "notes": [
+        "Check the first printed form and the small vowels in both."
+      ]
+    },
+    {
+      "id": "p021-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܘܿܦܵܝܼܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܵܪܫܵܐ ܕܟܘܿܪܗܵܢܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the pointing of the Syriac explanation."
+      ]
+    },
+    {
+      "id": "p021-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുക. ധൂമം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Read both printed Syriac glosses."
+      ]
+    },
+    {
+      "id": "p021-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വെള്ളത്തിന്റെ ആഴമറിയുന്നതിനുള്ള തടി. ",
+        {
+          "syr": "ܦܲܪܝܼܡܬܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the points of the Syriac gloss."
+      ]
+    },
+    {
+      "id": "p021-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܝܼܛܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരു വൃക്ഷത്തിന്റെ പേരു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܝܼܡܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܠܝܼܡܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ന.",
+          "expanded": "നാമം."
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "The Syriac description continues on the following line."
+      ]
+    },
+    {
+      "id": "p021-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܘܿܣܝܼܕܝܼܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܠܝܼܣܝܼܕܝܼܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        " വിലങ്ങു്."
+      ],
+      "notes": [
+        "Check the two printed variants and three Syriac equivalents."
+      ]
+    },
+    {
+      "id": "p021-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܝܼܩܲܛܪܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " വിദ്യുൽശക്തി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കൊഴുപ്പു്. നെയ്യു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܐܠܘܿܠ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܠܲܠ"
+        }
+      ],
+      "gloss": [
+        "ഭോഷനായി. അറിവില്ലാത്തവനായി. രോഗിയായി. ",
+        {
+          "syr": "ܐܲܝܠܸܠ"
+        },
+        ". ",
+        {
+          "syr": "ܠܲܠ"
+        },
+        ". ഒ."
+      ],
+      "notes": [
+        "Check the consonants and dots in the two forms after രോഗിയായി."
+      ]
+    },
+    {
+      "id": "p021-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܠܲܠ"
+        }
+      ],
+      "gloss": [
+        "ഭോഷത്വം നടിച്ചു. ക്ഷീണം നടിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܝܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭോഷൻ. രോഗി. അല്പൻ. നിസ്സാരൻ. ധിക്കാരി. നിന്ദിതൻ. വഴികാട്ടി. വഞ്ചകൻ. (",
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " സ്ത്രീ) വഷളായ വിശ്വാസം. പാഷണ്ഡമതം. മ്ലേച്ഛത പ്രവർത്തിക്കുന്നവൾ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܝܼܠܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ക്ഷീണം. രോഗം. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") എളിമ. ഹീനത്വം. പോരായ്മ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-020",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܐܠܘܿܡ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܠܲܡ"
+        }
+      ],
+      "gloss": [
+        "അരിശപ്പെട്ടു. ദ്വേഷം കാണിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-021",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܘܿܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "കോപീ. ദുർമ്മനസ്സുള്ളവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p021-l-022",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "കോപം. ക്രോധം. ഉഗ്രകോപം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-023",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܵܡܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "രുചികരമായ ഒരുകനി."
+      ],
+      "notes": [
+        "Check the last medial letter."
+      ]
+    },
+    {
+      "id": "p021-l-024",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܲܥ"
+        }
+      ],
+      "gloss": [
+        "ഉറവപുറപ്പെട്ടു. ഓലിയുണ്ടായി. ഉറവപുറപ്പെടുവിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-025",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒഴുക്കു്. സ്രാവം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-026",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܥܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " വാരിയെല്ലു്. പാർശ്വം. വള്ള. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") ഭാഷ. ",
+        {
+          "syr": "ܐܸܠܥܵܐ ܕܪܲܚܬܵܐ"
+        },
+        " മോന്താഴം. ",
+        {
+          "syr": "ܐܸܠܥܵܐ ܕܓܲܡܠܵܐ"
+        },
+        " കഴുക്കോൽ."
+      ],
+      "notes": [
+        "Check the Syriac compounds and the spelling of മോന്താഴം."
+      ]
+    },
+    {
+      "id": "p021-l-027",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܥܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പാർശ്വമുള്ള. പാർശ്വത്തെ സംബന്ധിച്ച. ",
+        {
+          "syr": "ܐܸܣܟܹܡܵܐ ܐܸܠܥܵܢܵܝܵܐ"
+        },
+        " പാർശ്വാകൃതി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-028",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܦܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കപ്പൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-029",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܦܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാലുമി. കപ്പൽക്കാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-030",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܦܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "കപ്പൽ പ്രമാണി. നാവികൻ. കപ്പിത്താൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-031",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܦܘܿܢܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചെറിയ കപ്പൽ. പടവു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-032",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܦܵܪܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܠܦܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാലുമിയുടെ തൊഴിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-033",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܲܦ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܠܲܦ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " സുറിയാനി അക്ഷരമാലയിലെ ആദ്യാക്ഷരത്തിന്റെ പേരു്. ",
+        {
+          "syr": "ܐܲܠܲܦ"
+        },
+        ". ",
+        {
+          "syr": "ܒܹܝܬ݂"
+        },
+        ". ",
+        {
+          "syr": "ܓܵܡܲܠ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܠܲܦ"
+        },
+        ". ",
+        {
+          "syr": "ܒܹܝܬ݂ܵܐ"
+        },
+        " അക്ഷരമാല. ",
+        {
+          "syr": "ܐܲܠܲܦ ܒܹܝܬ݂ܵܐ"
+        },
+        " ആലപ്പു് ബേസു് മുറയ്ക്കു്."
+      ],
+      "notes": [
+        "Check the ordering of the letter names and their variant points."
+      ]
+    },
+    {
+      "id": "p021-l-034",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܦܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܠܲܦ"
+        },
+        " ",
+        {
+          "printed": "ദ്വിലി.",
+          "expanded": "ദ്വിലിംഗം:"
+        },
+        ") ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ആയിരം, സഹസ്രം. (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܠܦܝܼܢ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܠܦܹ̈ܐ"
+        },
+        ". ",
+        {
+          "gap": "untranscribed"
+        },
+        ") ",
+        {
+          "syr": "ܐܲܠܲܦ ܕܵܪܝܼܢ"
+        },
+        " ആയിരം തലമുറ."
+      ],
+      "notes": [
+        "Distinguish the last two printed plural forms."
+      ]
+    },
+    {
+      "id": "p021-l-035",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܐܠܘܿܨ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܠܲܨ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܠܲܨ"
+        }
+      ],
+      "gloss": [
+        "ഞെരുക്കി. നിർബ്ബന്ധിച്ചു. ദുഃഖിപ്പിച്ചു. പീഡിപ്പിച്ചു. കീഴടക്കി. കഷ്ടപ്പെട്ടു. ആവശ്യമായി. ",
+        {
+          "syr": "ܐܲܠܨܵܬ݂ܵܐ"
+        },
+        " ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ആവശ്യപ്പെട്ടവ. ",
+        {
+          "syr": "ܡܸܢ ܐܲܠܨܵܐ"
+        },
+        " ആവശ്യം. ആവശ്യമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p021-l-036",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܠܲܨ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി. കർമ്മ.",
+          "expanded": "കർമ്മണിക്രിയ."
+        }
+      ],
+      "notes": []
+    }
+  ]
+}

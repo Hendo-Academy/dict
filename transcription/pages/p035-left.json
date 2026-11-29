@@ -1,0 +1,933 @@
+{
+  "schema": 1,
+  "id": "p035-left",
+  "number": 50,
+  "pdf_page": 35,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p035-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "syr": "ܗܲܕܵܡܵܐ ܕܲܦܪܵܝܵܐ ܕܛܲܠܝܵܐ"
+        },
+        " – ",
+        {
+          "syr": "ܒܸܙܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "This line continues the final entry on page 49. Check the middle Syriac word and the vowel points."
+      ]
+    },
+    {
+      "id": "p035-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܒܘܿܙܵܐ"
+        }
+      ],
+      "gloss": [
+        "വലിയ ചെള്ളു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܝܼܬ݂ܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܙܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചെറിയ മുലക്കണ്ണു്. ",
+        {
+          "syr": "ܒܸܙܲܝ ܟܲܠܒܵܐ"
+        },
+        " പട്ടിമുല."
+      ],
+      "notes": [
+        "Check the diminutive forms and the points."
+      ]
+    },
+    {
+      "id": "p035-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കവച്ച, കൊള്ള, കവർന്നെടുത്ത വസ്തു, മുലക്കണ്ണു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܓܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാള. ",
+        {
+          "syr": "ܬܘܿܪܵܐ"
+        },
+        " – ",
+        {
+          "syr": "ܦܲܙܓܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the two Syriac equivalents."
+      ]
+    },
+    {
+      "id": "p035-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܵܙܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉടുപ്പു കച്ചവടക്കാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܪܘܼܩܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വലിയ ഭരണി."
+      ],
+      "notes": [
+        "Check the middle consonants."
+      ]
+    },
+    {
+      "id": "p035-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܙܲܚ"
+        }
+      ],
+      "gloss": [
+        "ആക്ഷേപമായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܸܚ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "വിഭ.",
+          "expanded": "വിഭക്തി."
+        },
+        " ",
+        {
+          "syr": "ܒ"
+        },
+        ") നിന്ദിച്ചു. ആക്ഷേപിച്ചു. തട്ടിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܙܲܚ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܙܵܚܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദ, ആക്ഷേപം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܚܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " അപമാനം. ",
+        {
+          "syr": "ܨܲܥܪܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܙܚܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആക്ഷേപിക്കുന്നവൻ, നിന്ദിക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܙܚܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആക്ഷേപം, പരിഹാസം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܙܝܼܩܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܙܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പുള്ളു്, രാജാളി, ഒരുതരം പരുന്തു്."
+      ],
+      "notes": [
+        "Check the consonant before Alaph."
+      ]
+    },
+    {
+      "id": "p035-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܝܼܩܵܪܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܙܝܼܩܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുള്ളുവേട്ട."
+      ],
+      "notes": [
+        "Check the endings against the scan."
+      ]
+    },
+    {
+      "id": "p035-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܝܼܩܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുള്ളിനെ ... വളർത്തുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܙܘܿܥ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܙܲܥ"
+        }
+      ],
+      "gloss": [
+        "തുളച്ചു. പിളർന്നു, കീറി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܸܥ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-020",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܙܲܥ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-021",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܙܲܥ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-022",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܙܵܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "തുളയ്ക്കൽ. പിളർക്കൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-023",
+      "row": 23,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "പൊട്ടു്. വിള്ളപ്പു്. ദ്വാരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-024",
+      "row": 24,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܙܥܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പൊട്ടിക്കാവുന്ന, ഭേദ്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-025",
+      "row": 25,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܙܘܿܩ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܙܲܩ"
+        }
+      ],
+      "gloss": [
+        "ചിതറി, വിതറി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-026",
+      "row": 26,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܸܩ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി. സ.",
+          "expanded": "സകർമ്മകക്രിയ."
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " ",
+        {
+          "syr": "ܙܲܪܩ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܕܲܪ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the exact Syriac cross-references."
+      ]
+    },
+    {
+      "id": "p035-l-027",
+      "row": 27,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചിതറൽ, വിതറൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-028",
+      "row": 28,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ചരൽ. ചെറിയ കല്ലു്. കഷണം. ഒരു വിശേഷതരം കുഞ്ഞാടു്. (",
+        {
+          "printed": "ബ",
+          "expanded": "ബഹുവചനം"
+        },
+        ") പോളങ്ങൾ, പരുക്കൾ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-029",
+      "row": 29,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܩܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ചെറിയ കല്ലു്."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p035-l-030",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കടപ്പത്രം, രസീതു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-031",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܙܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ചണയെണ്ണ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-032",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܙܲܪ"
+        }
+      ],
+      "gloss": [
+        "ചീട്ടെഴുതിക്കൊടുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-033",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܚܒܸܚ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܚܚ"
+        },
+        ") ആനന്ദിപ്പിച്ചു, പുന്നാരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-034",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܚܒܵܚܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ലഹരി. ഉന്മത്തത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-035",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܚܝܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܚܠ"
+        },
+        ") ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ദീനക്ഷയം മൂലം ഭക്ഷണം വെറുക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-036",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܚܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܚܲܢ"
+        }
+      ],
+      "gloss": [
+        "പരീക്ഷിച്ചു. പരിശോധിച്ചു. അന്വേഷിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-037",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܚܸܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " തർക്കിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-038",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܚܲܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " ",
+        {
+          "syr": "ܐܸܬܒܲܨܲܝ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܬܒܚܲܪ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the points of the cross-references."
+      ]
+    },
+    {
+      "id": "p035-l-039",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܚܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരിശോധന, വിചാരണ, തർക്കം. വാദപ്രതിവാദം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-040",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܚܢܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരിശോധകൻ. പരീക്ഷകൻ, താർക്കികൻ, ഹേത്വാഭാസവാദി. ",
+        {
+          "syr": "ܡܸܠܲܬ݂ ܡܒܲܚܢܵܢܝܵܬ݂ܵܐ"
+        },
+        " തർക്കം, ഹേതുവിദ്യ."
+      ],
+      "notes": [
+        "Check the wording of the final Syriac example."
+      ]
+    },
+    {
+      "id": "p035-l-041",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܚܲܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܢܸܒܚܘܿܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܚܲܪ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "വിഭ.",
+          "expanded": "വിഭക്തി."
+        },
+        " ",
+        {
+          "syr": "ܒ"
+        },
+        " കാ: ",
+        {
+          "syr": "ܠ"
+        },
+        " ക:) പരിശോധിച്ചു, പര്യാലോചിച്ചു. തിരിഞ്ഞെടുത്തു, തെളിവാക്കി. പരീക്ഷിച്ചു. അംഗീകരിച്ചു."
+      ],
+      "notes": [
+        "Verify the contextual labels after the Syriac prefixes."
+      ]
+    },
+    {
+      "id": "p035-l-042",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܚܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " ",
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " ",
+        {
+          "syr": "ܬܸܬܒܚܲܪ ܠܵܟ݂"
+        },
+        " നീ പ്രത്യക്ഷനാകും. നീ ശക്തനെന്നു തെളിയും."
+      ],
+      "notes": [
+        "Check the exact pointing of the example."
+      ]
+    },
+    {
+      "id": "p035-l-043",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܚܸܪ"
+        }
+      ],
+      "gloss": [
+        "പരീക്ഷിച്ചു. ഉറനോക്കി. കൃത്യമായ പരീക്ഷ കഴിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-044",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܚܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരിശോധകൻ. പരീക്ഷകൻ. അംഗീകരിക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-045",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܚܵܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܚܝܼܪܵܣ"
+        }
+      ],
+      "gloss": [
+        "മേഘം. മഞ്ഞു്."
+      ],
+      "notes": [
+        "Check the points and the ending of the second form."
+      ]
+    },
+    {
+      "id": "p035-l-046",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܚܘܿܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരിശോധന. പരീക്ഷണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p035-l-047",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܚܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരീക്ഷിക്കപ്പെട്ടവൻ. തിരഞ്ഞെടുക്കപ്പെട്ടവൻ, അംഗീകൃതൻ, യോഗ്യൻ, തക്കവൻ, തെറ്റില്ലാത്തവൻ."
+      ],
+      "notes": []
+    }
+  ]
+}

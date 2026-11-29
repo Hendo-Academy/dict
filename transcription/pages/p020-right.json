@@ -1,0 +1,752 @@
+{
+  "schema": 1,
+  "id": "p020-right",
+  "number": 21,
+  "pdf_page": 20,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p020-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܝܼܦܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉത്സാഹമുള്ള. ജാഗ്രതയുള്ള. ശ്രദ്ധാലു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܝܼܦܵܢܵܐܝܼܬ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܟܝܼܦܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ഉത്സാഹപൂർവ്വം. ജാഗ്രതയോടെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܟ݂ܦܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܟܵܦܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܝܼܟ݂ܦܵܐ"
+        }
+      ],
+      "gloss": [
+        "കതിരം ജിനി. പൊതി."
+      ],
+      "notes": [
+        "Check the word immediately before പൊതി and the points of all three forms."
+      ]
+    },
+    {
+      "id": "p020-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܲܪ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ഭ.",
+          "expanded": "ഭാവികാലം:"
+        },
+        " ",
+        {
+          "syr": "ܢܲܐܟܲܪ"
+        },
+        ") (",
+        {
+          "printed": "ധാ.",
+          "expanded": "ധാതു:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܟܲܪ"
+        },
+        ") ഉഴവു ചെയ്തു. വിതച്ചു. കൃഷി ചെയ്തു."
+      ],
+      "notes": [
+        "Check the future form and the pointing of the root."
+      ]
+    },
+    {
+      "id": "p020-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܟܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി. കർമ്മ.",
+          "expanded": "കർമ്മണിക്രിയ."
+        },
+        " ",
+        {
+          "syr": "ܐܸܬܦܠܸܚ ܒܦܲܕܵܢܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉഴവുകാരൻ. വിതയ്ക്കുന്നവൻ. കൃഷിക്കാരൻ. ",
+        {
+          "syr": "ܦܵܠܚܲܝ ܚܲܩ̈ܠܵܬ݂ܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܵܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കൃഷി. കൃഷിവേല. കൃഷിചെയ്യൽ. കൊയിത്തു്. (ഭാവാ) കൃഷിക്കാരുടെ മുറ. കൃഷിക്കാരുടെ സ്വഭാവസ്ഥിതി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കോപം. ദ്വേഷം. സ്പർദ്ധ. പക. വൈരാഗ്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܬܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദ്വേഷമുള്ള. പകയുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܬܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദ്വേഷം. വൈരസ്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܟܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദുഃഖം. പീഡ. മനോവ്യഥ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܲܟܬܸܢ"
+        }
+      ],
+      "gloss": [
+        "കോപിച്ചു. ക്രുദ്ധിച്ചു. അരിശപ്പെട്ടു. ",
+        {
+          "syr": "ܐܸܚܲܕ ܐܲܟܬܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the initial verb and the points of the Syriac phrase."
+      ]
+    },
+    {
+      "id": "p020-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܢ ܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "അല്ലെങ്കിൽ. അഥവാ. ഇല്ലെങ്കിൽ. എന്നാലും. എങ്കിലും. പിന്നെയോ. അല്ലാതെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ഭ.",
+          "expanded": "ഭാവികാലം:"
+        },
+        " ",
+        {
+          "syr": "ܢܸܐܠܸܐ"
+        },
+        ") (വിധി. ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܸܠܝܼ"
+        },
+        " – ",
+        {
+          "syr": "ܐܲܠܲܝ"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܲܠܵܝ"
+        },
+        ") പ്രലപിച്ചു. ദുഃഖിച്ചു. ",
+        {
+          "syr": "ܐܸܬܬܲܢܝܼ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܠܲܝܢ ܠܟ݂ܘܿܢ"
+        },
+        " നിങ്ങളുടെ മുമ്പിൽ ഞങ്ങൾ കരഞ്ഞു."
+      ],
+      "notes": [
+        "Check the imperative forms and the position of the line-break example."
+      ]
+    },
+    {
+      "id": "p020-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܲܝ"
+        }
+      ],
+      "gloss": [
+        "വളരെ പ്രലപിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬ݂ܐܲܠܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܠܝܼܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രലാപം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിലപിക്കുന്നവൻ. കൂലിക്കുവേണ്ടി മരിച്ച സ്ഥലത്തു പ്രലപിക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p020-r-019",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രലപിക്കുന്നവൻ. മരിച്ച വീട്ടിൽ വിലപിക്കുന്നവൻ. തണുത്ത ആത്മാവ്. ഭൂതം."
+      ],
+      "notes": [
+        "Check the exact spelling of the phrase before ഭൂതം."
+      ]
+    },
+    {
+      "id": "p020-r-020",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിലാപം. മുറയിടൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-021",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആടിൻവാലു്. പ്രലപിക്കുന്ന സ്ത്രീയുടെ വേഷത്തിൽ കാണപ്പെടുന്ന ഒരു വിശാചു്. യക്ഷി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-022",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܘܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܠܒܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ആദ്യമുലപ്പാൽ. പ്രായത്തിനു മുമ്പുള്ള മുലപ്പാൽ."
+      ],
+      "notes": [
+        "Check the medial letter of the first form."
+      ]
+    },
+    {
+      "id": "p020-r-023",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܓܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഇണചേരുന്ന മൃഗം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-024",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܓܘܼܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഭോഷൻ. ഫലരഹിതൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-025",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܵܗܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "കൽ.",
+          "expanded": "കൽദായ ഭാഷ."
+        },
+        " എ.) ദൈവം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-026",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܩܕܵܡ ܐܲܠܵܗܵܐ"
+        }
+      ],
+      "gloss": [
+        "വളരെയധികം. കീർത്തിപ്പെട്ട. ",
+        {
+          "syr": "ܐܸܬ݂ܚܲܒܠܲܬ݂ ܐܲܪܥܵܐ ܩܕܵܡ ܐܲܠܵܗܵܐ"
+        },
+        " ഭൂമി എത്രയും വഷളായി. ",
+        {
+          "syr": "ܢܸܡܪܘܿܕ݂ ܓܲܢܒܵܪܵܐ ܩܕܵܡ ܐܲܠܵܗܵܐ"
+        },
+        " കീർത്തിപ്പെട്ട മല്ലനായ നെമരോദു്. ",
+        {
+          "syr": "ܕܐܲܠܵܗܵܐ"
+        },
+        " വലിയ. ",
+        {
+          "printed": "ദൃ.",
+          "expanded": "ദൃഷ്ടാന്തം."
+        },
+        " ",
+        {
+          "syr": "ܛܘܼܪܹܗ ܕܐܲܠܵܗܵܐ"
+        },
+        " എത്രയും ഉയർന്ന പർവ്വതം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-027",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܵܗܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ദേവി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-028",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܲܗ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ഭ.",
+          "expanded": "ഭാവികാലം:"
+        },
+        " ",
+        {
+          "syr": "ܢܲܐܠܲܗ"
+        },
+        ") ദൈവമാക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-029",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܠܲܗ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ദൈവമായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-030",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܵܗܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ദിവ്യമായിട്ടു്. ദൈവത്തിന്നടുത്ത പ്രകാരം. ",
+        {
+          "syr": "ܐܲܠܵܗܵܝܵܐܝܼܬ݂"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-031",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܵܗܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചെറിയ ദേവൻ. വിഗ്രഹം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-032",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܵܗܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദൈവത്വം. ദേവന്മാർ. ",
+        {
+          "syr": "ܠܵܐ ܐܲܠܵܗܘܼܬܵܐ"
+        },
+        " നിരീശ്വരത്വം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-033",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܠܵܗܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദൈവിക. ദിവ്യ. അതിസ്വാഭാവിക. വേദാന്തി. ",
+        {
+          "syr": "ܡܲܠܸܠ ܐܲܠܵܗܵܝܵܐ"
+        },
+        " വേദാന്തം. ദൈവശാസ്ത്രം. ",
+        {
+          "syr": "ܡܲܝܵܐ ܐܲܠܵܗܵܝܵܐ"
+        },
+        " മുട്ടയുടെ വെള്ള."
+      ],
+      "notes": [
+        "Check the two compounds, especially the form before വേദാന്തം."
+      ]
+    },
+    {
+      "id": "p020-r-034",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܲܐܠܵܗܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദൈവീകരണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-035",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܐܲܠܵܗܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദൈവസ്വഭാവാനുഭവം. ദൈവത്വം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p020-r-036",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܠܘܼ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܢ ܠܘܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "അവ്യ.",
+          "expanded": "അവ്യയം:"
+        },
+        " എങ്കിൽ."
+      ],
+      "notes": []
+    }
+  ]
+}

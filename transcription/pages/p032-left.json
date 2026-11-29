@@ -1,0 +1,660 @@
+{
+  "schema": 1,
+  "id": "p032-left",
+  "number": 44,
+  "pdf_page": 32,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p032-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܗܒܲܗ"
+        }
+      ],
+      "gloss": [
+        "കർമ്മ. ആശ്ചര്യപ്പെട്ടു. ഭ്രമിച്ചു. വിസ്മയിപ്പിക്കപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܗܒܵܗܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܘܼܗܒܵܗܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܘܼܗܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിസ്മയം. ആശ്ചര്യം. ഭയം. ഭ്രമം. ബോധകലക്കം."
+      ],
+      "notes": [
+        "Check the vowels of all three printed forms."
+      ]
+    },
+    {
+      "id": "p032-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܒܗܘܿܠ"
+        },
+        {
+          "type": "variant",
+          "text": "ܢܲܒܗܲܠ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܗܲܠ"
+        }
+      ],
+      "gloss": [
+        "ശാന്തമായി. അടങ്ങി. അടങ്ങിപ്പാർത്തു. വസിച്ചു. പാർത്തു. സമാധാനമായി."
+      ],
+      "notes": [
+        "Check the two initial nun forms."
+      ]
+    },
+    {
+      "id": "p032-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܗܲܠ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " സമാധാനത്തിൽ ഇരുന്നു. അടങ്ങിയിരുന്നു. (ഒരു സംഗതിയിൽ നിന്നു്, ശത്രുക്കളിൽ നിന്നു്,) ഒഴിഞ്ഞിരുന്നു, മാറിയിരുന്നു. സമാധാനശീലനായി. വിരമിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܗܸܠ"
+        }
+      ],
+      "gloss": [
+        "അടക്കി. ശാന്തമാക്കി. പുന്നാരിച്ചു. ഓമനിച്ചു. നയംകാട്ടി. ലാളിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܗܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܗܵܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആശ്വാസം. ശാന്തത. ഒഴിഞ്ഞിരിക്കൽ. മൗനം. ",
+        {
+          "syr": "ܕܠܵܐ ܒܸܗܠܵܐ"
+        },
+        " ഇടവിടാതെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܗܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "മന്ദൻ. ഉപചാരഹീനൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܗܝܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "ശാന്തശീലൻ. വിശ്രമി. സ്വസ്ഥമായിരിക്കുന്നവൻ. ഒഴിഞ്ഞിരിക്കുന്നവൻ. സാധു. ജ്ഞാനി. പരിരക്ഷിതൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܗܝܼܠܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ശാന്തമായിട്ടു്. അടക്കമായിട്ടു്. മൗനമായിട്ടു്. സമാധാനമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܗܝܼܠܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അടക്കം. ശാന്തത. മൗനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܗܠܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഭോഷൻ. ",
+        {
+          "gap": "untranscribed"
+        },
+        " ",
+        {
+          "syr": "ܡܲܒܠܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܣܲܟ݂ܠܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܫܲܩܘܿܪܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Read the synonym at the end of the headword line. Check the vowel points of the three on the next line."
+      ]
+    },
+    {
+      "id": "p032-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܗܡܘܿܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " വിശാചു്, തിമിംഗലം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܗܲܩ"
+        }
+      ],
+      "gloss": [
+        "പ്രകാശിച്ചു. വെളുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܗܸܩ"
+        }
+      ],
+      "gloss": [
+        "മിന്നി. പ്രകാശിച്ചു. വെളുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܗܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രകാശം. മിന്നൽ. പാണ്ഡു്. രശ്മി."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p032-l-016",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܗܩܝܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܗܩܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "വെളുത്ത പാണ്ഡു്. വെള്ളപ്പുദീനം."
+      ],
+      "notes": [
+        "Verify the points of the two forms and the last Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p032-l-017",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܲܒܗܩܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മിന്നൽ. പ്രകാശം. വെളിവു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-018",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܗܲܪ"
+        }
+      ],
+      "gloss": [
+        "പ്രകാശിച്ചുതുടങ്ങി. വെട്ടം കണ്ടുതുടങ്ങി. മങ്ങി. വിളങ്ങി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-019",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܗܲܪ"
+        }
+      ],
+      "gloss": [
+        "മങ്ങിയതായി കാണപ്പെട്ടു. വെളിച്ചം വീണു. പ്രകാശിപ്പിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-020",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܫܲܒܗܲܪ"
+        }
+      ],
+      "gloss": [
+        "പ്രശംസിച്ചു. തന്നത്താൻ സ്തുതിച്ചു. നിഗളിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-021",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܫܬܲܒܗܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " പ്രശംസിച്ചു. ദംഭം പറഞ്ഞു. ആത്മപ്രശംസ ചെയ്തു. ",
+        {
+          "syr": "ܐܸܫܬܲܥܠܝܼ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the exact points of the last Syriac form."
+      ]
+    },
+    {
+      "id": "p032-l-022",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܗܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "മയിമ്പു്. പ്രഭാതപ്രകാശം. അരുണോദയം. സന്ധ്യാസമയം. ഉച്ച. (താഴെ കാണുന്ന അർത്ഥവും.)"
+      ],
+      "notes": [
+        "Check the first Malayalam word."
+      ]
+    },
+    {
+      "id": "p032-l-023",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܗܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി. മങ്ങലായുള്ള. ഇരുളുള്ള. ഭയമുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-024",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܗܘܿܪܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "വി. തെളിവില്ലാതെ. ഇരുളായിട്ടു്. മങ്ങലായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-025",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܗܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഇരുണ്ട. നിശ്ചയമില്ലാത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-026",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܗܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "മങ്ങൽ. മയക്കൽ. പ്രകാശം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-027",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܗܪܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രകാശിപ്പിക്കുന്ന. വെട്ടം വരുത്തുന്ന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-028",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܗܪܵܢܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ജനൽ. ",
+        {
+          "syr": "ܟܵܘܬܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the point over the middle of the Syriac synonym at the right edge."
+      ]
+    },
+    {
+      "id": "p032-l-029",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܫܲܒܗܪܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രശംസിക്കുന്നവൻ. ദംഭം പറയുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-030",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܫܲܒܗܪܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " പ്രശംസനം, പ്രശംസ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-031",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܫܘܼܒܗܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-032",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܫܬܲܒܗܪܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ന.",
+          "expanded": "നാമം."
+        },
+        " അഹങ്കാരം. അഹംഭാവം. വമ്പു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p032-l-033",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܗܪܵܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഓഹരി. ഭാഗം. അവകാശം. ",
+        {
+          "syr": "ܡܢܵܬ݂ܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܡܛܵܬ݂ܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Verify the headword's medial consonants and the two synonyms."
+      ]
+    },
+    {
+      "id": "p032-l-034",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܗܲܬ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܗܸܬ݂"
+        }
+      ],
+      "gloss": [
+        "ലജ്ജിച്ചു. മനസ്സുകലങ്ങി. (",
+        {
+          "syr": "ܒ"
+        },
+        ". ",
+        {
+          "syr": "ܡܸܢ"
+        },
+        " വിഭക്തി.) ",
+        {
+          "syr": "ܒܸܗܬܲܢ ܗ̄ܘܵܝ ܐܲܦܲܝ̈ܗܘܿܢ"
+        },
+        " അവർക്കു ലജ്ജതോന്നി. ലജ്ജിച്ചു."
+      ],
+      "notes": [
+        "The example continues at the top of printed page 45. Check the points and the suffixes."
+      ],
+      "continuation": "p032-right.xml#left"
+    }
+  ]
+}

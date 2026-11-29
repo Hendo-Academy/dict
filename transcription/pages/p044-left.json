@@ -1,0 +1,640 @@
+{
+  "schema": 1,
+  "id": "p044-left",
+  "number": 68,
+  "pdf_page": 44,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p044-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܝܼ"
+        }
+      ],
+      "gloss": [
+        "ബഹിഷ്കരിച്ചു, പുറത്താക്കി, അന്യമാക്കി, മാറ്റി, ശുചീകരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܪܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "വി:",
+          "expanded": "വിഭക്തി:"
+        },
+        " ",
+        {
+          "syr": "ܡܸܢ"
+        },
+        ") ബഹിഷ്കരിക്കപ്പെട്ട, പുറത്താക്കപ്പെട്ട, മാറ്റപ്പെട്ട, ഒഴിഞ്ഞിരിക്കുന്ന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܪܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ: കം:",
+          "expanded": "ശബ്ദകർമ്മണി:"
+        },
+        " മാറി, വിട്ടുപോയി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "വി.",
+          "expanded": "ക്രിയാവിശേഷണം."
+        },
+        " പുറമെയായിട്ടു്, പുറമെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി: ബാഹ്യമായുള്ള, പുറമെയുള്ള, പുറത്തുള്ള, അന്യ, അകലെയുള്ള, പുറനാട്ടിലുള്ള. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") ",
+        {
+          "printed": "നാ:",
+          "expanded": "നാമം:"
+        },
+        " അജ്ഞാനി. ",
+        {
+          "syr": "ܡܸܠܬܵܐ ܒܲܪܵܝܵܐ"
+        },
+        " അക്ഷരാർത്ഥം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܝܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "പുറത്തു്, പുറമെ, ബഹിർ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരിശുദ്ധത, ശുദ്ധത, ശുചി, അകലം, ദൂരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܝܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܲܪܝܵܬ݂ܵܐ"
+        },
+        ") ",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " തെരുവു്, അങ്ങാടി, തെരുവീഥി, വിശാലസ്ഥലം, വിലാസസ്ഥലം."
+      ],
+      "notes": [
+        "Check the initial form and exact pointing."
+      ]
+    },
+    {
+      "id": "p044-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܘܼܝܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܪܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുറത്തുള്ളതു്, പുറവശം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܝܵܢܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "വി.",
+          "expanded": "ക്രിയാവിശേഷണം."
+        },
+        " പുറത്തു്, പുറമെ."
+      ],
+      "notes": [
+        "Check the Syriac letters before the adverbial ending."
+      ]
+    },
+    {
+      "id": "p044-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുറവശം, ബാഹ്യത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܪܝܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാറ്റൽ, ദൂരീകരണം, വേർവിട്ടിരിക്കൽ, വിഷയപരിത്യാഗം, അപഹരണം, സന്ധികളിലുള്ള ഒഴിഞ്ഞ ഇട."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܪܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "തിരികല്ലിന്റെ സ്വരം, കരികല്ലു്."
+      ],
+      "notes": [
+        "Check the consonants in the stretched headword and the final gloss."
+      ]
+    },
+    {
+      "id": "p044-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܢܵܬ݂ܵܐ"
+        },
+        " മൊട്ട, പുത്രി, കുട്ടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܫܓܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ക്ഷീണം, തളർച്ച, കെല്പില്ലായ്മ."
+      ],
+      "notes": [
+        "Check the headword's middle consonants."
+      ]
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p044-l-016",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܫܲܠ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܫܸܠ"
+        }
+      ],
+      "gloss": [
+        "പഴുത്തു, മൂത്തു, പാകമായി. സ: പാകംചെയ്തു, ഉരുക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-017",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܫܸܠ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ: കം:",
+          "expanded": "ശബ്ദകർമ്മണി:"
+        },
+        " വെന്തു, ഉരുകി, ദഹിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-018",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܫܸܠ"
+        }
+      ],
+      "gloss": [
+        "പഴുപ്പിച്ചു, പാകംചെയ്തു, വേവിച്ചു, രുചിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-019",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܫܲܠ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ: കം:",
+          "expanded": "ശബ്ദകർമ്മണി:"
+        },
+        " പാകമായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-020",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܫܸܠ"
+        }
+      ],
+      "gloss": [
+        "പഴുപ്പിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-021",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܫܵܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "പാകം ചെയ്യപ്പെട്ടതു്, പാകം ചെയ്യൽ, വേവിക്കൽ, പഴുപ്പു്, ഭോജനം, ആഹാരം, ഭോജ്യപദാർത്ഥങ്ങൾ, കറി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-022",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܫܵܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܵܫܹܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "syr": "ܡܛܲܟ݂ܣܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܛܲܒܵܚܵܐ"
+        },
+        " പാചകൻ, വേഗം പാകമാക്കുന്ന സാധനം."
+      ],
+      "notes": [
+        "Check the exact inline Syriac equivalents."
+      ]
+    },
+    {
+      "id": "p044-l-023",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܫܵܠܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܫܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܵܫܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "പഴുപ്പു്. മൂപ്പു്."
+      ],
+      "notes": [
+        "Check the vowels of all three forms."
+      ]
+    },
+    {
+      "id": "p044-l-024",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܫܠܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പാചകൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-025",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܫܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി. പൂർണ്ണ, തയ്യാറാക്കപ്പെട്ട."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-026",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܫܘܼܫܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܫܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കൈപ്പുള്ള ഒരു ചെടി."
+      ],
+      "notes": [
+        "Check the middle consonants of both forms."
+      ]
+    },
+    {
+      "id": "p044-l-027",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി:",
+          "expanded": "ക്രിയ:"
+        },
+        " രാപ്പാർത്തു. ",
+        {
+          "syr": "ܒܘܬ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-028",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܬܝܼܬ݂ܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܬ݂ܵܐܝܼ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܵܬ̈ܝܵܬ݂ܵܐ"
+        },
+        ") പാത്രം, വീപ്പ, വീഞ്ഞു സൂക്ഷിക്കുന്നതിനുള്ള വലിയ പാത്രം."
+      ],
+      "notes": [
+        "Check the two spellings and their plural."
+      ]
+    },
+    {
+      "id": "p044-l-029",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܬ݂ܘܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " ബ്രഹ്മചാരി, അവിവാഹിതൻ, ചാരിത്ര്യശീലൻ. (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ചാരിത്ര്യലക്ഷണങ്ങൾ) ",
+        {
+          "syr": "ܒܬ݂ܘܼܠܬܵܐ"
+        },
+        " കന്നി നക്ഷത്രക്കൂട്ടം, മുട്ട, അണ്ഡം, വിവാഹം കഴിച്ചിട്ടില്ലാത്തവൾ, കന്യക."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-030",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܬ݂ܘܼܠܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "വി:",
+          "expanded": "ക്രിയാവിശേഷണം:"
+        },
+        " ചാരിത്ര്യത്തോടെ, വിഷയവിരക്തിയോടെ, വിനയത്തോടെ, കന്യാവ്രതത്തോടെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p044-l-031",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܬ݂ܘܼܠܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബ്രഹ്മചാരിത്വം, വിഷയവിരക്തി, ജിതേന്ദ്രിയത്വം, ശുചിത്വം, വിവാഹം ചെയ്യാത്തയുള്ള സ്ഥിതി. Virginity."
+      ],
+      "notes": [
+        "The Malayalam phrase വിവാഹം ചെയ്യാത്തയുള്ള സ്ഥിതി spans two pages and is followed by the printed English gloss Virginity."
+      ],
+      "continuation": "p044-right.xml#left"
+    }
+  ]
+}

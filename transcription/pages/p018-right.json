@@ -1,0 +1,731 @@
+{
+  "schema": 1,
+  "id": "p018-right",
+  "number": 17,
+  "pdf_page": 18,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p018-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܙܓܲܕܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്ഥാനാധിപത്യം. നിയമനം. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Check the final Syriac synonym."
+      ]
+    },
+    {
+      "id": "p018-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܛܵܐ"
+        }
+      ],
+      "gloss": [
+        "അപ്പോൾ. അതിന്റെ ശേഷം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܟ݂"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܐܲܟ݂ܘܵܬ݂"
+        },
+        " എന്നാക്കിയിട്ടു പെരുക്കം) ",
+        {
+          "printed": "ഉപ:",
+          "expanded": "ഉപസർഗ്ഗം:"
+        },
+        " പോലെ. തക്കവണ്ണം. ഉദ്ദേശം. ",
+        {
+          "syr": "ܐܲܝܟ݂ ܕܲܒ݂ܡܸܠܬܵܐ"
+        },
+        " ദൃഷ്ടാന്തമായിട്ടു്. ",
+        {
+          "syr": "ܕܲܒ݂ܡܘܿܠܵܐ"
+        },
+        " – മിക്കവാറും. പ്രായേണ. ",
+        {
+          "syr": "ܕܲܒ݂ܗܸܦܟܵܐ"
+        },
+        " – എതിരായിട്ടു്. മറിച്ചു്. ",
+        {
+          "syr": "ܕܠܡܹܐܡܲܪ"
+        },
+        " – ഒരുപ്രകാരംപറഞ്ഞാൽ. ",
+        {
+          "syr": "ܐܲܟܡܲܢ ܕ"
+        },
+        " ഒരുവനെപ്പോലെ. പോലെ. ആയിട്ടു്. ",
+        {
+          "syr": "ܐܲܝܟ݂ ܙܸܕܩܵܐ"
+        },
+        " ഒത്തവിധം. ",
+        {
+          "syr": "ܕ"
+        },
+        " – ഭാവത്രപാർത്ഥം. ",
+        {
+          "syr": "ܡܵܐ ܕ"
+        },
+        " – അതുവരെ. ",
+        {
+          "syr": "ܕܲܫܡܲܢ"
+        },
+        " – നമ്മുടെ നാമത്തിൽ. ",
+        {
+          "syr": "ܐܲܝܕܲܝܢ"
+        },
+        " – ഏതുതരത്തിൽ. ഉദാഹരണമായി. ",
+        {
+          "syr": "ܕܗܘܿ"
+        },
+        " – എങ്ങനെയെങ്കിലും."
+      ],
+      "notes": [
+        "Check the small points of the Syriac examples and the Malayalam reading before അതുവരെ."
+      ]
+    },
+    {
+      "id": "p018-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܟܵܐ"
+        }
+      ],
+      "gloss": [
+        "എവിടെ. ",
+        {
+          "syr": "ܟܠ ܐܲܝܟܵܐ ܕ"
+        },
+        " .... എല്ലായിടത്തും. ",
+        {
+          "syr": "ܐܲܝܟܵܘ"
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " അ: എങ്ങനെ. എന്തുകൊണ്ടു്. ",
+        {
+          "syr": "ܐܝܼܬ݂ ܐܲܝܟܵܐ ܕ"
+        },
+        " .... ചിലപ്പോൾ. ചിലതു്. ",
+        {
+          "syr": "ܠܐܲܝܟܵܐ"
+        },
+        " എതുവരെ. എത്രനീളം. എവിടേയ്ക്കു്."
+      ],
+      "notes": [
+        "Verify the second Syriac form and the Malayalam abbreviation after ടി."
+      ]
+    },
+    {
+      "id": "p018-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܟܲܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "എങ്ങനെ. പോലെ. ",
+        {
+          "syr": "ܐܲܝܟܲܢܵܐ ܕ"
+        },
+        " .. എന്നപ്രകാരം. കൊണ്ടു്. ",
+        {
+          "syr": "ܐܲܝܟ݂ ܐܲܝܟܲܢ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܝܟ݂ ܐܲܝܟܲܢܵܐ"
+        },
+        " എങ്ങനെ. എങ്ങനെയെന്നാൽ. ",
+        {
+          "syr": "ܐܲܝܟܲܢܵܐ ܕܗܘܿ"
+        },
+        " എങ്ങനെ ആയിരുന്നാലും."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܟܲܢܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "എങ്ങനെയെന്നുള്ള സ്ഥിതിയിൽ. യഥാവൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܟܲܢܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܝܟܲܢܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്ഥിതി. കാഴ്ചാവസ്ഥ. വിധം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܟܲܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "എങ്ങനെയെന്നുള്ള സ്ഥിതിയിലുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܡܸܟܵܐ"
+        }
+      ],
+      "gloss": [
+        "എവിടെ നിന്നു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟ݂ܘܵܬ݂"
+        }
+      ],
+      "gloss": [
+        "പോലെ; (സദാ സംബന്ധകപ്രത്യയം ചേർന്നേ വരൂ) ",
+        {
+          "printed": "ദൃ.",
+          "expanded": "ദൃഷ്ടാന്തം."
+        },
+        " ",
+        {
+          "syr": "ܠܲܝܬ݁ ܐܲܟ݂ܘܵܬ݂ܵܟ݂ ܡܵܪܝܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Example continues at the top of the right column. Verify the suffix marks."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p018-r-011",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟ݂ܘܵܬܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പോലെയുള്ള. സമമുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-012",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟ݂ܘܵܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܟ݂ܘܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "പോലെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-013",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟ݂ܚܕ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܟ݂ܚܕܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരുമിച്ചു്. ഒന്നായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-014",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟ݂ܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "പോലെ. തക്കവണ്ണം. ",
+        {
+          "syr": "ܐܲܟ݂ܡܵܐ ܕܐܝܼܬ݂"
+        },
+        " ഉള്ളതുപോലെ. ഉള്ളിടത്തോളം. ആയിരിക്കുന്നിടത്തോളം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-015",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܟܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܝܼܟܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " രാഗം. സ്വരം. സ്വരവാസന. രാഗപ്പാറ്റു്. ശബ്ദലയം. ",
+        {
+          "syr": "ܢܸܥܡܬܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the historical spelling of രാഗപ്പാറ്റു് and the two forms."
+      ]
+    },
+    {
+      "id": "p018-r-016",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܟܵܦܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉത്സാഹി. ",
+        {
+          "syr": "ܐܸܟܲܦ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-017",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܠ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഏ. പു.",
+          "expanded": "ഏകവചനം, പുല്ലിംഗം."
+        },
+        " ദൈവം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-018",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܠܫܲܕܲܝ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܝܼܠܓ̄ܢܵܒܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഏ. പു.",
+          "expanded": "ഏകവചനം, പുല്ലിംഗം."
+        },
+        " സർവ്വവല്ലഭനായ ദൈവം."
+      ],
+      "notes": [
+        "Check the reading of gamal and the marks on the second form."
+      ]
+    },
+    {
+      "id": "p018-r-019",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കലമാൻ. (",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܲܝܠܬܵܐ"
+        },
+        ")"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-020",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " സഹായം. തുണ. സഹായി. സംരക്ഷകൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-021",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܠܘܿܠ"
+        }
+      ],
+      "gloss": [
+        "സെപ്റ്റംബർ മാസം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-022",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܠܹܝܢ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ദ്വിലി.",
+          "expanded": "ദ്വിലിംഗം:"
+        },
+        " ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        ") ഏവർ. ",
+        {
+          "syr": "ܐܲܝܢܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܝܕܵܐ"
+        },
+        " ഏ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-023",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܠܸܠ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " പ്രലപിച്ചു. ",
+        {
+          "syr": "ܝܲܠܸܠ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-024",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܠܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വൃക്ഷം. മരം. തടി. ",
+        {
+          "syr": "ܐܝܼܠܵܢܵܐ ܕܒܸܫܡܵܐ"
+        },
+        " ബാൽസ്മ വൃക്ഷം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-025",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܠܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വൃക്ഷത്തിന്നടുത്ത. വൃക്ഷത്തെ സംബന്ധിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-026",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܠܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ചെറിയവൃക്ഷം. വൃക്ഷത്തിന്റെ കൊമ്പു്. വണ്ണമുള്ള തടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-027",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܠܵܪܣܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വലിയ വൃക്ഷം. കാടു്."
+      ],
+      "notes": [
+        "Check the last two Syriac consonants."
+      ]
+    },
+    {
+      "id": "p018-r-028",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܡܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പകൽ. ",
+        {
+          "syr": "ܝܵܘܡܵܐ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-029",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܹܝܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി. വി.",
+          "expanded": "ക്രിയാവിശേഷണം:"
+        },
+        " അതെ. ഉവ്വു. എന്നാൽ. ഒ. നിശ്ചയമായും. സത്യമായും. അങ്ങനെയാകട്ടെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p018-r-030",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഏവൻ. യാവൻ. (",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܲܝܕܵܐ"
+        },
+        ") ",
+        {
+          "syr": "ܐܲܝܢܵܐ ܕܗܘܿ"
+        },
+        " ആരെങ്കിലും."
+      ],
+      "notes": []
+    }
+  ]
+}

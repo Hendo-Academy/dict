@@ -1,0 +1,813 @@
+{
+  "schema": 1,
+  "id": "p019-left",
+  "number": 18,
+  "pdf_page": 19,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p019-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܢܵܝܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܝܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "തരം. ഗുണം. ലക്ഷണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܲܐܝܲܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܝܲܢ"
+        }
+      ],
+      "gloss": [
+        "ഏതെങ്കിലും ഒരു ഗുണമുള്ളതായി. മറ്റൊന്നിന്റെ ഭാവം, അഥവാ തരം സ്വീകരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഏതെങ്കിലും ഒരു ഗുണത്തെ കാണിക്കുന്ന. ",
+        {
+          "syr": "ܫܡܵܐ ܐܲܝܢܵܝܵܐ"
+        },
+        " വിശേഷണനാമം. ",
+        {
+          "syr": "ܠܵܐ ܐܲܝܢܵܝܵܐ"
+        },
+        " നിർഗുണൻ. തനി. ശുദ്ധ. വെറും."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܡܲܒܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " അദ്ധ്യാപകൻ. മയ്യാദരഹിതൻ. അക്രമപ്രമാണി."
+      ],
+      "notes": [
+        "Check the Syriac syllable points and the historical Malayalam spelling before രഹിതൻ."
+      ]
+    },
+    {
+      "id": "p019-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܣܓ݂ܘܿܓ݂ܝܼ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܝܼܣܘܿܓ݂ܘܿܓ݂ܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " തർക്കശാസ്ത്രം. തർക്കവിദ്യ. ന്യായവാദം."
+      ],
+      "notes": [
+        "The second form has an additional waw after samekh. Check the small points."
+      ]
+    },
+    {
+      "id": "p019-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܡܪܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܝܼܡܪܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " യസ്പിക്കല്ലു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܡܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " തീ കത്തിക്കുന്ന പാത്രം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܩܲܝ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܝܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " വെറുതെ. വൃഥാ. വ്യർത്ഥമായി. നിഷ്പ്രയോജനമായി. യോഗ്യത കൂടാതെ. അകാരണമായി. ഇനിവോടെ."
+      ],
+      "notes": [
+        "Check the final Malayalam word."
+      ]
+    },
+    {
+      "id": "p019-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܩܲܠܬܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഒരുതരം കല്ലു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܵܪ"
+        }
+      ],
+      "gloss": [
+        "മേയ് മാസം."
+      ],
+      "notes": [
+        "Check the small dot below yudh."
+      ]
+    },
+    {
+      "id": "p019-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ഇടവിതാനം. വായു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܙܲܝܢܵܐ"
+        },
+        " ഒരു ഔഷധം."
+      ],
+      "notes": [
+        "Check the first letter of the Syriac gloss."
+      ]
+    },
+    {
+      "id": "p019-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "syr": "ܐܝܼܪܬܵܐ"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        ") ഓട്ടുപാത്രം. ചെമ്പു പാത്രം. ഒരു വൻപാത്രം. വാപ്പു്. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Read both Syriac explanations after വാപ്പു്."
+      ]
+    },
+    {
+      "id": "p019-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܪܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܝܼܪܹܝܢ"
+        }
+      ],
+      "gloss": [
+        "താമ്രകിട്ടം. അഥവാ താമ്രച്ചുണ്ണം. അയോമലം, അഥവാ അയച്ചുണ്ണം. ചെമ്പുകട്ടകം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܪܘܿܣܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܚܘܼܠܕܵܐ"
+        },
+        ". ",
+        {
+          "gap": "untranscribed"
+        },
+        " പല്ലി. തുരപ്പൻ."
+      ],
+      "notes": [
+        "Check the second Syriac synonym."
+      ]
+    },
+    {
+      "id": "p019-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܝܪܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " കണ്ണിന്റെ കൃഷ്ണമണിയുടെ വൃത്തം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܪܣܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܝܼܪܲܣܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܫܘܼܫܲܢܵܐ ܚܸܘܵܪܬܵܐ"
+        },
+        " താമര. താമരപ്പൂവു്."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p019-l-018",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി:",
+          "expanded": "ക്രിയ:"
+        },
+        " ഉണ്ടു്. (ഈ അർത്ഥത്തിൽ പെരുക്കമില്ല.) ആകുന്നു. (ഈ അർത്ഥത്തിൽ ",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " നാമം പോലെ ",
+        {
+          "syr": "ܐܝܼܬܲܝܢ ܐܝܼܬܲܝ"
+        },
+        " ഇത്യാദി പെരുക്കം. ഭൂതകാലം. ",
+        {
+          "syr": "ܐܝܼܬܲܝ ܗ̄ܘܵܝܬ݂"
+        },
+        " വിധി. ",
+        {
+          "syr": "ܐܝܼܬܲܝܢ ܗ̄ܘܵܘ"
+        },
+        " ഭാവിഷ്യം. ",
+        {
+          "syr": "ܐܸܗܘܸܐ ܐܝܼܬܲܝ"
+        },
+        " ഭാവരൂപം. ",
+        {
+          "syr": "ܡܹܐܝܼܬ݂"
+        },
+        ". ",
+        {
+          "syr": "ܐܝܼܬ݂ ܕܐܵܡܲܪ"
+        },
+        " ഒരാൾ പറയുന്നു. ",
+        {
+          "syr": "ܕܐܵܡܪܝܼܢ"
+        },
+        " – ചിലർ പറയുന്നു."
+      ],
+      "notes": [
+        "Check the inflected forms and parenthesis in the grammatical examples."
+      ]
+    },
+    {
+      "id": "p019-l-019",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܬ݂ܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉള്ളായ്മ. കാതൽ. ഉണ്ടായിരിക്കൽ. ഭാവം. ",
+        {
+          "syr": "ܐܘܼܣܝܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܝܵܬ݂"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-020",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܬ݂ܘܼܬܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി. വി.",
+          "expanded": "ക്രിയാവിശേഷണം:"
+        },
+        " കാതലിന്നടുത്ത പ്രകാരത്തിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-021",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܬ݂ܘܼܬܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാതലിന്നടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-022",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܬ݂ܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉണ്ടായിരിക്കുന്നവൻ. വസ്തു. പദാർത്ഥം. പരാപര വസ്തു. മൂലം. ",
+        {
+          "syr": "ܐܝܼܬ݂ܝܵܐ ܕܡܸܫܬܲܪܹܐ"
+        },
+        " വിശാചു്."
+      ],
+      "notes": [
+        "Check the consonants and points of the example and the final Malayalam word."
+      ]
+    },
+    {
+      "id": "p019-l-023",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܬ݂ܝܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "കാതലിന്നടുത്ത പ്രകാരത്തിൽ. സാക്ഷാൽ. നിത്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-024",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܬ݂ܝܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാതലിന്നടുത്ത. സാക്ഷാലുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-025",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܠܲܝܬ݁"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " ഇല്ല. (പെരുക്കുമ്പോൾ) അല്ല. ",
+        {
+          "syr": "ܠܲܝܬܲܝ"
+        },
+        " ഞാനല്ല ഇത്യാദി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-026",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܠܲܝܬܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ",
+        {
+          "syr": "ܫܲܪܸܟ݂ ܠܵܐ ܡܸܕܸܡ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the first word of the Syriac example."
+      ]
+    },
+    {
+      "id": "p019-l-027",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܠܲܝܬܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഇല്ലായ്മ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-028",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܝܼܬ݂ܝܼܩܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܝܼܬ݂ܝܼܩܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "syr": "ܬܲܩܢܘܼܬ݂ ܕܘܼܒܵܪܹ̈ܐ"
+        },
+        " വ്യാപാരക്രമം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-029",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܟܸܕ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܟܲܕ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܟܲܕ݂"
+        }
+      ],
+      "gloss": [
+        "കഠിനമുള്ളതാക്കി. കട്ടിയുള്ളതാക്കി. ",
+        {
+          "syr": "ܐܸܬܩܲܫܝܼ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the variant vowels and the dot beneath dalath."
+      ]
+    },
+    {
+      "id": "p019-l-030",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܡܘܿܟܵܕ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "കഠിനം. കടുപ്പം."
+      ],
+      "notes": [
+        "Check the medial consonants and pointing."
+      ]
+    },
+    {
+      "id": "p019-l-031",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܸܕܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " അണലിപ്പാമ്പു്. വിരിയൻ പാമ്പു്. ",
+        {
+          "syr": "ܟܘܿܪܦܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-032",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܲܕܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܟܲܕܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܟܲܕܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പൂവൻകോഴി. (",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܲܟܲܕܬܵܐ"
+        },
+        ") ",
+        {
+          "syr": "ܬܲܪܢܵܓ݂ܠܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check all three forms, particularly the taw and nun."
+      ]
+    },
+    {
+      "id": "p019-l-033",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܘܿܪ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "പേർ",
+          "expanded": "പേർഷ്യൻ ഭാഷ"
+        },
+        ") തൊഴുത്തു്. കുതിരലായം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-l-034",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟ݂ܚܕܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܟ݂ܘܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܟ݂ܘܵܬ݂"
+        }
+      ],
+      "gloss": [
+        "ഇവ ",
+        {
+          "syr": "ܐܲܝܟ݂"
+        },
+        " എന്ന പദത്തിന്റെ ശേഷം നോക്കുക."
+      ],
+      "notes": [
+        "Verify the middle letter of the second headword."
+      ]
+    }
+  ]
+}

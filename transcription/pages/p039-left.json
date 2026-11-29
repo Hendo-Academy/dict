@@ -1,0 +1,703 @@
+{
+  "schema": 1,
+  "id": "p039-left",
+  "number": 58,
+  "pdf_page": 39,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p039-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܣܝܼܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഹീനമായ, നിന്ദിതമായ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܣܝܼܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "നിന്ദയോടെ, നിരസത്തോടെ, അജാഗ്രതയോടെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܣܝܼܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദ, ഉപേക്ഷ, ധിക്കാരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܝܵܢܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܣܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܣܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മിതമില്ലായ്മ, പരുക്കേടു്."
+      ],
+      "notes": [
+        "Check the second gloss."
+      ]
+    },
+    {
+      "id": "p039-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܣܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദിക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܣܝܵܢܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "ധിക്കാരമായിട്ടു്, നിന്ദയായിട്ടു്, വഷളായിട്ടു്, ഹീനമായിട്ടു്, അജാഗ്രതയായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܣܝܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അമിതത്വം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܣܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദ്യ, പരിത്യാജ്യ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܵܕ݂ܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܸܣܵܕ݂ܘܵܬ݂ܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܐܝܼ"
+        },
+        ") തലയിണ."
+      ],
+      "notes": [
+        "Check the points and the short second reading."
+      ]
+    },
+    {
+      "id": "p039-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܝܼܠܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "അരമന, പള്ളി, കച്ചേരി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܣܲܡ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܣܸܡ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "വി.",
+          "expanded": "വിഭക്തി."
+        },
+        " ",
+        {
+          "syr": "ܠ"
+        },
+        ") മാധുര്യമായി, ഇഷ്ടപ്പെട്ടു, സന്തോഷിച്ചു, പ്രസാദിച്ചു, സുഗന്ധമുള്ളതായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܸܡ"
+        }
+      ],
+      "gloss": [
+        "മധുരിപ്പിച്ചു, ഇഷ്ടം വരുത്തി, ആനന്ദിപ്പിച്ചു. മസ്സാല കൂട്ടി, പരിമളപ്പെടുത്തി, പരിമളവസ്തുക്കൾ പൂശി. ",
+        {
+          "syr": "ܡܒܲܣܸܡ ܙܡܝܼܪܵܬ݂ܵܐ"
+        },
+        " (ഇമ്പമുള്ള സങ്കീർത്തനങ്ങളെ രചിക്കുന്നവൻ) ദാവീദു ദീർഘദർശി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܣܲܡ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ആനന്ദിച്ചു, സന്തോഷിച്ചു, ഇമ്പപ്പെട്ടു, പ്രമോദിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܣܸܡ"
+        }
+      ],
+      "gloss": [
+        "പരിമളമുള്ളതാക്കി, സുഗന്ധമുള്ളതാക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܸܣܡܵܢܹ̈ܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܸܣܡܹ̈ܐ"
+        },
+        ") സുഗന്ധവസ്തു, പരിമളവസ്തു, കുന്തുരുക്കം. ",
+        {
+          "syr": "ܣܵܡ ܒܸܣܡܵܐ"
+        },
+        " സുഗന്ധദ്രവ്യം കത്തിച്ചു. ധൂമം അർപ്പിച്ചു. ",
+        {
+          "syr": "ܒܹܝܬ݂ ܒܸܣܡܵܐ"
+        },
+        " ധൂപക്കുറ്റി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഇഷ്ടം, ഇമ്പം, ആനന്ദം, വിരുന്നു്, പരിമളത്തൈലം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܡܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "സുഗന്ധം, സുഗന്ധവസ്തുക്കാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p039-l-019",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܡܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരിമളത്തൈലം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-020",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "പരിമളവസ്തു വിൽക്കുന്നവൻ, പരിമളത്തൈലം ഉണ്ടാക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-021",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܵܡܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " യാന്റെ തൊഴിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-022",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܣܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആനന്ദം, ആഹ്ലാദം, ഇമ്പം, ഭാഗ്യം, വിരുന്നു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-023",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܣܘܿܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഇമ്പമുള്ള, മധുരമുള്ള, സുഖഭോഗത്തിലേക്കു ചായ്‌വുള്ള, ഒരുതരം ചെടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-024",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܝܼܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഇമ്പമുള്ള, ആഹ്ലാദമുള്ള, സാധുത്വമുള്ള, കനിവുള്ള, നന്മനസ്സുള്ള, മാധുര്യമുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-025",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܝܼܡܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "സന്തോഷമായിട്ടു്, ഇമ്പമായിട്ടു്, നന്മനസ്സായിട്ടു്, ചിതമായിട്ടു്, മിതമായിട്ടു്, കനിവോടെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-026",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܝܼܡܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാധുര്യം, കനിവു്, കരുണ, സന്തോഷം, ഇമ്പം, നന്മനസ്സു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-027",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܣܡܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "സുഗന്ധവസ്തുക്കൾ ഉണ്ടാക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-028",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܣܡܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "സന്തോഷമുള്ള, ഇമ്പമുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-029",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܒܸܣ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܣܲܣ"
+        },
+        ") കീറിപ്പറിച്ചു, പറിച്ചുകീറി, കടിച്ചുകീറി. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") കന്യാലംഘനം ചെയ്തു."
+      ],
+      "notes": [
+        "Check the headword's doubled consonants."
+      ]
+    },
+    {
+      "id": "p039-l-030",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܣܒܸܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "പറിച്ചുകീറപ്പെട്ട. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") അധിമതിയായുള്ള. ലംഘിത."
+      ],
+      "notes": [
+        "Check the Malayalam before ലംഘിത."
+      ]
+    },
+    {
+      "id": "p039-l-031",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܣܒܲܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-032",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܣܒܵܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "കീറിപ്പറിക്കൽ, കീറൽ, പറിച്ചുകീറൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-l-033",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܒܸܣܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܣܒܸܣܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തലയിണ. ഉപധാനം."
+      ],
+      "notes": [
+        "Check the endings of the two printed forms."
+      ]
+    },
+    {
+      "id": "p039-l-034",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܒܲܣܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " ഒരുവക നാണയം, സ്വർണ്ണക്കട്ടി, വെള്ളിക്കട്ടി. 700 ",
+        {
+          "syr": "ܙܘܼܙܝܼܢ"
+        },
+        "."
+      ],
+      "notes": [
+        "The unit after 700 reads ܙܘܼܙܝܼܢ. Check the points and the headword."
+      ]
+    },
+    {
+      "id": "p039-l-035",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܘܿܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുക. Soot. ",
+        {
+          "syr": "ܐܲܦܩܲܚܘܿܣ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the second Syriac term."
+      ]
+    },
+    {
+      "id": "p039-l-036",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܣܘܿܪܝܼܠ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܵܣܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മൂലക്കരു."
+      ],
+      "notes": [
+        "Check the exact spelling of the two marked forms."
+      ]
+    },
+    {
+      "id": "p039-l-037",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܛܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വസ്ത്രത്തിൽ വിടപ്പിച്ചിരിക്കുന്ന രേന്ത. തൊങ്ങൽ."
+      ],
+      "notes": [
+        "Check the wording of the first gloss."
+      ]
+    }
+  ]
+}

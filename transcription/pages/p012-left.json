@@ -1,0 +1,849 @@
+{
+  "schema": 1,
+  "id": "p012-left",
+  "number": 4,
+  "pdf_page": 12,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p012-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܒ݂ܝܼܠܬ݂ܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܒ݂ܠܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "gap": "untranscribed"
+        },
+        ") ഊട്ടുമുറി, ഭോജനശാല, തട്ടു്, മാളിക, കോട്ട. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Check the headword points and read the plural and the Syriac form after the gloss."
+      ]
+    },
+    {
+      "id": "p012-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܵܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ഭ്രാന്തൻ."
+      ],
+      "notes": [
+        "Check the vowel on beth."
+      ]
+    },
+    {
+      "id": "p012-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܒܵܠܘܿ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പുസ്തകങ്ങളിൽ ഉപയോഗിക്കപ്പെടുന്ന അടയാളം. ദൃ. *"
+      ],
+      "notes": [
+        "Check the vowels on alaph and beth, and the printed abbreviation before the asterisk."
+      ]
+    },
+    {
+      "id": "p012-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܒ݂ܡܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കുഴൽ."
+      ],
+      "notes": [
+        "The enlarged scan shows a loop before taw. Check the reading of mim and the small points."
+      ]
+    },
+    {
+      "id": "p012-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഹി.",
+          "expanded": "ഹീബ്രു ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കല്ലു്, ശില, കൽക്കൂട്ടം, കൽക്കൂമ്പാരം, അടയാളം, ചിഹ്നം. ",
+        {
+          "syr": "ܐܲܒ݂ܢܵܐ ܕܟܸܫܠܵܐ"
+        },
+        " ഉതപ്പിന്റെ കല്ലു്. ",
+        {
+          "gap": "untranscribed"
+        },
+        " നാഴികക്കല്ലു്, നാഴികമണി."
+      ],
+      "notes": [
+        "Check the points in the first compound and read the Syriac before നാഴികക്കല്ലു്."
+      ]
+    },
+    {
+      "id": "p012-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܲܢܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܒܲܐܢܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܒܵܢܘܿܣܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܒܵܢܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ഒരുതരം വൃക്ഷം, കരിങ്കാലി, കോവിദാരം, മന്ദാരം, കരിമരുതു്."
+      ],
+      "notes": [
+        "Four forms are printed across the line break. Recheck the hard/soft dots on beth and the vowels."
+      ]
+    },
+    {
+      "id": "p012-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "gap": "untranscribed"
+        },
+        " ",
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " മഠാധിപൻ, സന്ന്യാസി, വനവാസി. ",
+        {
+          "gap": "untranscribed"
+        },
+        " പുൽക്കൂടു്."
+      ],
+      "notes": [
+        "The scan gives four headword forms and a further Syriac example. Verify the displayed form and transcribe the other forms."
+      ]
+    },
+    {
+      "id": "p012-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݁ܣܪܝܼܕܝܼܢ"
+        }
+      ],
+      "gloss": [
+        "ഒരുതരം ചൊറി, ഒരുവക കുഷ്ഠരോഗം, വിസർപ്പം."
+      ],
+      "notes": [
+        "Check dalath versus rish before the last yudh and the Malayalam disease name."
+      ]
+    },
+    {
+      "id": "p012-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܲܣܬܲܐܓܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഏഴു ഭാഷകളടങ്ങിയ ഒരു നിഘണ്ടുവിന്റെ പേരു്."
+      ],
+      "notes": [
+        "Check the points on the Syriac book title, especially the two around taw."
+      ]
+    },
+    {
+      "id": "p012-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ധൂളി, പൊടി, മണൽ. ",
+        {
+          "gap": "untranscribed"
+        },
+        " പറന്നു. ശക്തനായി."
+      ],
+      "notes": [
+        "Read the Syriac across the line break and confirm the Malayalam verb against the enlarged scan."
+      ]
+    },
+    {
+      "id": "p012-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܒܲܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ചിറകു്, ഈയൽ, വെള്ളീയം. ",
+        {
+          "syr": "ܐܸܒܪܹ̈ܐ ܕܒܲܪܢܵܫܵܐ"
+        },
+        " മനുഷ്യന്റെ ഭുജങ്ങൾ."
+      ],
+      "notes": [
+        "Check the points on the plural and the headword, and the middle Malayalam glosses."
+      ]
+    },
+    {
+      "id": "p012-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കാരീയം, സീസം, സീസപത്രകം, വേഴം, ഞാങ്ങണ."
+      ],
+      "notes": [
+        "Check the headword marks and the Malayalam forms."
+      ]
+    },
+    {
+      "id": "p012-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഈയത്തിനടുത്ത."
+      ],
+      "notes": [
+        "Check the Syriac points."
+      ]
+    },
+    {
+      "id": "p012-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܲܪܘܿܙܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ",
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " കറകളഞ്ഞ പൊന്നു്, മാറ്റേറിയ പൊന്നു്."
+      ],
+      "notes": [
+        "Check the vowels on beth and the first waw."
+      ]
+    },
+    {
+      "id": "p012-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܲܪܘܿܛܘܿܢܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ക്രു.വ. ",
+        {
+          "syr": "ܒܲܪܟܬܵܐ ܕܚܲܩܠܵܐ"
+        }
+      ],
+      "notes": [
+        "Bar Bahlul col. 20 supports the two Syriac readings. Check the pointing and the abbreviation ക്രു.വ. before expanding it."
+      ]
+    },
+    {
+      "id": "p012-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܲܪܘܿܐܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "ഭംഗിയുള്ള വസ്തു."
+      ],
+      "notes": [
+        "Check the medial consonants and points."
+      ]
+    },
+    {
+      "id": "p012-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܪܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " അറബി. പ്രസംഗി, വാക്സാമർത്ഥ്യമുള്ളവൻ, വെള്ളം വെയ്ക്കുന്ന പാത്രം. ",
+        {
+          "syr": "ܒܲܠܒ݂ܘܼܠܵܐ"
+        }
+      ],
+      "notes": [
+        "Check the headword and later points in the Syriac reference, printed across the column break."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p012-l-018",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܪܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മുൾച്ചെടി, മുള്ളിന്റെ ഇലകൾ, കൂർമുള്ളു്. ",
+        {
+          "syr": "ܡܲܢܝܵܐ"
+        }
+      ],
+      "notes": [
+        "Check the headword and the vowel marks in the Syriac synonym."
+      ]
+    },
+    {
+      "id": "p012-l-019",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܒ݂ܪܵܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ഓടൽ, വേഴം, ഞാങ്ങണ, പോട്ടപ്പുല്ലു്, പപിർ എന്ന ചെടി, മുൻകാലങ്ങളിൽ പുസ്തകങ്ങൾക്കുള്ള പത്രങ്ങളുണ്ടാക്കിയിരുന്ന ചെടി."
+      ],
+      "notes": [
+        "Check the first Malayalam plant name and Syriac points."
+      ]
+    },
+    {
+      "id": "p012-l-020",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܫܵܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " മാത്രം.) ഉണങ്ങിയമുന്തിരിങ്ങാപ്പഴം, കിശമിശ."
+      ],
+      "notes": [
+        "Check the displayed headword and transcribe its second form."
+      ]
+    },
+    {
+      "id": "p012-l-021",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܓܸܐܠܘܿܐܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܓܸܠܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "കരിവോളമരം, ചെന്നിനായകം."
+      ],
+      "notes": [
+        "Check both Syriac forms and the first tree name."
+      ]
+    },
+    {
+      "id": "p012-l-022",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܓܵܐܦܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "syr": "ܚܘܼܒܵܐ"
+        },
+        " : ",
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " സ്നേഹം, ഉപവി."
+      ],
+      "notes": [
+        "Check the headword points. The same Syriac synonym appears on printed page 5."
+      ]
+    },
+    {
+      "id": "p012-l-023",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܓܸܐܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൈത്തെണ്ണ, തൈലം."
+      ],
+      "notes": [
+        "Check the headword consonants and vowels."
+      ]
+    },
+    {
+      "id": "p012-l-024",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܓܸܐܪܝܼܛܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܓܸܐܪܝܼܩܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "കൂൺ."
+      ],
+      "notes": [
+        "Check the points and the apparent ṭeth / qaph variant."
+      ]
+    },
+    {
+      "id": "p012-l-025",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܓܸܦܛܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "മെസ്രേൻ, എജിപ്തു്."
+      ],
+      "notes": [
+        "The Greek loan has pe before ṭeth. Verify its points and the Malayalam place names."
+      ]
+    },
+    {
+      "id": "p012-l-026",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܓܒܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " എലി; മൂഷികൻ. ",
+        {
+          "syr": "ܥܘܼܟܒ݂ܵܪܵܐ"
+        }
+      ],
+      "notes": [
+        "Check the points on the headword and the Syriac synonym."
+      ]
+    },
+    {
+      "id": "p012-l-027",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܓܒ݂ܵܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പെണ്ണെലി; ചെറിയ എലി."
+      ],
+      "notes": [
+        "Check the headword points."
+      ]
+    },
+    {
+      "id": "p012-l-028",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܓܸܕ݂ܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പെരിങ്കായം; സോമനാതി കായം."
+      ],
+      "notes": [
+        "Check the middle letters of both forms and transcribe the second form."
+      ]
+    },
+    {
+      "id": "p012-l-029",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܓܕܝܼܢ"
+        }
+      ],
+      "gloss": [
+        "ഉരൽ; കുമ്മായം; ഒരുവക തൊപ്പി."
+      ],
+      "notes": [
+        "Check dalath and yudh and their pointing."
+      ]
+    },
+    {
+      "id": "p012-l-030",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܓܓܸܠܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "ദൈവദൂതൻ; മാലാഖാ."
+      ],
+      "notes": [
+        "Read both printed forms. The consonants and points of the displayed reading need checking."
+      ]
+    },
+    {
+      "id": "p012-l-031",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܓܘܼܓܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തോടു്; ചാലു്; വെള്ളപ്പാത്തി; ഓവു്. ",
+        {
+          "syr": "ܒܘܼܒ݂ܝܵܐ"
+        }
+      ],
+      "notes": [
+        "Check the points on the headword and the Syriac synonym."
+      ]
+    },
+    {
+      "id": "p012-l-032",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܓܘܼܓܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "syr": "ܬܲܦܫܘܼܪܬܵܐ"
+        },
+        " മൂത്രധാരം."
+      ],
+      "notes": [
+        "Check the points of the headword and the second Syriac word, especially the initial taw."
+      ]
+    },
+    {
+      "id": "p012-l-033",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܓܘܼܓܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ജലപരിശോധകൻ."
+      ],
+      "notes": [
+        "Check the points and middle letter forms."
+      ]
+    },
+    {
+      "id": "p012-l-034",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܓܘܼܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " യുദ്ധം; പോരാട്ടം; ശണ്ഠ; മൽപ്പിടുത്തം. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Check the vowel on waw and transcribe the final Syriac form."
+      ]
+    },
+    {
+      "id": "p012-l-035",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܓܘܿܢܝܼܣܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܓܘܿܢܝܼܣܛܵܐ"
+        }
+      ],
+      "gloss": [
+        "യുദ്ധവീരൻ; യോദ്ധാവു്; മല്ലൻ; പരാക്രമീ."
+      ],
+      "notes": [
+        "The shorter form is printed first. Check the points on waw and samekh in both forms."
+      ]
+    },
+    {
+      "id": "p012-l-036",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܓܘܼܢܝܼܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " മരണവേദന; വ്യഥ; സന്താപം."
+      ],
+      "notes": [
+        "Check the headword points."
+      ]
+    },
+    {
+      "id": "p012-l-037",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܓܘܼܣܛܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܓܘܼܣܛܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "(റോമാ രാജാക്കന്മാർക്കുള്ള ഒരു പേരു്;) സ്തുത്യർഹൻ; പ്രഭയുള്ളവൻ;"
+      ],
+      "notes": [
+        "The note and gloss continue at the top of printed page 5. Verify the two Syriac forms."
+      ],
+      "continuation": "p012-right.xml#left"
+    }
+  ]
+}

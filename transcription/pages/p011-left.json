@@ -1,0 +1,717 @@
+{
+  "schema": 1,
+  "id": "p011-left",
+  "number": 2,
+  "pdf_page": 11,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p011-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܼܐܲܒ݂"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܝܸܬ݂ܐܲܒ݂"
+        },
+        ") ",
+        {
+          "printed": "ശ. ക.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " പിതാവായി."
+      ],
+      "notes": [
+        "Check the initial letter and the small points in the parenthesized form."
+      ]
+    },
+    {
+      "id": "p011-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܲܢܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܒ݂ܵܗܵܝܼܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പിതൃസ്ഥാനം, പിതൃത്വം."
+      ],
+      "notes": [
+        "Check both Syriac forms against the scan, including the medial letter of the first."
+      ]
+    },
+    {
+      "id": "p011-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܵܗܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܒ݂ܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ: വി:",
+          "expanded": "നാമവിശേഷണം:"
+        },
+        " പിതാവിന്നടുത്ത, പൈതൃക."
+      ],
+      "notes": [
+        "The form with he is printed first. Recheck the medial consonant in the second form."
+      ]
+    },
+    {
+      "id": "p011-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാദ്ധ്യസ്ഥം, സംരക്ഷണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p011-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ന.",
+          "expanded": "നാമം."
+        },
+        " ഉപരാജൻ, പ്രഭു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p011-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܵܗܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി. വി.",
+          "expanded": "ക്രിയാവിശേഷണം:"
+        },
+        " അപ്പന്നടുത്ത പ്രകാരത്തിൽ, പൈതൃകമുറയ്ക്കു്, പിതൃധർമ്മത്തിനൊത്ത വിധത്തിൽ."
+      ],
+      "notes": [
+        "Check the points on beth and he and the spelling of പൈതൃകമുറയ്ക്കു്."
+      ]
+    },
+    {
+      "id": "p011-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܒܒܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܒ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܒ݁ܒܹ̈ܐ"
+        },
+        " – ",
+        {
+          "syr": "ܐܸܒܹ̈ܐ"
+        },
+        ") കായ്, കനി, ഫലം, കിഴങ്ങു്.\n",
+        {
+          "syr": "ܐܝܼܠܵܢܹ̈ܐ ܕܐܸܒܵܐ"
+        },
+        " ഫലവൃക്ഷങ്ങൾ."
+      ],
+      "notes": [
+        "The two-beth form is printed first. Check the points of the headwords, plurals and example."
+      ]
+    },
+    {
+      "id": "p011-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܒܲܗ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܒܲܝ"
+        }
+      ],
+      "gloss": [
+        "പുഷ്പമുണ്ടാക്കി."
+      ],
+      "notes": [
+        "Check the letters and pointing of both forms."
+      ]
+    },
+    {
+      "id": "p011-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܒ݂ܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܒܼܝܼ"
+        }
+      ],
+      "gloss": [
+        "മനസ്സുണ്ടായി, ആഗ്രഹിച്ചു."
+      ],
+      "notes": [
+        "Check the pointing of both Syriac forms."
+      ]
+    },
+    {
+      "id": "p011-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܵܒ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പ്രവേശനം."
+      ],
+      "notes": [
+        "Check the two beth dots."
+      ]
+    },
+    {
+      "id": "p011-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܓܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " അന്വേഷണം, പരിശോധന. ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Read the inline Syriac form."
+      ]
+    },
+    {
+      "id": "p011-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܓܵܝܼܐܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "പിതൃവഴി, അപ്പാന്റെ കരിന്തല."
+      ],
+      "notes": [
+        "Check the points near gamal, the letter before waw, and the Malayalam compound."
+      ]
+    },
+    {
+      "id": "p011-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܒ݂ܓܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "വൃദ്ധൻ, കിഴവൻ."
+      ],
+      "notes": [
+        "Check the headword vowels."
+      ]
+    },
+    {
+      "id": "p011-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܓܲܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "(അമ്മേ) ",
+        {
+          "printed": "നാ. വി.",
+          "expanded": "നാമവിശേഷണം:"
+        },
+        " മുടന്തുള്ള, മുടന്തൻ, ഞൊണ്ടുകാലൻ. ",
+        {
+          "syr": "ܡܓ݂ܝܼܪܵܐ"
+        }
+      ],
+      "notes": [
+        "Check the headword vowels, parenthetical word and the points in the Syriac example."
+      ]
+    },
+    {
+      "id": "p011-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܓܲܪ"
+        }
+      ],
+      "gloss": [
+        "ഉർഹായി എന്ന രാജ്യത്തിലെ ഒരു രാജാവിന്റെ പേരു്."
+      ],
+      "notes": [
+        "Check the form and the printed vowel points."
+      ]
+    },
+    {
+      "id": "p011-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܓܲܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മുടന്തു്. ",
+        {
+          "syr": "ܡܓ݂ܝܼܪܘܼܬ݂ܵܐ"
+        }
+      ],
+      "notes": [
+        "Check the points on the headword and syllable marks in the added Syriac gloss."
+      ]
+    },
+    {
+      "id": "p011-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܒ݂ܕ݂"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܝܲܐܒܲܕ݂"
+        },
+        ") നശിച്ചു, നഷ്ടം ഭവിച്ചു, കാണാതെപോയി.\n",
+        {
+          "syr": "ܡܸܐܒܲܕ݂ ܐܲܒ݂ܝܼܕܝܼܬܘܿܢ"
+        },
+        " നിങ്ങൾ അശേഷം നശിക്കും.\n",
+        {
+          "syr": "ܐܲܒܝܼܕ݂ ܠܸܒܵܐ"
+        },
+        " ചഞ്ചല മാനസൻ, അശ്രദ്ധൻ.\n",
+        {
+          "syr": "ܐܸܒ݂ܲܕ݂ ܡܸܢ"
+        },
+        " പുറത്തായി, കുറവുള്ളതായി."
+      ],
+      "notes": [
+        "Check the initial letter of the parenthesized form and the small points throughout the Syriac examples."
+      ]
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p011-l-018",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܒܸܕ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ. ക്രി.",
+          "expanded": "സകർമ്മകക്രിയ."
+        },
+        " നശിപ്പിച്ചു, നഷ്ടപ്പെടുത്തി, ഹനിച്ചു, സംഹരിച്ചു, ദുർവ്യയംചെയ്തു, ഒടിച്ചുകളഞ്ഞു, ഉപേക്ഷിച്ചു, കളഞ്ഞു. ",
+        {
+          "syr": "ܡܸܢ"
+        },
+        " സഹിതം, പുറത്തള്ളി. ",
+        {
+          "syr": "ܓܲܡܲܪ"
+        },
+        ". ",
+        {
+          "syr": "ܛܲܠܸܩ"
+        },
+        ". ",
+        {
+          "syr": "ܐܲܣܝܼܦ"
+        },
+        "."
+      ],
+      "notes": [
+        "Recheck the pointing of the three Syriac synonyms."
+      ]
+    },
+    {
+      "id": "p011-l-019",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܕܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "നാശം, വിനാശം, നഷ്ടം, ക്ഷയം, നാശസ്ഥലം, വിനാശസ്ഥാനം. ",
+        {
+          "syr": "ܒܹܝܬ݂ ܐܲܒ݂ܕܵܢܵܐ"
+        },
+        " നാശത്തിന്റെ അഥവാ ക്ഷയത്തിന്റെ വീടു്. ശവക്കല്ലറ. ",
+        {
+          "syr": "ܒܲܪ ܐܲܒ݂ܕܵܢܵܐ"
+        },
+        " വിനാശ പുത്രൻ, അന്തിക്രിസ്തു."
+      ],
+      "notes": [
+        "Check the pointing of both Syriac phrases and the last Malayalam word against the scan."
+      ]
+    },
+    {
+      "id": "p011-l-020",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݂ܕܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "നാശമുള്ള, നാശത്തിന്നടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p011-l-021",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܒܕܵܢܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܒ݂ܕܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നാശം, വിനാശം, പ്രാണനാശം."
+      ],
+      "notes": [
+        "Check the vowels and dot placement of both forms."
+      ]
+    },
+    {
+      "id": "p011-l-022",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܒܲܕ݂ܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܒ݂ܕܵܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܒܲܕ݂ܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കാണാതെപോയ വസ്തു, നാശം, ചേതം."
+      ],
+      "notes": [
+        "The form with initial zqapa is printed first. Check the small points in all three forms."
+      ]
+    },
+    {
+      "id": "p011-l-023",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒ݁ܝܼܕ݂ܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܝܲܒ݁ܝܼܕ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "നശിച്ചു, കാണാതെ പോയി. കീർത്തി, ധൈര്യം ഇത്യാദി ഇല്ലാതെ ആയി."
+      ],
+      "notes": [
+        "Check the beth and dalath points of both forms and confirm the spelling of ധൈര്യം."
+      ]
+    },
+    {
+      "id": "p011-l-024",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܝܼܕ݂ܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നാശം, വിനാശം, നഷ്ടം, കാണാതെപോകൽ, രാഹിത്യം."
+      ],
+      "notes": [
+        "Check the pointing on beth and dalath."
+      ]
+    },
+    {
+      "id": "p011-l-025",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܵܘܒܲܕ݂ܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "നശിപ്പിക്കുന്ന, നാശകര, നശീകര."
+      ],
+      "notes": [
+        "Check the vowels and the endings of the two Malayalam adjectives."
+      ]
+    },
+    {
+      "id": "p011-l-026",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܵܘܒܕܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നശീകരണം, നശിപ്പിച്ചു കളയൽ, കൈവിട്ടു കളയൽ, മുടിവു്."
+      ],
+      "notes": [
+        "Check the vowel points."
+      ]
+    },
+    {
+      "id": "p011-l-027",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܒ݂ܕܘܿܡܵܕ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "syr": "ܫܲܒ݁ܬ݂ܵܐ"
+        },
+        " ആഴ്ചവട്ടം."
+      ],
+      "notes": [
+        "Check the dalath dots, waw vowel, and spirant marks in the inline Syriac form."
+      ]
+    },
+    {
+      "id": "p011-l-028",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܲܕܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "പാഴാക്കുന്നവൻ."
+      ],
+      "notes": [
+        "Check the points on beth and dalath."
+      ]
+    },
+    {
+      "id": "p011-l-029",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܲܕܘܿܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "കടപ്പന്നി."
+      ],
+      "notes": [
+        "Check the last three Syriac letters."
+      ]
+    },
+    {
+      "id": "p011-l-030",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܕܝܼܩܘܿܐܝܼܛܵܐ"
+        }
+      ],
+      "gloss": [
+        "എഴുപത്തിരണ്ടു ശിഷ്യന്മാരുടെ ഗണം."
+      ],
+      "notes": [
+        "Check the medial letters and vowels, including the small letter between waw and yudh."
+      ]
+    },
+    {
+      "id": "p011-l-031",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܒܲܕܝܼܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܒܲܕܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "(സാധാരണ ",
+        {
+          "syr": "ܒ"
+        },
+        " മുൻ വരും) ",
+        {
+          "gap": "untranscribed"
+        },
+        " പോലെ; ഇടരെ,\n",
+        {
+          "gap": "untranscribed"
+        },
+        " നിങ്ങളിരുവരേയും ഒരു പോലെ ഞാൻ സ്നേഹിക്കുന്നു.\n",
+        {
+          "gap": "untranscribed"
+        },
+        " കുട്ടികളെപ്പോലെ. ",
+        {
+          "gap": "untranscribed"
+        },
+        " അവനെപ്പോലെ."
+      ],
+      "notes": [
+        "Check both headwords, the gloss after പോലെ, and the inline Syriac phrases. The examples continue in the left column of printed page 3."
+      ],
+      "continuation": "p011-right.xml#left"
+    }
+  ]
+}

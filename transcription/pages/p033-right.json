@@ -1,0 +1,985 @@
+{
+  "schema": 1,
+  "id": "p033-right",
+  "number": 47,
+  "pdf_page": 33,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p033-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܩܝܼܢܛܘܿܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܘܼܩܝܼܢܛܵܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܘܼܩܝܼܢܵܛܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " കുഴൽ ഊതുന്നവൻ, കാഹളം ഊതുന്നവൻ."
+      ],
+      "notes": [
+        "Check the consonants and pointing of the three printed spellings."
+      ]
+    },
+    {
+      "id": "p033-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܩܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വടി, യഷ്ടി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܛܘܿܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܛܲܪ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܘܛܪ"
+        },
+        ") വിഫലമായി, ഫലമറ്റതായി, ഭോഷനായി, (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") ഭ്രമിച്ചു, ഇല്ലാതായി. ",
+        {
+          "syr": "ܒܛܲܪ"
+        },
+        " ഒ."
+      ],
+      "notes": [
+        "Check the stem vowels and short cross-reference."
+      ]
+    },
+    {
+      "id": "p033-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܛܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ: കമ്മ:",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ഭോഷനായി, വിദ്യാവിഹീനനായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܛܲܪ"
+        }
+      ],
+      "gloss": [
+        "വിഫലമാക്കി, കാടാക്കി, വിദ്യാവിഹീനനാക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܘܛܲܪ"
+        }
+      ],
+      "gloss": [
+        "ഭ്രമിച്ചു, വിസ്മയിച്ചു, മന്ദിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܛܝܼܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܵܛܹܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഫലമറ്റ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܛܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഫലമറ്റ, വിഫല, തരിശായ. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") വിദ്യയറ്റ, ഭോഷത്വമുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܛܵܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വന്ധ്യത, നിഷ്ഫലത്വം, നിഷ്കപടത, മൂഢത, ഭോഷത്വം."
+      ],
+      "notes": [
+        "Compare the middle Malayalam gloss with the older printing."
+      ]
+    },
+    {
+      "id": "p033-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܛܵܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ധാ:",
+          "expanded": "ധാതു:"
+        },
+        " ",
+        {
+          "syr": "ܒܛܲܪ"
+        },
+        " പരമാർത്ഥി, ഭോഷൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܛܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിഫല, ഫലമില്ലാത്ത, തരിശായ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܛܝܼܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിഷ്ഫലത്വം, ഫലപ്രാപ്തിയില്ലായ്മ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܕܲܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "അഞ്ചൽക്കാരൻ, ദൂതൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܘܼܪܝܵܬ݂ܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܘܼܪܝܵܝܵܬ݂ܵܐ"
+        },
+        ") പനമ്പു്, ചിക്കപ്പായ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܓܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കൊത്തളം, ഏതെങ്കിലും ഉയർന്ന ഒരു കെട്ടിടം, പ്രാവിന്റെ കൂടു്, രാശി ചക്രത്തിലെ ഒരു അടയാളം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܓܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "കൊത്തള നിവാസി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܕܲܥܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܘܼܪܕܥܹ̈ܐ"
+        },
+        ") ",
+        {
+          "syr": "ܒܲܪܕܲܥܬܵܐ"
+        },
+        " മൃഗജിനി."
+      ],
+      "notes": [
+        "Check the points and number of the two alternatives."
+      ]
+    },
+    {
+      "id": "p033-r-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܟܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വെൺകാരം, പൊൻകാരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "(പ) കൽഭരണി, ബോമ്മ."
+      ],
+      "notes": [
+        "Check the printed language label and final Malayalam noun."
+      ]
+    },
+    {
+      "id": "p033-r-020",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܣܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " തുകൽ കൊല്ലൻ, തുകൽപ്പണിക്കാരൻ, ഉറക്കിടുന്നവൻ."
+      ],
+      "notes": [
+        "The last verb is split between the bottom of the left column and the top of the right column."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p033-r-021",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܣܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " യാന്റെ തൊഴിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-022",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܣܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഇരത്തൽക്കയ്യു്."
+      ],
+      "notes": [
+        "Check this Malayalam noun and headword."
+      ]
+    },
+    {
+      "id": "p033-r-023",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܣܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " വല. ",
+        {
+          "syr": "ܡܨܝܼܕܬܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-024",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܨܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വെൺകാരം, പൊൻകാരം, അട, പാകംചെയ്ത യാവന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-025",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܙ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܘܙ"
+        },
+        ") ലാഭം ഭാഗിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-026",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܒܘܼܬ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܵܬ݂"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܘܬ"
+        },
+        ") രാപ്പാർത്തു, താമസിച്ചു. ",
+        {
+          "syr": "ܨܲܪܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܟܘܼܝ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the two final Syriac forms and their points."
+      ]
+    },
+    {
+      "id": "p033-r-027",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܝܸܬ݂"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܝܸܬ݂"
+        }
+      ],
+      "gloss": [
+        "രാപ്പാർപ്പിച്ചു, നാളേയ്ക്കു മാറ്റിവെച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-028",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "രാപ്പാർപ്പു്, ഉറക്കമൊഴിവു്, ഒരു നേരം, ഉപവാസം, നോമ്പു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-029",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܝܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܝ"
+        },
+        ". ",
+        {
+          "syr": "ܒܹܝܬ݂"
+        },
+        ") ",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܵܬܹ̈ܐ"
+        },
+        " വീടു്, മുറി, കുടുംബം, ഗോത്രം, സന്തതി, കവിതയിൽ ഒരു വക നിത്തു്."
+      ],
+      "notes": [
+        "The printed entry continues as a series of compounds. Check the term for the form of verse."
+      ]
+    },
+    {
+      "id": "p033-r-030",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܓܲܙܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭണ്ഡാരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-031",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܟ݂ܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചുങ്കസ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-032",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܸܨܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܹܝܬ݂ ܡܲܣܪܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "കക്കൂസ്സു്."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the reading of the equivalent compounds."
+      ]
+    },
+    {
+      "id": "p033-r-033",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܓܵܘܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "അഭയസ്ഥാനം, സങ്കേത സ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-034",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܲܣܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "കാരാഗൃഹം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-035",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܒܸܣܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "ധൂപക്കുറ്റി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-036",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܡܲܕܒܚܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഗുഹ, കല്ലിടാവു്."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac."
+      ]
+    },
+    {
+      "id": "p033-r-037",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܒܸܟ݂ܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܹܝܬ݂ ܐܸܒ݂ܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "പ്രലാപം, വിലാപം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-038",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܥܘܼܢܝܵܬ݂ܵܐ ܕܒܹܝܬ݂ ܡܵܪܝ ܦܠܵܢ"
+        }
+      ],
+      "gloss": [
+        "മാർ, ഇന്ന ആളെക്കുറിച്ചുള്ള സ്തുതിപ്പു്."
+      ],
+      "notes": [
+        "Check the Syriac phrase above the last gloss."
+      ]
+    },
+    {
+      "id": "p033-r-039",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܘܼܨܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "കളപ്പുര."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-040",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܘܼܪܚܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "വഴിത്തലകൾ."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-041",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܲܟ݂ܣܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "അതിഥിസ്ഥലം വിടുതിസ്ഥലം, സിമിത്തേരി, കുഴിമാട സ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-042",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܕܒܹܝܬ݂ ܐܲܠܵܗܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിശ്വാസികളുടെ കൂട്ടം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p033-r-043",
+      "row": 23,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܲܣܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കലവറ. സാമാനങ്ങൾ ശേഖരിച്ചിരിക്കുന്ന സ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-044",
+      "row": 24,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܲܦܣܘܼܣܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "മറപ്പുര, കക്കൂസ്സു്."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the reading of the Syriac."
+      ]
+    },
+    {
+      "id": "p033-r-045",
+      "row": 25,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܸܦܝܼܣܩܘܿܦܝܼܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "മെത്രാന്റെ അരമന."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-046",
+      "row": 26,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܲܪܝܼܚܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിടുതിസ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound. Check the word after Alaph."
+      ]
+    },
+    {
+      "id": "p033-r-047",
+      "row": 27,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܐܲܪܟܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുസ്തകശാല. റിക്കാട്ടു മുറി."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-048",
+      "row": 28,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܒܘܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആലോചന സ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    },
+    {
+      "id": "p033-r-049",
+      "row": 29,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܹܝܬ݂ ܒܵܘܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "രാത്രി താമസിക്കുന്നതിനുള്ള സ്ഥലം."
+      ],
+      "notes": [
+        "The print continues the house entry here and abbreviates the first word of the compound."
+      ]
+    }
+  ]
+}

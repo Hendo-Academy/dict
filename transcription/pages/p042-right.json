@@ -1,0 +1,908 @@
+{
+  "schema": 1,
+  "id": "p042-right",
+  "number": 65,
+  "pdf_page": 42,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p042-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܦܲܠܓܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സമാംശക്കാരൻ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܦܵܬܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "സദാ ഒരുമിച്ചു ഭക്ഷിക്കുന്നവൻ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܨܲܒ݂ܥܹ̈ܐ"
+        }
+      ],
+      "gloss": [
+        "ക്രിസ്ത്വബ്ദം 325-ൽ രക്തസാക്ഷിയായ ശിമയോൻ കാതോലിക്കാ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܨܵܘܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "(കഴുത്താരം, ഉൾവസ്ത്രത്തിന്റെ) കഴുത്തു്. നെഞ്ചുപടി."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܩܵܛܘܿܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "കൊല്ലുന്നവൻ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܩܝܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉടമ്പടി ചെയ്തവൻ. പറഞ്ഞൊപ്പു കഴിച്ചവൻ. സന്യാസി. വല്ലോരു സഭയുടെ അംഗം."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܩܲܘܡܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കൊയിത്തുകാർക്കു രണ്ടുമണിക്കു കൊടുക്കുന്ന ഭക്ഷണം."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܪܸܥܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരേ അഭിപ്രായക്കാരൻ. വിശ്വാസി."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܫܘܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പട്ടണത്തിനു പുറമെയുള്ള കോട്ട. കൊത്തളം."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܫܠܝܼܡܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വല്ലോരു സംഗതിയിൽ ഒരുവനോടു യോജിക്കുന്നവൻ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܫܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരേ പേരുകാരൻ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܫܲܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരേ പ്രായക്കാരൻ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܫܲܥܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരു വയസ്സു പ്രായമുള്ളവൻ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound. Check the exact match of this gloss to the Syriac suffix."
+      ]
+    },
+    {
+      "id": "p042-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܫܵܥܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒരു മണിക്കൂർ മാത്രം താമസിക്കുന്നവൻ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܫܲܥܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉടനെ. വേഗം. (",
+        {
+          "syr": "ܒܲܪ ܫܲܥܬܵܗ"
+        },
+        " ",
+        {
+          "printed": "ദ്വിലി.",
+          "expanded": "ദ്വിലിംഗം:"
+        },
+        " സ.)"
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound. Check the suffix and grammatical note in the parentheses."
+      ]
+    },
+    {
+      "id": "p042-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܵܐ ܕܬܲܪܒܝܼܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "മേൽഗതിയുള്ളവൻ. വർദ്ധനവുള്ളവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܬܲܪܒܝܼܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "ശിഷ്യൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܬܘܼܠܡܵܕ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "മതാനുസാരി."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܬܚܘܼܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "അയൽക്കാരൻ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-020",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܬܲܦܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܪ ܕܘܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "കുതിരയുടെ പിൻവാറു്."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound. Check the first alternative."
+      ]
+    },
+    {
+      "id": "p042-r-021",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܬܪܹܝܢ"
+        }
+      ],
+      "gloss": [
+        "എന്തെങ്കിലും രണ്ടു വസ്തുക്കളുള്ളവൻ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound."
+      ]
+    },
+    {
+      "id": "p042-r-022",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪ ܬܸܫܡܸܫܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ശുശ്രൂഷി. കൂട്ടുവേലക്കാരൻ. മേൽ കാണിച്ചിരിക്കുന്ന സമാസനാമങ്ങളിൽ പലതും ബഹുസംഖ്യാരൂപമായിട്ടും പ്രയോഗിക്കും. ",
+        {
+          "printed": "ദൃ:",
+          "expanded": "ദൃഷ്ടാന്തം:"
+        },
+        " ",
+        {
+          "syr": "ܒܢܲܝ ܐ̄ܪܵܙܵܐ"
+        },
+        " സെക്രെട്ടറിമാർ."
+      ],
+      "notes": [
+        "A dash in the print stands for the first word of this compound. Check the exact consonants of the final example."
+      ]
+    },
+    {
+      "id": "p042-r-023",
+      "row": 23,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുത്രി. (",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܪܬ݂"
+        },
+        " ",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܢܵܬ݂ܵܐ"
+        },
+        ") ",
+        {
+          "syr": "ܒܲܪ"
+        },
+        " ന്റെ പ്രയോഗംപോലെ ",
+        {
+          "syr": "ܒܲܪܬ݂"
+        },
+        " എന്ന ഈ സമാസനാമമായി ഉപയോഗിക്കാറുണ്ടു്. ",
+        {
+          "printed": "ദൃ:",
+          "expanded": "ദൃഷ്ടാന്തം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܪܬ݂ ܐܝܼܣܪܵܝܹܠ"
+        },
+        " ഇസ്രായേൽ ജനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-024",
+      "row": 24,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܬ݂ ܛܘܼܦܝܼܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "കണ്ണിലെ വ്യാധി."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p042-r-025",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܬ݂ ܦܘܼܪܣܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്നേഹിത."
+      ],
+      "notes": [
+        "Check the Syriac suffix."
+      ]
+    },
+    {
+      "id": "p042-r-026",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܬ݂ ܩܵܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്വരം. പ്രതിധ്വനി. വാക്കു്. ഭാഷ. etc."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-027",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ചെറിയ മകൻ. കൊച്ചുമകൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-028",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܒܲܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܬܒܲܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܒܲܪ"
+        }
+      ],
+      "gloss": [
+        "മകനായി. സുതനായി. ദത്തുപുത്രനായി."
+      ],
+      "notes": [
+        "Check the points of the three printed forms for becoming a son."
+      ]
+    },
+    {
+      "id": "p042-r-029",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܘܼܬܵܢܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുത്രത്വം. പിതൃപുത്രബന്ധം. (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܪܘܵܬ݂ܵܐ"
+        },
+        ")."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-030",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܢܵܫܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܪ ܐ̄ܢܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "മനുഷ്യപുത്രൻ. മാനുഷൻ. (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܢܲܝ ܐ̄ܢܵܫܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܪܢܵܫܹ̈ܐ"
+        },
+        ") ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܒܲܪܬ݂ ܐ̄ܢܵܫܵܐ"
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܢܵܬ݂ ܐ̄ܢܵܫܵܐ"
+        },
+        ")."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-031",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܢܵܫܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി. മാനുഷന്നടുത്ത. മാനുഷിക. പുരുഷപര."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-032",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܪܢܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        "മനുഷ്യാവതാരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-033",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܪܢܵܫܘܿܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കൊച്ചുമനുഷ്യൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-034",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܪܢܲܫ"
+        }
+      ],
+      "gloss": [
+        "മനുഷ്യനായി പിറന്നു. മനുഷ്യസ്വഭാവമെടുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-035",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܪܢܵܫܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാനുഷസ്വഭാവമെടുക്കൽ. മനുഷ്യാവതാരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-036",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܪܹܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൃഷ്ടിച്ചു. നിർമ്മിച്ചു. ഇല്ലായ്മയിൽ നിന്നുണ്ടാക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-037",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܪܘܿܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "സ്രഷ്ടാവു്. നിർമ്മാതാവു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-038",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܝܼܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൃഷ്ടിക്കപ്പെട്ടവൻ. നിർമ്മിക്കപ്പെട്ടവൻ. ഉണ്ടാക്കപ്പെട്ടവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-039",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܝܼܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൃഷ്ടി. (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܸܪܝܵܬ݂ܵܐ"
+        },
+        ")."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-040",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܝܼܬ݂ܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൃഷ്ടിക്കൽ. ഗ. ",
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " സൃഷ്ടികൾ. ലോകം. മനുഷ്യർ."
+      ],
+      "notes": [
+        "Check the final Syriac letters in the stretched form."
+      ]
+    },
+    {
+      "id": "p042-r-041",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܪܘܿܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൃഷ്ടിക്കുന്നവൻ. സ്രഷ്ടാവു്. നിർമ്മാതാവു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-042",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܪܘܿܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സൃഷ്ടികർത്തൃത്വം. നിർമ്മാണശക്തി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-043",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܪܘܿܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി. സ്രഷ്ടാവിന്നടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-044",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܵܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܪܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിർമ്മാണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-045",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി. സ്രഷ്ടാവിനെ സംബന്ധിച്ചു. സ്രഷ്ടാവിന്നടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-046",
+      "row": 22,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܪܝܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "വി. സൃഷ്ടിക്കപ്പെടാവുന്ന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p042-r-047",
+      "row": 23,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܪܘܿܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " പയിൻ, ഒരുതരം മരം. ‘ആബീസ്’, എന്ന മരം. ദേവതാരം. അറക്കപ്പൊടി. മരം അറുത്ത പൊടി."
+      ],
+      "notes": [
+        "The Malayalam in the continuation gives the tree name ആബീസ്. Check the Syriac vowel points."
+      ],
+      "continuation": "p043-left.xml#left"
+    }
+  ]
+}

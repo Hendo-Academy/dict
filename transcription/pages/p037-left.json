@@ -1,0 +1,750 @@
+{
+  "schema": 1,
+  "id": "p037-left",
+  "number": 54,
+  "pdf_page": 37,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p037-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟ݂ܪܵܝܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "വി.",
+          "expanded": "ക്രിയാവിശേഷണം."
+        },
+        " ആദ്യമായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟ݂ܪܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അകാലപ്പഴുപ്പു്. മൂക്കാതെയുള്ള പഴുപ്പു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟ݂ܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആദ്യ, പ്രാഥമിക, കടിഞ്ഞൂൽ. ",
+        {
+          "syr": "ܡܸܛܪܵܐ ܒܲܟ݂ܪܵܝܵܐ"
+        },
+        " ആദ്യമഴ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟ݂ܪܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പൂർവ്വികത്വം. മൂപ്പു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟܘܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പട്ടിയിൽനിന്നു ചെന്നായിക്കു ജനിച്ച ഒരു ജന്തു."
+      ],
+      "notes": [
+        "Check the points and the middle letters."
+      ]
+    },
+    {
+      "id": "p037-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟܲܫܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܟܵܫܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " വാതിൽ അടയ്ക്കുന്നതിനുള്ള ഒരു വലിയ കല്ലു്. ",
+        {
+          "syr": "ܒܲܟܵܫܵܐ ܕܡܲܥܠܬܵܐ"
+        },
+        " ആത്തിക്കല്ലു്."
+      ],
+      "notes": [
+        "Check both headwords and the final Malayalam noun."
+      ]
+    },
+    {
+      "id": "p037-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܟܲܬ݂"
+        }
+      ],
+      "gloss": [
+        "കൂലി പറഞ്ഞൊത്തു. കൂലിക്കു നെയ്തു, നൂൽനൂറ്റു."
+      ],
+      "notes": [
+        "Check the consonants and points."
+      ]
+    },
+    {
+      "id": "p037-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܟܘܿܬܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " നെയ്ത്തുകാരൻ. ",
+        {
+          "printed": "സ്ത്രീ:",
+          "expanded": "സ്ത്രീലിംഗം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܟܵܬ݂ܬܵܐ"
+        },
+        ". ",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܲܟܵܬ݂ܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܲܟܘܿܬܵܝܵܬ݂ܵܐ"
+        },
+        " നെയ്ത്തുകാരി."
+      ],
+      "notes": [
+        "Check the exact number and pointing of the feminine forms."
+      ]
+    },
+    {
+      "id": "p037-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠ"
+        }
+      ],
+      "gloss": [
+        "(എ: അ:) എന്നാൽ. അല്ലെങ്കിൽ. സാക്ഷാൽ. ",
+        {
+          "syr": "ܒܪܲܡ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܠܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the two Malayalam labels before the definition."
+      ]
+    },
+    {
+      "id": "p037-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܒܲܠܸܠ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܠܸܠ"
+        }
+      ],
+      "gloss": [
+        "കലക്കി. സമ്മിശ്രമാക്കി. വഷളാക്കി. ",
+        {
+          "syr": "ܚܲܠܸܛ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the final Syriac synonym."
+      ]
+    },
+    {
+      "id": "p037-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܝܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു:",
+          "expanded": "പുല്ലിംഗം:"
+        },
+        " ധാന്യം കാറ്റത്തിട്ടു വെടിപ്പുവരുത്തുമ്പോഴുണ്ടാകുന്ന പതിറും വയ്ക്കോലും. വി: കലർത്തപ്പെട്ട. സമ്മിശ്രമായ. വഷളായ. ",
+        {
+          "syr": "ܚܲܝܘܼܬܵܐ ܒܠܝܼܠܵܐ"
+        },
+        " മൃഗസ്വഭാവം."
+      ],
+      "notes": [
+        "Check the Syriac phrase and the historical grain terms."
+      ]
+    },
+    {
+      "id": "p037-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܝܼܠ"
+        }
+      ],
+      "gloss": [
+        "വഷളായ. ",
+        {
+          "syr": "ܡܚܲܠܲܛ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the two forms."
+      ]
+    },
+    {
+      "id": "p037-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܒܸܠ"
+        }
+      ],
+      "gloss": [
+        "കലക്കി. വഷളാക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܠܒܲܠ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " കലങ്ങി. ",
+        {
+          "syr": "ܐܸܬܚܲܠܲܛ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܠܒܵܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "കലക്കം. കലഹം. കലാപം. മിശ്രം. വഷളത്വം. സങ്കലനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܝܼܠܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "മിശ്രമായിട്ടു്. വഷളായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܝܼܠܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "സമ്മിശ്രത. കലക്കം. അലങ്കോലം. സംക്രമണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܠܒܠܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "കലക്കമായിട്ടു്. മിശ്രമായിട്ടു്. വഷളായിട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-019",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܠܒܠܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കലക്കുന്നവൻ. മിശ്രമാക്കുന്നവൻ. വഷളാക്കുന്നവൻ."
+      ],
+      "notes": [],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p037-l-020",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܠܒܠܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കലക്കപ്പെടാവുന്ന, കലഹയോഗ്യമായ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-021",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܠܹܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܠܝܼ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "പഴതായി, തേഞ്ഞു. ക്ഷീണിച്ചു. തളർന്നു. ക്ഷയിച്ചു. നശിച്ചു. ",
+        {
+          "syr": "ܒܠܵܐ"
+        },
+        " വസ്തുനാമങ്ങൾക്കായിട്ടും, ",
+        {
+          "syr": "ܒܠܝܼ"
+        },
+        " പ്രവൃത്തി നാമങ്ങൾക്കായിട്ടും ഉപയോഗിക്കുന്നു. ",
+        {
+          "gap": "untranscribed"
+        },
+        " ",
+        {
+          "syr": "ܒܠܹܝ ܒܹܝܬ݂ ܥܲܩܬ݂ܝܼ"
+        },
+        "."
+      ],
+      "notes": [
+        "The end of the paragraph contains a Syriac example about wearing away in distress. The word at the right edge and some points remain unclear."
+      ]
+    },
+    {
+      "id": "p037-l-022",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܠܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " ക്ഷയിച്ചു. ദഹിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-023",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܝܼ"
+        }
+      ],
+      "gloss": [
+        "പഴയതാക്കി. ക്ഷീണിപ്പിച്ചു. ദഹിപ്പിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-024",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܠܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി:",
+          "expanded": "ക്രിയ:"
+        },
+        " ",
+        {
+          "printed": "കം:",
+          "expanded": "കർമ്മണി:"
+        },
+        " പൊടിയായി, കലക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-025",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܒܠܝܼ"
+        }
+      ],
+      "gloss": [
+        "കുറച്ചു. ചെറുതാക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-026",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പഴക്കം. ജീർണ്ണത. ന്യൂനത. ഇല്ലായ്മ. വി: പഴയ. ജീർണ്ണിച്ചു. പൊടിഞ്ഞ. ",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " പഴന്തുണി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-027",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܵܝܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܠܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പഴക്കം. ജീർണ്ണത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-028",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܠܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " തേയ്മാനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-029",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പഴയ. ജീർണ്ണപ്പെട്ട."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-030",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "കൂടാതെ. ഇല്ലാതെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-031",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܠܲܒ݂"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഹൃദയം. മനസ്സു്. ബോധം. ",
+        {
+          "syr": "ܐܲܝܬܝܼ ܥܲܠ ܠܸܒܵܐ"
+        },
+        " ബോധത്തിൽ വരുത്തി. വിചാരിച്ചു. ആലോചിച്ചു. ",
+        {
+          "syr": "ܣܵܡ ܒܠܸܒܵܐ"
+        },
+        " സൂക്ഷിച്ചു. ശ്രദ്ധവെച്ചു. നിശ്ചയിച്ചു. കരുതി. ",
+        {
+          "syr": "ܡܲܣܸܩ ܥܲܠ"
+        },
+        " ... മനസ്സിൽ വന്നു. ഓർത്തു. ",
+        {
+          "syr": "ܡܸܢ ܠܸܒܵܐ"
+        },
+        " മനഃപൂർവ്വം."
+      ],
+      "notes": [
+        "Check the Syriac phrases and the points of the printed headword."
+      ]
+    },
+    {
+      "id": "p037-l-032",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܠܒܘܼܣܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഒരുതരം പുല്ലു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-033",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܒܘܿܥܝܼܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܨܒ݂ܘܼܠܵܐ"
+        },
+        " വിളക്കിൻ തിരി. നാട. Mantle."
+      ],
+      "notes": [
+        "Check the Syriac points and third consonant of the headword."
+      ]
+    },
+    {
+      "id": "p037-l-034",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܒܸܛ"
+        }
+      ],
+      "gloss": [
+        "മിന്നി. പ്രകാശിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-035",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܠܒܸܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തീപ്പൊരി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p037-l-036",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܠܒܸܠ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " കലക്കി. കലങ്ങി."
+      ],
+      "notes": []
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "schema": 1,
+  "id": "p024-right",
+  "number": 29,
+  "pdf_page": 24,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p024-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܪܘܿܠܘܿܓܝܼܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ഗണിതശാസ്ത്രത്തിന്നടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܪܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "നക്ഷത്രം. ",
+        {
+          "syr": "ܫܲܟܒܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the Syriac equivalent after the Malayalam."
+      ]
+    },
+    {
+      "id": "p024-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܪܘܿܢܘܿܡܘܿܣ"
+        }
+      ],
+      "gloss": [
+        "ഗ്രഹശാസ്ത്രി. ഗണിതശാസ്ത്രി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܲܪܘܿܢܘܿܡܝܼܐ"
+        }
+      ],
+      "gloss": [
+        "ഗ്രഹശാസ്ത്രം. ഗണിതം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܪܵܛܵܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " വഴി. വര."
+      ],
+      "notes": [
+        "Check the ending of the Syriac headword."
+      ]
+    },
+    {
+      "id": "p024-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܪܵܛܝܼܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܣܛܪܵܛܝܼܣ"
+        },
+        ") സേന. പന്താവു്."
+      ],
+      "notes": [
+        "Check the final Malayalam gloss."
+      ]
+    },
+    {
+      "id": "p024-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܪܵܛܝܼܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " സേനാപതി. ന്യായാധിപൻ. രാജകാര്യസ്ഥൻ. കരം പിരിക്കുന്നവൻ. ഒരു റോമൻ അധികാരി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܪܵܛܝܼܘܿܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " പടയാളി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܪܵܛܝܼܠܵܛܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " സേനാനായകൻ."
+      ],
+      "notes": [
+        "Check the middle vowel marks."
+      ]
+    },
+    {
+      "id": "p024-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܪܵܛܝܼܘܿܛܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "പട്ടാളം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܪܲܢܓܹܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "സുറിയാനിക്കാരുടെ എഴുത്തിലെ പഴയ രീതിയായ ഒരു തരം കയ്യെഴുത്തക്ഷരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܛܪܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " സുഖഭോഗം. മത്തവിലാസം. ",
+        {
+          "syr": "ܐܲܣܘܿܛܘܼܬܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the Syriac headword and the precise spelling of the second gloss."
+      ]
+    },
+    {
+      "id": "p024-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܝܼܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " വെളിരു്. കൊക്കു്."
+      ],
+      "notes": [
+        "Check the first Malayalam gloss and the points in the headword."
+      ]
+    },
+    {
+      "id": "p024-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܝܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉരൽ. ഉലക്ക. പതിച്ചി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܘܿܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܟܘܿܠܝܼ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " പാഠശാല. (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܣܟܘܿܠܘܿܣ"
+        },
+        ". ",
+        {
+          "syr": "ܐܸܣܟܘܿܠܹ̈ܐ"
+        },
+        ") ",
+        {
+          "syr": "ܒܲܪ ܐܸܣܟܘܿܠܵܐ"
+        },
+        " വിദ്യാർത്ഥി."
+      ],
+      "notes": [
+        "Distinguish the pointing of the two similar forms and verify the plural spellings."
+      ]
+    },
+    {
+      "id": "p024-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܘܿܠܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിദ്യാർത്ഥി. ശിഷ്യൻ. സ്കൂളിന്നടുത്ത. ",
+        {
+          "printed": "നാ.",
+          "expanded": "നാമം:"
+        },
+        " ആശാൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܘܿܠܲܣܬܝܼܩܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܟܘܿܠܲܣܛܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ശാസ്ത്രപ്രകാരം ഒരു കാര്യത്തെ തീർച്ചയാക്കുന്നവൻ. ശിക്ഷ കല്പിക്കുന്നവൻ. പണ്ഡിതൻ. വിദ്യാതല്പരൻ. ",
+        {
+          "syr": "ܡܒܲܝܢܵܢܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܕܵܪܘܿܫܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܓܲܙܪܵܢܵܝܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܵܕܘܿܩܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "The equivalents continue in the right column. Check their points and the pointing of the first headword."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p024-r-018",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܘܿܠܝܼܣܛܝܼܩܘܿ"
+        }
+      ],
+      "gloss": [
+        "വക്കീൽ. വ്യാഖ്യാതാവു്."
+      ],
+      "notes": [
+        "Verify the final letters and vowel marks."
+      ]
+    },
+    {
+      "id": "p024-r-019",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܣܟܘܿܠܝܼܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܟܘܿܠܝܼܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "syr": "ܦܘܼܩܵܪܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܢܘܼܗܵܪܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܦܘܼܫܵܩܵܐ"
+        },
+        " വ്യാഖ്യാനം."
+      ],
+      "notes": [
+        "Check the points and the first Syriac synonym."
+      ]
+    },
+    {
+      "id": "p024-r-020",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܘܿܠܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " അരമന കാക്കുന്നവൻ. പട്ടണം കാക്കുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-021",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܘܿܦܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കട്ടളപ്പടി. കാവൽമുറി. പൂമുഖം. (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܣܟܘܿܦ̈ܵܬ݂ܵܐ"
+        },
+        ")"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-022",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܹܡܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܟܝܼܡܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തരം. ആകൃതി. വസ്ത്രം. വസ്ത്രാലങ്കാരം. വസ്ത്രധാരണം. പ്രകാരം. വിധം. നാണയങ്ങൾ. ദേഹത്തിലെ ഗൂഢസ്ഥാനങ്ങൾ. ",
+        {
+          "syr": "ܠܵܐ ܒܲܚܕ݂ ܡܸܢ ܐܸܣܟܹܡܝܼ̈ܢ"
+        },
+        " യാതൊരു വിധത്തിലും ... ഇല്ല."
+      ],
+      "notes": [
+        "Check the final Syriac idiom and its pointing."
+      ]
+    },
+    {
+      "id": "p024-r-023",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܝܼܡܬܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "കപടഭക്തിക്കാരൻ. മര്യാദയുള്ളവൻ. ലജ്ജയുള്ളവൻ. ",
+        {
+          "syr": "ܗܲܦܘܼܟ݂ܬܵܢܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܕܲܟܠܵܝܬܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܫܘܼܦܪܵܢܵܝܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the pointing and the middle consonants of the final two equivalents."
+      ]
+    },
+    {
+      "id": "p024-r-024",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܝܼܡܬܵܢܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "മര്യാദയായിട്ടു്. ചിതമായിട്ടു്. ആചാരമുറയ്ക്കു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-025",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܝܼܡܬܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കപടഭക്തി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-026",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܝܼܡܬܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഉപമയായുള്ള. രൂപകാർത്ഥമായുള്ള."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-027",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܣܲܟܸܡ"
+        }
+      ],
+      "gloss": [
+        "ഭാഷയാക്കി. പ്രതിബിംബിച്ചു. മറുരൂപം നടിച്ചു. മാറി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-028",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܬܲܟܲܡ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കർമ്മ.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " ഭാവംധരിച്ചു. മറുഭാവം നടിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-029",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܣܘܼܟܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "രൂപീകരണം. രൂപം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-030",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܣܲܟܡܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഛായ. ഭാവന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-031",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܣܲܟܡܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "രൂപം കൊടുക്കുന്നവൻ. കള്ളവേഷം കാട്ടുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-032",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܣܲܟܡܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അനുരൂപത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p024-r-033",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܣܟܸܦܝܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܣܟܘܿܦܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " കുന്താണി! മഴ. ഇമ്പാ."
+      ],
+      "notes": [
+        "Verify the Malayalam words after the first gloss and inspect both Syriac variants."
+      ]
+    },
+    {
+      "id": "p024-r-034",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܐܣܲܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܣܲܢ"
+        }
+      ],
+      "gloss": [
+        "ശേഖരിച്ചു. സമ്പാദിച്ചു. യാവനക്കൂട്ടങ്ങൾ ശേഖരിച്ചു."
+      ],
+      "notes": [
+        "The last gloss continues at the top of printed page 30 and reads യാവനക്കൂട്ടങ്ങൾ ശേഖരിച്ചു."
+      ],
+      "continuation": "p025-left.xml#left"
+    }
+  ]
+}

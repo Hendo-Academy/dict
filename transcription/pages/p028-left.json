@@ -1,0 +1,789 @@
+{
+  "schema": 1,
+  "id": "p028-left",
+  "number": 36,
+  "pdf_page": 28,
+  "spread_side": "left",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p028-l-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܝܼܛܪܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " വൈദ്യപ്രധാനി, കൊട്ടാരവൈദ്യൻ. ",
+        {
+          "syr": "ܪܹܫ ܐܵܣܵܘܵܬ݂ܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Verify the medial spelling of the Greek loan."
+      ]
+    },
+    {
+      "id": "p028-l-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܝܼܣܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ആട്ടക്കാരൻ, നടൻ, നർത്തകൻ, നഗ്നമായി നിന്നു തമ്മിൽ മല്ലുപിടിക്കുന്നവർ."
+      ],
+      "notes": [
+        "Check the exact consonants in the headword."
+      ]
+    },
+    {
+      "id": "p028-l-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܟܝܼܣܛܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ആട്ടം, കൂത്തു്, നടനം, ചാട്ടക്കളി, ആട്ടപ്പാട്ടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܵܡ"
+        }
+      ],
+      "gloss": [
+        "എ: ശേമിന്റെ ഒരു പുത്രന്റെ പേരു്, സിറിയാ ദേശത്തിന്റെ പേരു്, ആറാം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܵܡܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "അരമ്മായഭാഷയിൽ."
+      ],
+      "notes": [
+        "Check the historical spelling of the language name."
+      ]
+    },
+    {
+      "id": "p028-l-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܵܡܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ആറാംകാരൻ, സുറിയാനിക്കാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܡܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "പുറജാതിക്കാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܡܵܝܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "പുറജാതിക്കാരെപ്പോലെ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܡܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " വണ്ടി, തേരു്. ",
+        {
+          "syr": "ܡܲܪܟܲܒ݂ܬܵܐ"
+        },
+        ". ഭാരം, ചുമടു്, ",
+        {
+          "syr": "ܛܲܥܢܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܡܘܿܢܝܼܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܪܡܘܿܢܝܼܣ"
+        },
+        ") ",
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " അനുയോജ്യത, ചേർച്ച, രാഗം, ഇണക്കം, സ്വരവാസന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܡܸܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "മൃതപത്നികൻ, ഭാര്യ മരിച്ചവൻ. ",
+        {
+          "syr": "ܓܲܒܪܵܐ ܕܡܝܼܬܲܬ݂ ܐܲܢ̄ܬܬܹܗ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the points of the Syriac paraphrase."
+      ]
+    },
+    {
+      "id": "p028-l-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܡܸܠܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിധവ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܡܸܠܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "വൈധവ്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܡܸܠ"
+        }
+      ],
+      "gloss": [
+        "വൈധവ്യം പ്രാപിച്ചു. വൈധവ്യം വരുത്തി. ",
+        {
+          "syr": "ܡܝܼܬ݂ ܪܵܥܝܹܗ"
+        },
+        " – ",
+        {
+          "syr": "ܐܸܬܲܪܡܲܠܲܬ݂ ܡܲܪܥܝܼܬܵܐ"
+        },
+        " ഇടയൻ മരിച്ചു."
+      ],
+      "notes": [
+        "Check the points of the second Syriac clause."
+      ]
+    },
+    {
+      "id": "p028-l-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܡܲܢܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " കപ്പൽപായ, (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܪܡܲܢܹ̈ܐ"
+        },
+        ")"
+      ],
+      "notes": [
+        "Check the medial vowels and the plural."
+      ]
+    },
+    {
+      "id": "p028-l-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ദ്വി: കാട്ടാടു്, മുട്ടാടിൻകുട്ടി, അണ്ണാർക്കണ്ണൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܢܲܒ݂ܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܢܲܒ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " മുയൽ, രാശി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-018",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܢܲܓܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܢܵܓܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " പറമ്പെലി, കാട്ടെലി, പന്നിയെലി, തുരപ്പൻ, പെരിച്ചാഴി. ",
+        {
+          "syr": "ܥܘܼܩܒܪܵܐ"
+        },
+        ". ",
+        {
+          "gap": "untranscribed"
+        }
+      ],
+      "notes": [
+        "Check the vowel points of the headwords and the first equivalent. The second equivalent is unclear."
+      ]
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p028-l-019",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܣܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܪܣܝܼܣ"
+        },
+        ") ഇടത്തുട്ടു്, വിപരീതമതം, പാഷണ്ഡമതം."
+      ],
+      "notes": [
+        "Check the vowels and the plural spelling."
+      ]
+    },
+    {
+      "id": "p028-l-020",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܣܝܼܘܿܛܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " പതിതൻ, പാഷണ്ഡമതക്കാരൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-021",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܣܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "(എ) ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " വാൽക്കോതമ്പു്, ബാർലി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-022",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܥܲܨܵܪܵܐ ܕܐܲܪܣܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബാർലിവെള്ളം, കഷായം."
+      ],
+      "notes": [
+        "Check the first word of the compound."
+      ]
+    },
+    {
+      "id": "p028-l-023",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܣܲܢܝܼܩܘܿܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܙܲܪܢܝܼܟ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "പാഷാണം, ആർസനിക്കു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-024",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܲܐܪܘܿܥ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܲܥ"
+        }
+      ],
+      "gloss": [
+        "നേരെ ചെന്നു, എതിർത്തു, ഖണ്ഡിച്ചു, എതിരേറ്റു, സംഭവിച്ചു, ഉണ്ടായി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-025",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܪܲܥ"
+        },
+        {
+          "type": "variant",
+          "text": "ܢܲܐܪܲܥ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܪܲܥ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": [
+        "Distinguish the vowels in the three printed verb forms."
+      ]
+    },
+    {
+      "id": "p028-l-026",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܪܵܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ലോ.",
+          "expanded": "ലോപം:"
+        },
+        " ",
+        {
+          "syr": "ܐܘܼܪܲܥ"
+        },
+        ") നേരിടൽ, അഭിമുഖീകരിക്കൽ, എതിരേൽപ്പു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-027",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܪܵܥܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "എതിരേൽപ്പു്, വാഗ്വാദം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-028",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܪܘܿܥܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "നാ:",
+          "expanded": "നാമം:"
+        },
+        " ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-029",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܪܘܿܥܵܐ"
+        }
+      ],
+      "gloss": [
+        "വിരോധം പറയുന്നവൻ, താർക്കികൻ, ന്യായം പറഞ്ഞു നിഷേധിക്കുന്നവൻ, അഭിമുഖമായി ചെല്ലുന്നവൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-030",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܪܘܿܥܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നേരിടൽ, തർക്കം, വാദം, വാഗ്വാദം, പ്രത്യാഖ്യാനം, നിഷേധം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-031",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܘܿܥܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "താർക്കികൻ. (",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " ",
+        {
+          "syr": "ܐܲܪܘܿܥܵܝܬܵܐ"
+        },
+        ")"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-032",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܲܘܪܥܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നേരിടൽ, തർക്കം, വാദം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-033",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܥܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܪ̈ܥܵܬ݂ܵܐ"
+        },
+        ") ഭൂമി, ദേശം, നാടു്, കര, നിലം, പറമ്പു്, മണ്ണു്, മുറ്റം, തറ. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") ഭൂവാസികൾ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-034",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܥܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭൗമ, ഭൂമിക്കടുത്ത."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-035",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܥܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " മനുഷ്യൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-036",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܥܵܢܵܝܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭൂമിക്കടുത്ത. ഭൗമ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p028-l-037",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܪܦܸܦ"
+        }
+      ],
+      "gloss": [
+        "കണ്ണിമച്ചു. ",
+        {
+          "syr": "ܪܲܦܦ"
+        },
+        " ",
+        {
+          "printed": "നോ.",
+          "expanded": "നോക്കുക."
+        }
+      ],
+      "notes": [
+        "Verify the syllable points of both verbs."
+      ]
+    }
+  ]
+}

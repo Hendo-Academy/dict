@@ -1,0 +1,673 @@
+{
+  "schema": 1,
+  "id": "p039-right",
+  "number": 59,
+  "pdf_page": 39,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p039-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܛܲܪܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "കമ്പിളി, കുതിരപ്പുതപ്പു്, വരൻ വധുവിന്നയയ്ക്കുന്ന സമ്മാനം."
+      ],
+      "notes": [
+        "Check the consonants of the Syriac headword and the pointing of the vowel before Resh."
+      ]
+    },
+    {
+      "id": "p039-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܝܼܠܝܼܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " രാജ്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܝܼܠܝܼܩܘܿܢ"
+        }
+      ],
+      "gloss": [
+        "രാജകീയൗഷധം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܣܝܼܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܣܝܼܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ:",
+          "expanded": "ഗ്രീക്ക് ഭാഷ:"
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ:",
+          "expanded": "സ്ത്രീലിംഗം:"
+        },
+        " അടി, അടിവാരം, അടിസ്ഥാനം, വിളക്കുപീഠം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܝܼܠܝܼܩܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܲܣܠܝܼܩܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ:",
+          "expanded": "സ്ത്രീലിംഗം:"
+        },
+        " രാജാരമന, നീതിസ്ഥലം, വലിയ പള്ളി, ദേവാലയം, ഈരൽ ഞരമ്പു്. ",
+        {
+          "syr": "ܥܘܼܢܝܵܬ݂ܵܐ ܕܒܲܣܝܼܠܝܼܩܵܐ"
+        },
+        " കാനോനാനമസ്കാരത്തിന്റെ ഒരുഭാഗം."
+      ],
+      "notes": [
+        "Check the Syriac phrase and the points of the alternatives."
+      ]
+    },
+    {
+      "id": "p039-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܝܼܠܝܼܩܘܿܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ഈരൽ ഞരമ്പു്. സാധാരണ – പ്രധാന – ഞരമ്പു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܒܣܘܿܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܣܲܪ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "വിഭ.",
+          "expanded": "വിഭക്തി."
+        },
+        " ",
+        {
+          "syr": "ܥܲܠ"
+        },
+        ". ",
+        {
+          "syr": "ܒ"
+        },
+        ") നിന്ദിച്ചു, കുറ്റാരോപണം ചെയ്തു, ശാസിച്ചു, ആക്ഷേപിച്ചു, തള്ളിക്കളഞ്ഞു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܣܸܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " നിന്ദിക്കപ്പെട്ടു, ധിക്കരിക്കപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܸܪ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദിച്ചു, ധിക്കരിച്ചു, തുനിഞ്ഞു, അടക്കി, അമർത്തി, മാംസംധരിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܣܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കം.",
+          "expanded": "കർമ്മണി."
+        },
+        " നിന്ദിക്കപ്പെട്ടു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܣܵܪܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܣܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܣܪܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " വാദഖണ്ഡനം. ആക്ഷേപം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܵܣܘܿܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദിക്കുന്നവൻ. ധിക്കാരി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܣܝܼܪܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഹാസ്യം. നിന്ദനം. നീരസം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-015",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܒܲܣܪܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദിക്കുന്നവൻ. ധിക്കാരി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-016",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܣܪܵܢܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܒܲܣܪܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "നിന്ദ. ആക്ഷേപം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-017",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܸܣܪܵܬ݂ܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܸܣܪܹ̈ܐ"
+        },
+        ") (ബലി ചെയ്യപ്പെട്ട ",
+        {
+          "syr": "ܒܸܣܪܵܢܵܐ"
+        },
+        ") മാംസം. ഇറച്ചി. ദശ. ശരീരം. (",
+        {
+          "printed": "രൂ",
+          "expanded": "രൂപകാർത്ഥം"
+        },
+        ") മനുഷ്യൻ. മനുഷ്യന്റെ വഷളായ സ്ഥിതി. ആശ. പഴുക്കാത്ത കായ്കൾ. (",
+        {
+          "syr": "ܒܸܣܪܵܐ ܘܲܕܡܵܐ"
+        },
+        " സംബന്ധികൾ) കഴമ്പു്. കാമ്പു്. ",
+        {
+          "syr": "ܒܲܪ ܒܸܣܪܵܐ"
+        },
+        " സ്വന്തക്കാരൻ. മാനുഷൻ."
+      ],
+      "notes": [
+        "Check the exact forms in parentheses and the phrase for relatives."
+      ],
+      "continuation": "#right"
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p039-r-018",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܕܒܲܣܲܪ"
+        }
+      ],
+      "gloss": [
+        "ജഡസംബന്ധമായ സംഗതികളിൽ. ",
+        {
+          "syr": "ܡܵܘܬܵܐ ܕܒܸܣܪܵܐ"
+        },
+        " (മാംസമൃത്യു.) സ്വാഭാവിക മരണം."
+      ],
+      "notes": [
+        "Check the headword grouping."
+      ]
+    },
+    {
+      "id": "p039-r-019",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭഗം. യോനി. ശിശ്നം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-020",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܪܵܬ݂ܵܐ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "syr": "ܒܸܣܪܵܐ"
+        },
+        " യുടെ ",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        ") ചത്ത ജന്തുക്കളുടെ മാംസം. ",
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " കളുടെ തുകലുകൾ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-021",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܸܪ"
+        }
+      ],
+      "gloss": [
+        "മാംസം എടുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-022",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܒܲܣܲܪ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ശ. കം.",
+          "expanded": "ശബ്ദകർമ്മണി."
+        },
+        " മനുഷ്യാവതാരം ചെയ്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-023",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܪܵܢܵܝܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܣܪܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാംസത്തിന്നടുത്ത. ശാരീരിക. ലൗകിക. തടിച്ച."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-024",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܪܵܢܵܐܝܼܬ݂"
+        }
+      ],
+      "gloss": [
+        "മാംസത്തിന്നടുത്ത വിധത്തിൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-025",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܪܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മനുഷ്യാവതാരം. മാംസോല്പാദനം. മഹോദരദീനം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-026",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬܒܲܣܪܵܢܘܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܡܒܲܣܪܵܢܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-027",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܪܵܢܵܝܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "മാംസാവസ്ഥ. മാനുഷികത്വം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-028",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܬܘܿܩܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബോത്തൽ."
+      ],
+      "notes": [
+        "Check the middle consonants."
+      ]
+    },
+    {
+      "id": "p039-r-029",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܲܣܪܵܛܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഒറ്റച്ചെന്നിക്കുത്തു്. കൊടിഞ്ഞി."
+      ],
+      "notes": [
+        "Check the consonants and vowel marks."
+      ]
+    },
+    {
+      "id": "p039-r-030",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܘܼܣܪܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܣܪܬܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܸܣܪܹ̈ܐ"
+        },
+        ") പിഞ്ചു മുന്തിരിങ്ങാ. പഴുക്കാത്ത മുന്തിരിങ്ങാ. പഴുക്കാത്ത ഏതെങ്കിലും കനി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p039-r-031",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܒܸܣܬܲܪ"
+        },
+        {
+          "type": "variant",
+          "text": "ܒܸܣܬܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        "പേ. (",
+        {
+          "printed": "ബ:",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܒܸܣܬܵܪܵܬ݂ܵܐ"
+        },
+        ") പുറകു്. പിൻവശം. ",
+        {
+          "syr": "ܢܦܲܠ ܠܒܸܣܬܪܹܗ"
+        },
+        " മലർന്നു വീണു. പുറകോട്ടു വീണു. ",
+        {
+          "syr": "ܗܦܲܟ݂ ܠܒܸܣܬܪܹܗ"
+        },
+        " പിന്തിരിഞ്ഞു. തിരിച്ചോടി. ലജ്ജിച്ചു."
+      ],
+      "notes": []
+    }
+  ]
+}

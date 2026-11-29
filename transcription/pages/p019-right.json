@@ -1,0 +1,797 @@
+{
+  "schema": 1,
+  "id": "p019-right",
+  "number": 19,
+  "pdf_page": 19,
+  "spread_side": "right",
+  "content": [
+    {
+      "column": "left"
+    },
+    {
+      "id": "p019-r-001",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܙܵܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ദുഷ്ടൻ. അനുഗ്രഹഹീനൻ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-002",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܝܼܕܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " തുണിനെയ്യുന്നയന്ത്രം. തറി."
+      ],
+      "notes": [
+        "Check dalath versus rish and the internal pointing."
+      ]
+    },
+    {
+      "id": "p019-r-003",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܟܲܠ"
+        }
+      ],
+      "gloss": [
+        "(",
+        {
+          "printed": "ഭ.",
+          "expanded": "ഭാവികാലം:"
+        },
+        " ",
+        {
+          "syr": "ܢܸܐܟ݂ܘܿܠ"
+        },
+        ") ഭക്ഷിച്ചു. വിഴുങ്ങി. (",
+        {
+          "printed": "രൂ.",
+          "expanded": "രൂപകാർത്ഥം."
+        },
+        ") കാർന്നു. കരണ്ടു. ദുർവ്യയം ചെയ്തു. ക്ഷയിപ്പിച്ചു. നശിപ്പിച്ചു. അപഹരിച്ചു. ",
+        {
+          "syr": "ܐܸܟܠܲܬ݂ ܢܘܼܪܵܐ"
+        },
+        " അഗ്നിക്കിരയായി. ",
+        {
+          "syr": "ܐܸܟܲܠ ܩܲܪܨܹ̈ܐ"
+        },
+        " ഭീഷണി പറഞ്ഞു. ഏഷണി പറഞ്ഞു. കുറ്റം പറഞ്ഞു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-004",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܟܹܠܩܲܪܨܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭീഷണിക്കാരൻ. അപഖ്യാതി പറയുന്നവൻ. ആകൽക്കർസാ. വിശാചു്. ",
+        {
+          "syr": "ܒܸܣܪܹܗ"
+        },
+        " – അവനെ കുറ്റം പറഞ്ഞു. വധിച്ചു. അവനോടു നിർദ്ദയം പെരുമാറി. ",
+        {
+          "syr": "ܒܲܥܬܹܗ"
+        },
+        " – മനസ്താപപ്പെട്ടു. കലങ്ങി. വിഷമിച്ചു. ",
+        {
+          "syr": "ܛܲܝܒܘܼܬܵܐ"
+        },
+        " – ",
+        {
+          "gap": "untranscribed"
+        },
+        " നന്നായി. ",
+        {
+          "syr": "ܐܵܟܹܠ ܦܵܬܘܿܪܵܐ"
+        },
+        " കൂട്ടു മേശക്കാരൻ. ഒരേ മേശയിൽ ഭക്ഷിക്കുന്നവൻ. ",
+        {
+          "syr": "ܠܲܚܡܵܐ"
+        },
+        " – അറിമുഖമുള്ളവൻ. പരിചയമുള്ളവൻ. ",
+        {
+          "syr": "ܡܵܪܹܗ"
+        },
+        " – ദുർവ്യയം ചെയ്യുന്നവൻ. താറുമാറാക്കുന്നവൻ. ",
+        {
+          "syr": "ܝܵܬܹܗ"
+        },
+        " – കർപ്പൂരം. കുന്തം."
+      ],
+      "notes": [
+        "The later examples use the preceding verb. Check the individual Syriac forms and the Malayalam after ܛܲܝܒܘܼܬܵܐ."
+      ]
+    },
+    {
+      "id": "p019-r-005",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܐܲܟܸܠ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കർമ്മ. ക്രി.",
+          "expanded": "കർമ്മണിക്രിയ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-006",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܟܸܠ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി.",
+          "expanded": "ക്രിയ."
+        },
+        " തീറ്റി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-007",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܬܲܟܲܠ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܬܬܲܐܟܲܠ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܬܬܵܘܟܲܠ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ക്രി. കർമ്മ.",
+          "expanded": "കർമ്മണിക്രിയ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-008",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܟ݂ܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭക്ഷണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-009",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܟ݂ܠܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭക്ഷിക്കൽ."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-010",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܟ݂ܘܿܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭോക്താവു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-011",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܟ݂ܘܿܠܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബുഭുക്ഷ. ഭക്ഷണപ്രിയം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-012",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܟ݂ܘܿܠܝܼܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܟ݂ܘܿܠܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܟܠܬܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܘܼܟ݂ܠܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "അർബുദവ്യാധി. പടരുന്ന വ്യാധി. ",
+        {
+          "syr": "ܚܵܠܲܕܝܼܬܵܐ"
+        },
+        "."
+      ],
+      "notes": [
+        "Check the points on all four variants and on the closing Syriac synonym."
+      ]
+    },
+    {
+      "id": "p019-r-013",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܲܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܟܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ചിതൽ. ",
+        {
+          "syr": "ܣܵܣܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-014",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܵܠܵܐ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܟܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ചുരിക. കൂടം."
+      ],
+      "notes": []
+    },
+    {
+      "column": "right"
+    },
+    {
+      "id": "p019-r-015",
+      "row": 1,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܟܹܠܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ബുഭുക്ഷ. ദഹിപ്പിക്കൽ. തിന്നൊതുക്കൽ. അർബുദവ്യാധി. ",
+        {
+          "syr": "ܐܵܟܹܠܵܢܵܐ ܕܫܸܢܹ̈ܐ"
+        },
+        " ദന്തരോഗം. പല്ലുകളിൽ ഉണ്ടാകുന്ന ഭാരം. പല്ലിന്റെ പുഴുക്കേടു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-016",
+      "row": 2,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܹܐܟ݂ܘܼܠܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭക്ഷണം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-017",
+      "row": 3,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܹܐܟ݂ܠܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ടി.",
+          "expanded": "മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ."
+        },
+        " ",
+        {
+          "syr": "ܡܹܐܟ݂ܠܩܲܪܨܵܐ"
+        },
+        " ഭീഷണി. അവദൂറു്. ഏഷണി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-018",
+      "row": 4,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܹܐܟ݂ܠܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭക്ഷണം. (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܡܹܐܟ݂ܠܵܬ݂ܵܐ"
+        },
+        " ഉപഗ്രാമം. ഉപപുരം. വേടകം.)"
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-019",
+      "row": 5,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܵܘܟ݂ܠܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭോജ്യം. ഭക്ഷ്യം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-020",
+      "row": 6,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܡܸܬ݂ܐܲܟ݂ܠܵܢܵܐ"
+        }
+      ],
+      "gloss": [
+        "ഭോജ്യ. ഭക്ഷിക്കപ്പെടാവുന്ന."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-021",
+      "row": 7,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܿܟ݂ܠܘܿܣ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܵܟ݂ܠܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "പു.",
+          "expanded": "പുല്ലിംഗം."
+        },
+        " ജനം. കൂട്ടം. ",
+        {
+          "syr": "ܟܸܢܫܵܐ"
+        },
+        "."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-022",
+      "row": 8,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܟܠܘܿܣ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " മൂടൽമഞ്ഞു്. മേഘം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-023",
+      "row": 9,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟ݂ܡܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഉപ.",
+          "expanded": "ഉപസർഗ്ഗം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܝܟ݂"
+        },
+        " ന്റെ ശേഷം നോക്കുക."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-024",
+      "row": 10,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܢܸܐܟ݂ܘܿܡ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܸܟܲܡ"
+        }
+      ],
+      "gloss": [
+        "കൃഷ്ണവർണ്ണമായി. കറുത്തു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-025",
+      "row": 11,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܲܡ"
+        }
+      ],
+      "gloss": [
+        "കൃഷ്ണവർണ്ണമാക്കി. കറുപ്പിച്ചു."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-026",
+      "row": 12,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܵܘܟܸܡ"
+        }
+      ],
+      "gloss": [
+        "കൃഷ്ണവർണ്ണം ആയി, ആക്കി."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-027",
+      "row": 13,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܬܬܲܘܟܲܡ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "കർമ്മ. ക്രി.",
+          "expanded": "കർമ്മണിക്രിയ."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-028",
+      "row": 14,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܟܵܡܵܐ"
+        }
+      ],
+      "gloss": [
+        "കറുത്ത. കൃഷ്ണവർണ്ണമുള്ള. പിശാചു്. ",
+        {
+          "syr": "ܐܘܼܟܵܡܹ̈ܐ"
+        },
+        " കറുത്തവർ. ഷണ്ഡാളർ. എത്യോപ്യക്കാർ. കാപ്പിരികൾ."
+      ],
+      "notes": [
+        "Check the pointing of the plural and the spelling of the historical group names."
+      ]
+    },
+    {
+      "id": "p019-r-029",
+      "row": 15,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܘܼܟܵܡܘܼܬܵܐ"
+        }
+      ],
+      "gloss": [
+        "കൃഷ്ണവർണ്ണം. കറുപ്പു്."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-030",
+      "row": 16,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܦܹ̈ܐ ܐܘܼܟܵܡܵܘ̈ܬ݂"
+        }
+      ],
+      "gloss": [
+        "ദുഃഖം. ദുഃഖഭാവം."
+      ],
+      "notes": [
+        "Check the exact Syriac inflection."
+      ]
+    },
+    {
+      "id": "p019-r-031",
+      "row": 17,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܡܲܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഉപ.",
+          "expanded": "ഉപസർഗ്ഗം:"
+        },
+        " ",
+        {
+          "syr": "ܡܲܢ"
+        },
+        " എന്നതിന്റെ ശേഷം കാണുക."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-032",
+      "row": 18,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܸܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഉപ.",
+          "expanded": "ഉപസർഗ്ഗം:"
+        },
+        " ",
+        {
+          "syr": "ܐܲܝܛܵܐ"
+        },
+        ". ",
+        {
+          "syr": "ܒܵܬܲܪ"
+        },
+        " അനന്തരം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-033",
+      "row": 19,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܣܲܕܪܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " മുറി. ഭോജനശാല. മണ്ഡപം. ചെറിയ മുറി. ",
+        {
+          "printed": "അറ.",
+          "expanded": "അറബി ഭാഷ."
+        },
+        " മുറി. സന്ന്യാസമഠം."
+      ],
+      "notes": []
+    },
+    {
+      "id": "p019-r-034",
+      "row": 20,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܲܟܣܘܿܢܕܘܿܟ݂ܝܼܢ"
+        },
+        {
+          "type": "variant",
+          "text": "ܐܲܟܣܘܿܢܕܘܿܪܘܿܟ݂ܝܼܢ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " വിടുതിസ്ഥലം. ധർമ്മശാല."
+      ],
+      "notes": [
+        "Check the additional consonant in the second form."
+      ]
+    },
+    {
+      "id": "p019-r-035",
+      "row": 21,
+      "status": "draft",
+      "forms": [
+        {
+          "type": "lemma",
+          "text": "ܐܸܟܣܘܿܪܝܵܐ"
+        }
+      ],
+      "gloss": [
+        {
+          "printed": "ഗ്രീ.",
+          "expanded": "ഗ്രീക്ക് ഭാഷ."
+        },
+        " ",
+        {
+          "printed": "സ്ത്രീ.",
+          "expanded": "സ്ത്രീലിംഗം."
+        },
+        " (",
+        {
+          "printed": "ബ.",
+          "expanded": "ബഹുവചനം:"
+        },
+        " ",
+        {
+          "syr": "ܐܸܟܣܘܿܪܝܼܣ"
+        },
+        ") പരദേശം."
+      ],
+      "notes": [
+        "The Malayalam gloss is on printed page 20."
+      ],
+      "continuation": "p020-left.xml#left"
+    }
+  ]
+}
