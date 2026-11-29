@@ -1,0 +1,371 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="p035-left">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Syriac Malayalam Dictionary (1940), printed page 50</title>
+        <author>Kalappurackal Anthreyos Malpan</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Working transcription for collation with the facsimile.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Syriac Malayalam Dictionary</title>
+          <author>Kalappurackal Anthreyos Malpan</author>
+          <date when="1940">1940</date>
+          <ref target="../../Syriac_Malayalam_Dictionary_1940.pdf#page=35">PDF page 35, left half</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <classDecl>
+        <taxonomy xml:id="review-state">
+          <category xml:id="draft">
+            <catDesc>First-pass transcription awaiting review.</catDesc>
+          </category>
+          <category xml:id="reviewed">
+            <catDesc>Second reading checked against the scan.</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="scan" n="35" type="left">
+      <graphic url="../../review/scans/p035-left.webp" />
+      <zone xml:id="left" type="column" />
+      <zone xml:id="right" type="column" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="dictionary" n="50">
+        <pb n="50" facs="#scan" />
+        <cb n="left" facs="#left" />
+        <entryFree xml:id="p035-l-001" n="1" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܙܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><foreign xml:lang="syr">ܗܲܕܵܡܵܐ ܕܲܦܪܵܝܵܐ ܕܛܲܠܝܵܐ</foreign> – <foreign xml:lang="syr">ܒܸܙܵܐ</foreign>.</dictScrap>
+          <note type="editorial">This line continues the final entry on page 49. Check the middle Syriac word and the vowel points.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-002" n="2" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܙܒܘܿܙܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വലിയ ചെള്ളു്.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-003" n="3" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܙܝܼܬ݂ܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܸܙܘܿܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ചെറിയ മുലക്കണ്ണു്. <foreign xml:lang="syr">ܒܸܙܲܝ ܟܲܠܒܵܐ</foreign> പട്ടിമുല.</dictScrap>
+          <note type="editorial">Check the diminutive forms and the points.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-004" n="4" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܙܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കവച്ച, കൊള്ള, കവർന്നെടുത്ത വസ്തു, മുലക്കണ്ണു്.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-005" n="5" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܙܓܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കാള. <foreign xml:lang="syr">ܬܘܿܪܵܐ</foreign> – <foreign xml:lang="syr">ܦܲܙܓܵܐ</foreign>.</dictScrap>
+          <note type="editorial">Check the two Syriac equivalents.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-006" n="6" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܙܵܙܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഉടുപ്പു കച്ചവടക്കാരൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-007" n="7" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܙܪܘܼܩܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വലിയ ഭരണി.</dictScrap>
+          <note type="editorial">Check the middle consonants.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-008" n="8" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܙܲܚ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ആക്ഷേപമായി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-009" n="9" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܙܸܚ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(<choice><abbr>വിഭ.</abbr><expan>വിഭക്തി.</expan></choice> <foreign xml:lang="syr">ܒ</foreign>) നിന്ദിച്ചു. ആക്ഷേപിച്ചു. തട്ടിച്ചു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-010" n="10" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܒܲܙܲܚ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>കം.</abbr><expan>കർമ്മണി.</expan></choice></dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-011" n="11" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܘܼܙܵܚܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">നിന്ദ, ആക്ഷേപം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-012" n="12" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܙܚܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice> അപമാനം. <foreign xml:lang="syr">ܨܲܥܪܵܐ</foreign>.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-013" n="13" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܡܒܲܙܚܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ആക്ഷേപിക്കുന്നവൻ, നിന്ദിക്കുന്നവൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-014" n="14" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܡܒܲܙܚܵܢܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ആക്ഷേപം, പരിഹാസം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-015" n="15" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܘܼܙܝܼܩܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܲܙܝܼܩܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> പുള്ളു്, രാജാളി, ഒരുതരം പരുന്തു്.</dictScrap>
+          <note type="editorial">Check the consonant before Alaph.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-016" n="16" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܙܝܼܩܵܪܘܼܬܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܲܙܝܼܩܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പുള്ളുവേട്ട.</dictScrap>
+          <note type="editorial">Check the endings against the scan.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-017" n="17" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܙܝܼܩܵܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പുള്ളിനെ ... വളർത്തുന്നവൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-018" n="18" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܢܸܒܙܘܿܥ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܙܲܥ</orth>
+          </form>
+          <dictScrap xml:lang="ml">തുളച്ചു. പിളർന്നു, കീറി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-019" n="19" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܙܸܥ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice></dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-020" n="20" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܒܙܲܥ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>കം.</abbr><expan>കർമ്മണി.</expan></choice></dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-021" n="21" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܒܲܙܲܥ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>കം.</abbr><expan>കർമ്മണി.</expan></choice></dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-022" n="22" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܘܼܙܵܥܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">തുളയ്ക്കൽ. പിളർക്കൽ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-023" n="23" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܙܥܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പൊട്ടു്. വിള്ളപ്പു്. ദ്വാരം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-024" n="24" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܡܸܬܒܲܙܥܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പൊട്ടിക്കാവുന്ന, ഭേദ്യം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-025" n="25" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܢܸܒܙܘܿܩ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܙܲܩ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ചിതറി, വിതറി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-026" n="26" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܙܸܩ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ക്രി. സ.</abbr><expan>സകർമ്മകക്രിയ.</expan></choice> <choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice> <foreign xml:lang="syr">ܙܲܪܩ</foreign>. <foreign xml:lang="syr">ܒܲܕܲܪ</foreign>.</dictScrap>
+          <note type="editorial">Check the exact Syriac cross-references.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-027" n="27" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܙܩܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ചിതറൽ, വിതറൽ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-028" n="28" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܙܩܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> ചരൽ. ചെറിയ കല്ലു്. കഷണം. ഒരു വിശേഷതരം കുഞ്ഞാടു്. (<choice><abbr>ബ</abbr><expan>ബഹുവചനം</expan></choice>) പോളങ്ങൾ, പരുക്കൾ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-029" n="29" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܙܩܘܿܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> ചെറിയ കല്ലു്.</dictScrap>
+        </entryFree>
+        <cb n="right" facs="#right" />
+        <entryFree xml:id="p035-l-030" n="1" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܙܵܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> കടപ്പത്രം, രസീതു്.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-031" n="2" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܙܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> ചണയെണ്ണ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-032" n="3" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܲܒܙܲܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ചീട്ടെഴുതിക്കൊടുത്തു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-033" n="4" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܚܒܸܚ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(<foreign xml:lang="syr">ܒܚܚ</foreign>) ആനന്ദിപ്പിച്ചു, പുന്നാരിച്ചു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-034" n="5" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܘܼܚܒܵܚܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> ലഹരി. ഉന്മത്തത.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-035" n="6" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܚܝܼܠܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(<foreign xml:lang="syr">ܒܚܠ</foreign>) <choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> ദീനക്ഷയം മൂലം ഭക്ഷണം വെറുക്കുന്നവൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-036" n="7" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܢܸܒܚܘܿܢ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܚܲܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പരീക്ഷിച്ചു. പരിശോധിച്ചു. അന്വേഷിച്ചു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-037" n="8" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܚܸܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice> തർക്കിച്ചു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-038" n="9" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܒܲܚܲܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>കം.</abbr><expan>കർമ്മണി.</expan></choice> <foreign xml:lang="syr">ܐܸܬܒܲܨܲܝ</foreign>. <foreign xml:lang="syr">ܐܸܬܒܚܲܪ</foreign>.</dictScrap>
+          <note type="editorial">Check the points of the cross-references.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-039" n="10" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܘܼܚܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പരിശോധന, വിചാരണ, തർക്കം. വാദപ്രതിവാദം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-040" n="11" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܡܒܲܚܢܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പരിശോധകൻ. പരീക്ഷകൻ, താർക്കികൻ, ഹേത്വാഭാസവാദി. <foreign xml:lang="syr">ܡܸܠܲܬ݂ ܡܒܲܚܢܵܢܝܵܬ݂ܵܐ</foreign> തർക്കം, ഹേതുവിദ്യ.</dictScrap>
+          <note type="editorial">Check the wording of the final Syriac example.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-041" n="12" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܢܸܒܚܲܪ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܢܸܒܚܘܿܪ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܚܲܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(<choice><abbr>വിഭ.</abbr><expan>വിഭക്തി.</expan></choice> <foreign xml:lang="syr">ܒ</foreign> കാ: <foreign xml:lang="syr">ܠ</foreign> ക:) പരിശോധിച്ചു, പര്യാലോചിച്ചു. തിരിഞ്ഞെടുത്തു, തെളിവാക്കി. പരീക്ഷിച്ചു. അംഗീകരിച്ചു.</dictScrap>
+          <note type="editorial">Verify the contextual labels after the Syriac prefixes.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-042" n="13" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܒܚܲܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ക്രി.</abbr><expan>ക്രിയ.</expan></choice> <choice><abbr>കം.</abbr><expan>കർമ്മണി.</expan></choice> <foreign xml:lang="syr">ܬܸܬܒܚܲܪ ܠܵܟ݂</foreign> നീ പ്രത്യക്ഷനാകും. നീ ശക്തനെന്നു തെളിയും.</dictScrap>
+          <note type="editorial">Check the exact pointing of the example.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-043" n="14" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܚܸܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പരീക്ഷിച്ചു. ഉറനോക്കി. കൃത്യമായ പരീക്ഷ കഴിച്ചു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-044" n="15" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܚܘܿܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പരിശോധകൻ. പരീക്ഷകൻ. അംഗീകരിക്കുന്നവൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-045" n="16" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܚܵܪܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܲܚܝܼܪܵܣ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മേഘം. മഞ്ഞു്.</dictScrap>
+          <note type="editorial">Check the points and the ending of the second form.</note>
+        </entryFree>
+        <entryFree xml:id="p035-l-046" n="17" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܚܘܿܪܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പരിശോധന. പരീക്ഷണം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p035-l-047" n="18" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܚܝܼܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പരീക്ഷിക്കപ്പെട്ടവൻ. തിരഞ്ഞെടുക്കപ്പെട്ടവൻ, അംഗീകൃതൻ, യോഗ്യൻ, തക്കവൻ, തെറ്റില്ലാത്തവൻ.</dictScrap>
+        </entryFree>
+      </div>
+    </body>
+  </text>
+</TEI>

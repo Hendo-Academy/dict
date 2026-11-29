@@ -19,6 +19,9 @@ BIDI_CONTROLS = frozenset("\u061c\u200e\u200f\u202a\u202b\u202c\u202d\u202e\u206
 NS = {"t": "http://www.tei-c.org/ns/1.0"}
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 PAGE_NAME = re.compile(r"p(\d{3})-(left|right)")
+LETTER_TAG = f"{{{NS['t']}}}milestone"
+ENTRY_TAG = f"{{{NS['t']}}}entryFree"
+SYRIAC_LETTERS = frozenset("ܐܒܓܕܗܘܙܚܛܝܟܠܡܢܣܥܦܨܩܪܫܬ")
 
 
 def checked_text(value):
@@ -55,17 +58,28 @@ def read_location(reference, path):
     return {"pdf_page": int(match[1]), "spread_side": match[2], "column": column}
 
 
-def transcription_text(node):
+def transcription_text(node, *, expand=False):
     parts = [node.text or ""]
     for child in node:
-        parts.append(GAP if child.tag == f"{{{NS['t']}}}gap" else transcription_text(child))
+        if child.tag == f"{{{NS['t']}}}gap":
+            parts.append(GAP)
+        elif child.tag == f"{{{NS['t']}}}choice":
+            abbreviation = child.find("t:abbr", NS)
+            expansion = child.find("t:expan", NS)
+            if abbreviation is None or expansion is None:
+                raise ValueError("each abbreviation choice requires abbr and expan")
+            parts.append(transcription_text(expansion if expand else abbreviation))
+        else:
+            parts.append(transcription_text(child, expand=expand))
         parts.append(child.tail or "")
     return "".join(parts)
 
 
 def read_tei():
     pages = []
+    letter = None
     for path in sorted(TEI.glob("p[0-9][0-9][0-9]-*.xml")):
+        scan_sections = [letter] if letter else []
         root = ET.parse(path).getroot()
         division = root.find("t:text/t:body/t:div", NS)
         if division is None:
@@ -76,9 +90,22 @@ def read_tei():
             "number": int(division.attrib["n"]),
             "pdf_page": location["pdf_page"],
             "spread_side": location["spread_side"],
+            "letters": [],
             "entries": [],
         }
-        for node in division.findall("t:entryFree", NS):
+        for position, node in enumerate(division):
+            if node.tag == LETTER_TAG and node.get("unit") == "letter":
+                letter = node.get("n")
+                if letter not in SYRIAC_LETTERS:
+                    raise ValueError(f"{path.name}: invalid dictionary section {letter!r}")
+                if position == 0 or division[position - 1].tag == f"{{{NS['t']}}}pb":
+                    scan_sections.clear()
+                if letter not in scan_sections:
+                    scan_sections.append(letter)
+            if node.tag != ENTRY_TAG:
+                continue
+            if letter and letter not in page["letters"]:
+                page["letters"].append(letter)
             source = {"column_row": int(node.attrib["n"]), **read_location(node.attrib["facs"], path)}
             continuation = node.find("t:ref[@type='continuation']", NS)
             if continuation is not None:
@@ -88,12 +115,16 @@ def read_tei():
                 raise ValueError(f"{path.name}: entry has no transcription text")
             page["entries"].append({
                 "id": node.attrib[XML_ID],
+                "letter": letter,
                 "source": source,
                 "headwords": [orth.text for orth in node.findall("t:form/t:orth", NS)],
                 "text": transcription_text(body),
+                "expanded_text": transcription_text(body, expand=True),
                 "status": node.attrib["ana"].removeprefix("#"),
                 "notes": [transcription_text(note) for note in node.findall("t:note", NS)],
             })
+        if not page["entries"]:
+            page["letters"] = scan_sections
         pages.append(page)
     return pages
 
@@ -131,7 +162,7 @@ def load_entries():
                     for word in headwords
                 ):
                     raise ValueError("each headword must be NFC text containing Syriac letters")
-                if not checked_text(body):
+                if not checked_text(body) or not checked_text(entry["expanded_text"]):
                     raise ValueError("entry text must be nonempty NFC Unicode")
                 if not isinstance(notes, list) or any(not checked_text(note) for note in notes):
                     raise ValueError("notes must be a list of NFC strings")
@@ -154,6 +185,7 @@ def write_review_data(entries, pages, github_repo):
     for page in pages:
         if not (REVIEW / "scans" / f"{page['id']}.webp").is_file():
             raise ValueError(f"missing scan for {page['id']}")
+        page["transcribed"] = bool(page["entries"])
         continuations = []
         for entry in entries:
             source = entry["source"]
@@ -164,6 +196,8 @@ def write_review_data(entries, pages, github_repo):
                 and (end["pdf_page"], end["spread_side"]) != (source["pdf_page"], source["spread_side"])
             ):
                 continuations.append({**entry, "continued": True})
+                if entry["letter"] and entry["letter"] not in page["letters"]:
+                    page["letters"].insert(0, entry["letter"])
         page["entries"] = continuations + page["entries"]
     payload = json.dumps(
         {"pages": pages, "github_repository": github_repo},

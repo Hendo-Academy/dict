@@ -5,36 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Compare the 1940 Syriac–Malayalam dictionary scan with its Unicode transcription.">
   <title>Kalappurackal Dictionary · Review</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="data.js" defer></script>
-  <script src="review.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=6">
+  <script src="data.js?v=11" defer></script>
+  <script src="review.js?v=5" defer></script>
 </head>
 <body>
   <header class="masthead">
-    <div class="identity">
-      <div class="monogram" lang="syr" dir="rtl" aria-hidden="true">ܐ</div>
-      <div>
-        <p class="edition">Kalappurackal Anthreyos Malpan · 1940</p>
-        <h1>Syriac–Malayalam Dictionary</h1>
-      </div>
+    <div>
+      <h1>Syriac–Malayalam Dictionary</h1>
+      <p class="edition">Kalappurackal Anthreyos Malpan <span aria-hidden="true">/</span> 1940</p>
     </div>
     <button type="button" class="export" id="download" disabled>Download review notes</button>
   </header>
   <main>
-    <div class="page-bar">
-      <div>
-        <h2>Transcription review</h2>
-        <p id="location">First five printed dictionary pages</p>
-      </div>
+    <nav class="letter-nav" aria-label="Syriac dictionary sections">
+      <label for="letter">Syriac letter</label>
+      <select id="letter"><option value="">All pages</option></select>
+    </nav>
+    <div class="page-bar" aria-label="Page navigation">
       <div class="page-actions">
+        <span class="page-label" aria-hidden="true">Printed page</span>
         <nav aria-label="Printed dictionary pages" id="page-picker"></nav>
         <button type="button" id="split-view" aria-pressed="false">Split view</button>
       </div>
+      <p id="location">Select a printed dictionary page</p>
     </div>
     <div class="workspace">
       <section class="panel scan-panel" aria-labelledby="scan-heading">
         <div class="panel-header">
-          <h3 id="scan-heading">Original scan</h3>
+          <h2 id="scan-heading">Original scan</h2>
           <div class="tools">
             <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
             <button type="button" id="zoom-reset" aria-label="Fit scan to panel">Fit</button>
@@ -49,7 +48,7 @@
       <section class="panel transcription-panel" aria-labelledby="transcription-heading">
         <div class="panel-header">
           <div>
-            <h3 id="transcription-heading">Unicode transcription</h3>
+            <h2 id="transcription-heading">Transcription</h2>
             <p id="count" aria-live="polite"></p>
           </div>
           <div class="tools">

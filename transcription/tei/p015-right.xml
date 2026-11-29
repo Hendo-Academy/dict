@@ -1,0 +1,287 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="p015-right">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Syriac Malayalam Dictionary (1940), printed page 11</title>
+        <author>Kalappurackal Anthreyos Malpan</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Working transcription for collation with the facsimile.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Syriac Malayalam Dictionary</title>
+          <author>Kalappurackal Anthreyos Malpan</author>
+          <date when="1940">1940</date>
+          <ref target="../../Syriac_Malayalam_Dictionary_1940.pdf#page=15">PDF page 15, right half</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <classDecl>
+        <taxonomy xml:id="review-state">
+          <category xml:id="draft">
+            <catDesc>First-pass transcription awaiting review.</catDesc>
+          </category>
+          <category xml:id="reviewed">
+            <catDesc>Second reading checked against the scan.</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="scan" n="15" type="right">
+      <graphic url="../../review/scans/p015-right.webp" />
+      <zone xml:id="left" type="column" />
+      <zone xml:id="right" type="column" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="dictionary" n="11">
+        <pb n="11" facs="#scan" />
+        <cb n="left" facs="#left" />
+        <entryFree xml:id="p015-r-001" n="1" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܣܛܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> അസ്ഥി.</dictScrap>
+          <note type="editorial">Check the point under waw.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-002" n="2" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܘܣܛܪܵܩܘܿܢ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܘܼܣܛܪܵܚܘܿܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> ഇഷ്ടിക. ഓടു്. ചുട്ട കളിമണ്ണു്. ഒരു തരം പരിമളം.</dictScrap>
+          <note type="editorial">Check the two written forms and their points.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-003" n="3" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܣܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> <choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> (<choice><abbr>ബ.</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܐܘܼܣܝܵܣ</foreign>. <foreign xml:lang="syr">ܐܘܼܣܝܵܐܣ</foreign>. <foreign xml:lang="syr">ܐܘܼܣܝܵܐܣ</foreign>) സത്യം. സാരം. സത്തു്. കാതൽ. ഗുണം. വസ്തു. സ്വഭാവം. ധനം. സമ്പത്തു്. <gap reason="untranscribed" /></dictScrap>
+          <note type="editorial">Check the three variants in parentheses and the final Syriac form.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-004" n="4" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܣܝܵܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കാതലിന്നടുത്ത.</dictScrap>
+          <note type="editorial">Check the headword’s medial points.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-005" n="5" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܣܝܵܝܵܐܝܼܬ݂</orth>
+          </form>
+          <dictScrap xml:lang="ml">കാതലിന്നടുത്ത പ്രകാരം. കാതലായിട്ടു്. സത്തായിട്ടു്.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p015-r-006" n="6" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܬܵܘܣܝܼ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സ്വഭാവം ധരിക്കപ്പെട്ടു.</dictScrap>
+          <note type="editorial">Check whether there is a written alaph before waw.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-007" n="7" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܘܦܲܛܘܿܣ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> <choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> (കോൺസൽ എന്ന) ഒരു റോമൻ അധികാരി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p015-r-008" n="8" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܘܦܲܛܝܼܣ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> <choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice> യാന്റെ ഭാര്യ.</dictScrap>
+          <note type="editorial">Check the Syriac points and the printed spelling of യാന്റെ.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-009" n="9" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܘܦܘܿܢܘܿܡܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വെള്ളം കൂടിക്കിടക്കുന്ന സ്ഥലം.</dictScrap>
+          <note type="editorial">Check the middle Syriac consonants and points.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-010" n="10" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܘܦܘܿܣܛܵܣܝܼܣ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> ആൾ. കാതൽ. സ്ഥിതി. മൂർത്തി. (വൈദ്യ) അഴുക്കു്. മട്ടു്.</dictScrap>
+          <note type="editorial">Check the spelling of മൂർത്തി and the Syriac vowels.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-011" n="11" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܘܦܘܿܬܹܣܝܼܣ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> ഉദ്ദേശ്യം. വാദമുഖം: <gap reason="untranscribed" /></dictScrap>
+          <note type="editorial">Check the Syriac suffix and transcribe the three following Syriac equivalents.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-012" n="12" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܲܦܝܼܪܘܿܢ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܘܿܦܼܪܝܼܘܿܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഒരു ഔഷധം. കറുപ്പു്. കശകശ. <gap reason="untranscribed" /> <choice><abbr>നോ.</abbr><expan>നോക്കുക.</expan></choice></dictScrap>
+          <note type="editorial">Check both Syriac forms and the cross-reference.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-013" n="13" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܦܼܢܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܡܲܪܵܢܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܲܒܼܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ചക്രം. ജലചക്രം.</dictScrap>
+          <note type="editorial">Check the consonants and pointing of all three Syriac forms.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-014" n="14" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܦܵܚܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> പൊക്കിളിന്നു താഴെയുള്ള ഭാഗം. നാഭി.</dictScrap>
+          <note type="editorial">Check the last consonant before alaph.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-015" n="15" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܦܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> <gap reason="untranscribed" /> ചെറു കയിൽ. ഒരുപിന്റു്. സുഗന്ധപ്പെട്ടി. തൈലക്കുപ്പി.</dictScrap>
+          <note type="editorial">Check the headword, the four Syriac equivalents, and the old spellings of കയിൽ and പിന്റു്.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-016" n="16" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܘܦܲܪܟܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> കാഴ്ചനിർവ്വാഹകൻ. രാജ്യാധികാരി. അധിപതി.</dictScrap>
+          <note type="editorial">Check the headword’s suffix and the Malayalam orthography of the first definition.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-017" n="17" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܘܦܲܪܟܝܼܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> <choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> <choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice> യാന്റെ അധികാരത്തിൽപ്പെട്ട സ്ഥലം. സംസ്ഥാനം.</dictScrap>
+          <note type="editorial">Continues at the top of the right column. Check the last three Syriac letters.</note>
+          <ref type="continuation" target="#right" />
+        </entryFree>
+        <cb n="right" facs="#right" />
+        <entryFree xml:id="p015-r-018" n="1" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܵܘܨܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> പത്തായം. കലവറ.</dictScrap>
+          <note type="editorial">Check the marking on ṣadhe.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-019" n="2" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܩܝܵܢܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܸܘܩܝܼܪܘܿܣ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> <choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> (<choice><abbr>ബ.</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܐܸܘܩܝܼܢܵܐ</foreign>. <foreign xml:lang="syr">ܐܸܘܩܝܼܢܵܐܣ</foreign>) നങ്കൂരം. ചീനീ. സമുദ്രത്തിന്റെ ആഴം നോക്കുന്ന ചരടു്.</dictScrap>
+          <note type="editorial">Check the two forms in parentheses, the Syriac vowels, and the spelling of ചീനീ.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-020" n="3" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܘܩܝܵܐܢܘܿܣ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܸܘܩܝܵܢܘܿܣ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> മഹാസമുദ്രം. സാഗരം. വൻകടൽ.</dictScrap>
+          <note type="editorial">Check the internal alaph and the vowels of both forms.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-021" n="4" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܘܩܝܼܢܬܘܿܣ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഒരു തരം കുസുമം. പുഷ്പം.</dictScrap>
+          <note type="editorial">Check the consonants and internal vowel points.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-022" n="5" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܿܩܝܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> തലമുണ്ടു്. Mask. മറവു്. മൊട്ടത്തൊണ്ടു്.</dictScrap>
+          <note type="editorial">Check the spelling of മൊട്ടത്തൊണ്ടു്.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-023" n="6" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> കൂട്ടിക്കെട്ടിയ കൈയു്.</dictScrap>
+          <note type="editorial">Check the spelling of കൈയു്.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-024" n="7" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܿܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വെളിച്ചം. പ്രകാശം. <foreign xml:lang="syr">ܢܘܼܗܪܵܐ</foreign> (<choice><abbr>പേ</abbr><expan>പേർഷ്യൻ ഭാഷ</expan></choice>) കൈയു്. കരം. ഉള്ളൻകൈയു്. മുഷ്ടി.</dictScrap>
+          <note type="editorial">Check whether the second Syriac form is an inline equivalent or a distinct entry.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-025" n="8" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܪܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܘܿܪܘܿܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> മണിക്കൂറു്. മണിനേരം. ഘടി. നാഴിക. <gap reason="untranscribed" /></dictScrap>
+          <note type="editorial">Check the two Syriac forms and the final cross-reference.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-026" n="9" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܪܓܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> വിവിധവർണ്ണമുള്ള. പല നിറമുള്ള. <gap reason="untranscribed" /> (<choice><abbr>ബ.</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܐܘܼܪܓܹ̈ܐ</foreign>) സമുദ്രവർണ്ണക്കല്ലുകൾ.</dictScrap>
+          <note type="editorial">Check the headword and its plural, and transcribe the two Syriac forms before the parenthesis.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-027" n="10" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܿܪܓܵܢܘܿܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> <choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> കരു. ഉപകരണം. അവയവം. കാരണം. മുഖാന്തിരം. (<choice><abbr>ബ.</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܐܘܿܪܓܵܢܹ̈ܐ</foreign>) ഒരു വാദ്യക്കരു. ഓർഗണം. <gap reason="untranscribed" /> വിശറി. ആലവട്ടം. <gap reason="untranscribed" /> പഞ്ചേന്ദ്രിയങ്ങൾ.</dictScrap>
+          <note type="editorial">Check the points of the plural and the two remaining inline Syriac passages.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-028" n="11" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܿܪܓܵܢܵܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>വി.</abbr><expan>വിശേഷണം:</expan></choice> കാരണമായുള്ള. മുഖാന്തിരമായുള്ള. കരുവിന്നടുത്ത. <choice><abbr>നാ.</abbr><expan>നാമം:</expan></choice> ജഡം. ഉടൽ. <gap reason="untranscribed" /></dictScrap>
+          <note type="editorial">Check the Syriac suffix and the final cross-reference.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-029" n="12" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܪܪܵܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> വലിയ സൂചി.</dictScrap>
+          <note type="editorial">Check the repeated consonant and the pointing.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-030" n="13" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܿܪܕܵܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> തവള. മണ്ഡൂകം; മൃഗങ്ങളുടെ കൊളമ്പിലെ മാർദ്ദവഭാഗം.</dictScrap>
+          <note type="editorial">Check the consonants of the headword and the Malayalam spelling of കൊളമ്പിലെ.</note>
+        </entryFree>
+        <entryFree xml:id="p015-r-031" n="14" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܿܪܘܿܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> <choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> മല. <gap reason="untranscribed" /></dictScrap>
+          <note type="editorial">Transcribe the final Syriac equivalent.</note>
+        </entryFree>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="p044-right">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Syriac Malayalam Dictionary (1940), printed page 69</title>
+        <author>Kalappurackal Anthreyos Malpan</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Working transcription for collation with the facsimile.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Syriac Malayalam Dictionary</title>
+          <author>Kalappurackal Anthreyos Malpan</author>
+          <date when="1940">1940</date>
+          <ref target="../../Syriac_Malayalam_Dictionary_1940.pdf#page=44">PDF page 44, right half</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <classDecl>
+        <taxonomy xml:id="review-state">
+          <category xml:id="draft">
+            <catDesc>First-pass transcription awaiting review.</catDesc>
+          </category>
+          <category xml:id="reviewed">
+            <catDesc>Second reading checked against the scan.</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="scan" n="44" type="right">
+      <graphic url="../../review/scans/p044-right.webp" />
+      <zone xml:id="left" type="column" />
+      <zone xml:id="right" type="column" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="dictionary" n="69">
+        <pb n="69" facs="#scan" />
+        <cb n="left" facs="#left" />
+        <entryFree xml:id="p044-r-001" n="1" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܬ݂ܘܼܠܵܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വി. വിഷയവിരക്തിയുള്ള, പരിശുദ്ധിയുള്ള.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p044-r-002" n="2" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܬܸܠ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കന്യകാലംഘനം ചെയ്തു, വഷളാക്കി, ബലാൽസംഗം ചെയ്തു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p044-r-003" n="3" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܒܲܬܲܠ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>കം:</abbr><expan>കർമ്മണി:</expan></choice></dictScrap>
+        </entryFree>
+        <entryFree xml:id="p044-r-004" n="4" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܬܲܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഉപസർഗ്ഗം. (<foreign xml:lang="syr">ܒܵܐܬܲܪ</foreign> നു പകരം) ശേഷം, പുറകിൽ, പിന്നാലെ, അനു, വിരോധമായിട്ടു്. <foreign xml:lang="syr">ܒܵܬܲܪ ܝܵܘܡܵܐ</foreign>. <foreign xml:lang="syr">ܒܵܬܪܹܗ ܕܝܵܘܡܵܐ</foreign> പിറ്റേ ദിവസം. <foreign xml:lang="syr">ܒܵܬܲܪ ܪܹܫܹܗ</foreign> തലകീഴായിട്ടു്. <foreign xml:lang="syr">ܒܵܬܲܪ ܒܵܬܲܪ</foreign> പിന്തുടർച്ചയായി, തുടരെത്തുടരെ, ക്രമശഃ, അനുപൂർവ്വേണ. <foreign xml:lang="syr">ܒܵܬܲܪ ܚܲܕܵܕܹ̈ܐ</foreign> മുറപ്രകാരം. ഒന്നിനുശേഷം ഒന്നായിട്ടു്. <foreign xml:lang="syr">ܒܵܬܲܪ ܝܵܘܡܵܬ݂ܵܐ</foreign> കുറെനാൾ കഴിഞ്ഞു്. <foreign xml:lang="syr">ܠܒܵܬܲܪ</foreign> പുറകോട്ടു്. <foreign xml:lang="syr">ܡܸܢ ܒܵܬܲܪ</foreign> പിന്നീടു്, ശേഷം. <foreign xml:lang="syr">ܒܵܬܪܵܟ݂ܘܿܢ</foreign> അനന്തരം. <foreign xml:lang="syr">ܐܲܝܠܹܝܢ ܕܒܵܬܪܲܢ</foreign> നമ്മുടെ പിൻഗാമികൾ. <foreign xml:lang="syr">ܕܒܵܬܲܪ</foreign> അടുത്ത.</dictScrap>
+          <note type="editorial">Check the pointing and pronouns of the examples.</note>
+        </entryFree>
+        <entryFree xml:id="p044-r-005" n="5" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܬܪܵܝܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പില്ക്കാലം, പിമ്പു്.</dictScrap>
+        </entryFree>
+        <milestone unit="letter" n="ܓ" />
+        <entryFree xml:id="p044-r-006" n="6" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܓ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സുറിയാനി അക്ഷരമാലയിലെ മൂന്നാമത്തെ അക്ഷരം. താലവ്യങ്ങളിലൊന്നു്. ക്രൂരോച്ചാരണ <foreign xml:lang="syr">ܟ݁</foreign> നേക്കാൾ മൃദുവായി ഉച്ചരിക്കപ്പെടുന്നു. ക്രൂരമൃദോച്ചാരണാക്ഷരങ്ങളിലൊന്നായി എണ്ണപ്പെടുന്നു. മൃദോച്ചാരണം <foreign xml:lang="syr">ܓ݂</foreign> ‘ഗ’ പോലെയും, ക്രൂരോച്ചാരണം <foreign xml:lang="syr">ܓ݁</foreign> (ഘ) പോലെയും ആകുന്നു. <choice><abbr>ദൃ:</abbr><expan>ദൃഷ്ടാന്തം:</expan></choice> <foreign xml:lang="syr">ܦܲܓ݂ܪܵܐ</foreign>. <foreign xml:lang="syr">ܢܲܓ݁ܵܪܵܐ</foreign>. ചില പദങ്ങളിൽ ക്രൂരമാകുമ്പോൾ ക്രൂരോച്ചാരണ <foreign xml:lang="syr">ܟ݁</foreign> പോലെയും, മൃദുവാകുമ്പോൾ മൃദു <foreign xml:lang="syr">ܟ݂</foreign> പോലെയും ശബ്ദിക്കാറുണ്ടു്. <choice><abbr>ദൃ:</abbr><expan>ദൃഷ്ടാന്തം:</expan></choice> <foreign xml:lang="syr">ܓܲܦܬܵܐ</foreign> – <foreign xml:lang="syr">ܟܲܦܬܵܐ</foreign>. <foreign xml:lang="syr">ܒܲܓܦܵܬ݂ܵܐ</foreign> – <foreign xml:lang="syr">ܒܲܟܦܵܬ݂ܵܐ</foreign> സംഖ്യാനാമങ്ങൾ ആക്കുന്ന വിധം <foreign xml:lang="syr">ܐ</foreign>-ൽ നോക്കുക.</dictScrap>
+          <note type="editorial">The phonetic discussion continues into the right column. Check the dots above and below Gamal and Kaph and the points of both sets of examples.</note>
+          <ref type="continuation" target="#right" />
+        </entryFree>
+        <cb n="right" facs="#right" />
+        <entryFree xml:id="p044-r-007" n="1" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܓܲܐܕܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഭാഗ്യം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p044-r-008" n="2" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܢܸܓܐܹܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܓܐܝܼ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(<foreign xml:lang="syr">ܢܸܓܲܐ</foreign>) സന്തോഷിച്ചു.</dictScrap>
+          <note type="editorial">Check the points of the first set of forms.</note>
+        </entryFree>
+        <entryFree xml:id="p044-r-009" n="3" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܢܸܓܲܝܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܓܲܝܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܢܸܓܲܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܓܲܐܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܢܸܓܐܹܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܓܐܝܼ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ക്രി:</abbr><expan>ക്രിയ:</expan></choice> സ: സന്തോഷിപ്പിച്ചു. (<foreign xml:lang="syr">ܒ</foreign> വി) പ്രശംസിച്ചു, മഹിമപ്പെട്ടു. ആഡംബരമായി ജീവിച്ചു.</dictScrap>
+          <note type="editorial">Check the points and the distinct spellings of the six forms.</note>
+        </entryFree>
+        <entryFree xml:id="p044-r-010" n="4" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܲܓܐܝܼ</orth>
+          </form>
+          <dictScrap xml:lang="ml">നിഗളിയാക്കി. ഗർവ്വിയാക്കി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p044-r-011" n="5" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܓܲܐܝܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܸܬܓܲܝܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܸܬܓܲܐܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܸܬܓܐܝܼ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ശ. കം.</abbr><expan>ശബ്ദകർമ്മണി.</expan></choice> മഹത്വപ്പെട്ടു. തന്നെത്താൻ വമ്പുപറഞ്ഞു. നിഗളിച്ചു. (<foreign xml:lang="syr">ܒ</foreign> വി.) ഇമ്പപ്പെട്ടു. സന്തോഷിച്ചു. പ്രകാശിച്ചു. ശോഭിച്ചു.</dictScrap>
+          <note type="editorial">Check the exact distinction among the four printed forms.</note>
+        </entryFree>
+        <entryFree xml:id="p044-r-012" n="6" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܓܲܐܝܼ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ശ. കം.</abbr><expan>ശബ്ദകർമ്മണി.</expan></choice> മഹത്വം കാണിച്ചു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p044-r-013" n="7" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܓܹܐܝܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">അലങ്കൃതൻ. ഉന്നതൻ. ഉത്കൃഷ്ടൻ. മഹത്വത്താൽ കീർത്തിമാൻ. ആഗ്രഹിക്കത്തക്കവൻ. നിഗളി. ഗർവ്വിഷ്ഠൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p044-r-014" n="8" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܓܹܐܝܵܐܝܼܬ݂</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>വി:</abbr><expan>ക്രിയാവിശേഷണം:</expan></choice> മഹത്വത്തോടെ. മോടിയായിട്ടു്. ആഡംബരസഹിതം. സന്തോഷപൂർവ്വം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p044-r-015" n="9" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܓܹܐܝܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മഹത്വം. സ്തുതി. ശോഭ. ആഡംബരം. നിഗളം, ഗർവ്വം. സന്തോഷം. മോടി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p044-r-016" n="10" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܓܲܐܝܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(ഏറിയകൂറും <choice><abbr>ബ:</abbr><expan>ബഹുവചനം:</expan></choice> മാത്രം. <foreign xml:lang="syr">ܓܲܐܝܵܬ݂ܵܐ</foreign>) മത്തവിലാസം. സുഖഭോഗം. വിശേഷതരം ഭക്ഷണപദാർത്ഥങ്ങൾ. അമിതത്വം. ആഡംബരങ്ങൾ.</dictScrap>
+          <note type="editorial">Check the distinct points of the headword and plural.</note>
+        </entryFree>
+      </div>
+    </body>
+  </text>
+</TEI>

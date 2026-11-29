@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="p017-left">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Syriac Malayalam Dictionary (1940), printed page 14</title>
+        <author>Kalappurackal Anthreyos Malpan</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Working transcription for collation with the facsimile.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Syriac Malayalam Dictionary</title>
+          <author>Kalappurackal Anthreyos Malpan</author>
+          <date when="1940">1940</date>
+          <ref target="../../Syriac_Malayalam_Dictionary_1940.pdf#page=17">PDF page 17, left half</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <classDecl>
+        <taxonomy xml:id="review-state">
+          <category xml:id="draft">
+            <catDesc>First-pass transcription awaiting review.</catDesc>
+          </category>
+          <category xml:id="reviewed">
+            <catDesc>Second reading checked against the scan.</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="scan" n="17" type="left">
+      <graphic url="../../review/scans/p017-left.webp" />
+      <zone xml:id="left" type="column" />
+      <zone xml:id="right" type="column" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="dictionary" n="14">
+        <pb n="14" facs="#scan" />
+        <cb n="left" facs="#left" />
+        <entryFree xml:id="p017-l-001" n="1" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬ݂ܬ݂ܚܸܕ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(<foreign xml:lang="syr">ܐܸܬܹܐܚܸܕ</foreign> ന്നു പകരം.) ചിട്ടി വീണു. പിടിക്കപ്പെട്ടു.
+<foreign xml:lang="syr">ܐܸܬ݂ܬ݂ܚܸܕ ܒܪܸܚܡܬܵܐ</foreign> സ്നേഹിക്കപ്പെട്ടു. അനുരക്തനായി.
+<foreign xml:lang="syr">ܒܡܸܠܬܹܗ</foreign> – വിധിക്കപ്പെട്ടു.
+<foreign xml:lang="syr">ܡܸܠܬܹܗ</foreign> – സംസാരിപ്പാൻ കഴിഞ്ഞില്ല.</dictScrap>
+          <note type="editorial">Check the parenthesized variant and the prefixes and points in the examples, and ചിട്ടി against the print.</note>
+        </entryFree>
+        <entryFree xml:id="p017-l-002" n="2" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܲܚܸܕ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പിടിപ്പിച്ചു. സ്വാധീനപ്പെടുത്തി കൊടുത്തു. ചേർത്തടച്ചു.
+<foreign xml:lang="syr">ܐܲܚܸܕܹܗ ܨܒܘܼܬܵܐ</foreign> കാര്യം അവനെ ഏല്പ്പിച്ചു.
+<foreign xml:lang="syr">ܡܲܐܚܸܕ ܥܲܝܢܹ̈ܐ</foreign> കൺകെട്ടുകാരൻ.</dictScrap>
+          <note type="editorial">Check the Syriac consonants and points in the example for entrusting a matter.</note>
+        </entryFree>
+        <entryFree xml:id="p017-l-003" n="3" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܵܘܚܸܕ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പിടിപ്പിച്ചു. അടച്ചു. മൂടി. പൊതിഞ്ഞുവച്ചു.
+<foreign xml:lang="syr">ܐܵܘܚܸܕ ܣܘܼܛܵܪܵܐ</foreign> അദ്ദേഹത്തെ മെത്രാനായി വാഴിച്ചു.
+<foreign xml:lang="syr">ܢܘܼܪܵܐ</foreign> – തീകത്തിച്ചു. ദീനം ഉണ്ടാക്കി. അരിശപ്പെടുത്തി.
+<foreign xml:lang="syr">ܠܹܗ ܒܲܝܬܵܐ</foreign> – അവന്നു വീടു കൂലിക്കു കൊടുത്തു. <foreign xml:lang="syr">ܐܵܘܓܲܪ</foreign></dictScrap>
+          <note type="editorial">Check the long Syriac noun in the bishop example and verify the pointing on all examples.</note>
+        </entryFree>
+        <entryFree xml:id="p017-l-004" n="4" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܲܚܵܕܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> വാതിലിന്റെറ സാക്ഷ. താഴു്. പൂട്ടു്. <foreign xml:lang="syr">ܣܘܼܟܵܪܵܐ</foreign>. <foreign xml:lang="syr">ܡܲܚܠܵܐ</foreign></dictScrap>
+          <note type="editorial">Check the point on the second consonant and both Syriac equivalents.</note>
+        </entryFree>
+        <cb n="right" facs="#right" />
+        <entryFree xml:id="p017-l-005" n="1" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܚܵܕܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വാതിൽ. പിടുത്തം. <foreign xml:lang="syr">ܐܸܚܲܕ ܐܝܼܕܵܐ</foreign> കൈപിടി. സഹായം. ആദരവു്. അത്താഴപ്പൊത്തു്.</dictScrap>
+          <note type="editorial">Check whether the verb of the example is pointed identically to the head verb and the last Malayalam compound.</note>
+        </entryFree>
+        <entryFree xml:id="p017-l-006" n="2" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܚܕܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പിടിക്കാറുള്ളശക്തി. ശക്തി. അധികാരം. ഭരണം. വാഴ്ച. കൈവശം. സ്വാധീനത. സംസ്ഥാനം. നാടു്. ദേശം. രാജ്യഭാരം. അധികാരത്തിൽപ്പെട്ട സ്ഥലം. അതിർത്തി.</dictScrap>
+          <note type="editorial">Check the exact spelling of പിടിക്കാറുള്ളശക്തി and the final region terms.</note>
+        </entryFree>
+        <entryFree xml:id="p017-l-007" n="3" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܚܕܘܼܬܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܲܚܘܼܕܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പിടിക്കൽ. അടക്കിക്കൊള്ളൽ.</dictScrap>
+          <note type="editorial">Verify the placement of the two waw points in both printed forms.</note>
+        </entryFree>
+        <entryFree xml:id="p017-l-008" n="4" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܘܼܚܸܕܬܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܘܼܚܲܕܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> കടംകഥ. മറുപൊരൾ. പ്രഹേളിക.</dictScrap>
+          <note type="editorial">Verify the two variants against the scan, especially the medial dalath points.</note>
+        </entryFree>
+        <entryFree xml:id="p017-l-009" n="5" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܵܚܕܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പിടിക്കുന്ന, അടയ്ക്കുന്ന, അടക്കുന്ന, ഓർക്കുന്ന, കൈവശപ്പെടുത്തുന്ന, സ്വാധീനമുള്ള, ഭരിക്കുന്ന – വൻ. മൺപാത്രം. ഭരണി. പാത്രം.
+<foreign xml:lang="syr">ܣܲܡ ܐܵܚܘܿܕܵܐ</foreign> വിഷമുള്ള ഔഷധം. കൊടിയമരുന്നു്.
+<gap reason="untranscribed" /> സമുച്ചയപദം. കൂടി യോജിപ്പിക്കുന്ന പദം.</dictScrap>
+          <note type="editorial">Check the headword points and the first compound. Read the Syriac before സമുച്ചയപദം.</note>
+        </entryFree>
+        <entryFree xml:id="p017-l-010" n="6" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܲܚܝܼܕܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">അടയ്ക്കപ്പെട്ടു. അടക്കപ്പെട്ടു. പിടിക്കുന്ന, അടയ്ക്കുന്ന – വൻ.
+<foreign xml:lang="syr">ܐܲܚܝܼܕ ܚܸܘܝܵܐ</foreign> (പാമ്പിനെ പിടിക്കുന്നവൻ) മന്ത്രവാദി.
+<foreign xml:lang="syr">ܟܠ</foreign> – (സർവ്വത്തെയും അടക്കിക്കൊള്ളുന്നവൻ)ദൈവം.
+<foreign xml:lang="syr">ܬܚܘܼܡܵܐ</foreign> – (അതിർത്തിയെ അടക്കിക്കൊള്ളുന്നവൻ.) അന്തമില്ലാത്തവസ്തു – ദൈവം.
+<foreign xml:lang="syr">ܕܕܘܼܟܬܵܐ</foreign> – പ്രതിനിധി. പ്രതിപുരുഷൻ.
+<foreign xml:lang="syr">ܐܲܚܝܼܕܲܬ ܪܲܚܡܵܐ</foreign> മച്ചി. വന്ധ്യാ.</dictScrap>
+          <note type="editorial">Check the Syriac particles, points and printed order in all five examples.</note>
+        </entryFree>
+        <entryFree xml:id="p017-l-011" n="7" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܲܚܝܼܕܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പ്രഭു. അധികാരി. <foreign xml:lang="syr">ܐܵܚܘܿܕܵܐ</foreign></dictScrap>
+          <note type="editorial">Check medial points of both Syriac forms.</note>
+        </entryFree>
+        <entryFree xml:id="p017-l-012" n="8" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܲܚܝܼܕܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പിടുത്തം. കരസ്ഥമാക്കൽ. അടക്കൽ. അടയ്ക്കൽ. സാരാർത്ഥം.</dictScrap>
+          <note type="editorial">The last Malayalam word continues on the next printed page. Check the headword pointing.</note>
+          <ref type="continuation" target="p017-right.xml#left" />
+        </entryFree>
+      </div>
+    </body>
+  </text>
+</TEI>

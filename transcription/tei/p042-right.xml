@@ -1,0 +1,378 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="p042-right">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Syriac Malayalam Dictionary (1940), printed page 65</title>
+        <author>Kalappurackal Anthreyos Malpan</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Working transcription for collation with the facsimile.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Syriac Malayalam Dictionary</title>
+          <author>Kalappurackal Anthreyos Malpan</author>
+          <date when="1940">1940</date>
+          <ref target="../../Syriac_Malayalam_Dictionary_1940.pdf#page=42">PDF page 42, right half</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <classDecl>
+        <taxonomy xml:id="review-state">
+          <category xml:id="draft">
+            <catDesc>First-pass transcription awaiting review.</catDesc>
+          </category>
+          <category xml:id="reviewed">
+            <catDesc>Second reading checked against the scan.</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="scan" n="42" type="right">
+      <graphic url="../../review/scans/p042-right.webp" />
+      <zone xml:id="left" type="column" />
+      <zone xml:id="right" type="column" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="dictionary" n="65">
+        <pb n="65" facs="#scan" />
+        <cb n="left" facs="#left" />
+        <entryFree xml:id="p042-r-001" n="1" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܦܲܠܓܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സമാംശക്കാരൻ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-002" n="2" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܦܵܬܘܿܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സദാ ഒരുമിച്ചു ഭക്ഷിക്കുന്നവൻ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-003" n="3" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܨܲܒ݂ܥܹ̈ܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ക്രിസ്ത്വബ്ദം 325-ൽ രക്തസാക്ഷിയായ ശിമയോൻ കാതോലിക്കാ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-004" n="4" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܨܵܘܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(കഴുത്താരം, ഉൾവസ്ത്രത്തിന്റെ) കഴുത്തു്. നെഞ്ചുപടി.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-005" n="5" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܩܵܛܘܿܠܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കൊല്ലുന്നവൻ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-006" n="6" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܩܝܵܡܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഉടമ്പടി ചെയ്തവൻ. പറഞ്ഞൊപ്പു കഴിച്ചവൻ. സന്യാസി. വല്ലോരു സഭയുടെ അംഗം.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-007" n="7" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܩܲܘܡܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കൊയിത്തുകാർക്കു രണ്ടുമണിക്കു കൊടുക്കുന്ന ഭക്ഷണം.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-008" n="8" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܪܸܥܝܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഒരേ അഭിപ്രായക്കാരൻ. വിശ്വാസി.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-009" n="9" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܫܘܼܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പട്ടണത്തിനു പുറമെയുള്ള കോട്ട. കൊത്തളം.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-010" n="10" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܫܠܝܼܡܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വല്ലോരു സംഗതിയിൽ ഒരുവനോടു യോജിക്കുന്നവൻ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-011" n="11" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܫܡܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഒരേ പേരുകാരൻ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-012" n="12" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܫܲܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഒരേ പ്രായക്കാരൻ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-013" n="13" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܫܲܥܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഒരു വയസ്സു പ്രായമുള്ളവൻ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound. Check the exact match of this gloss to the Syriac suffix.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-014" n="14" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܫܵܥܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഒരു മണിക്കൂർ മാത്രം താമസിക്കുന്നവൻ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-015" n="15" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܫܲܥܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഉടനെ. വേഗം. (<foreign xml:lang="syr">ܒܲܪ ܫܲܥܬܵܗ</foreign> <choice><abbr>ദ്വിലി.</abbr><expan>ദ്വിലിംഗം:</expan></choice> സ.)</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound. Check the suffix and grammatical note in the parentheses.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-016" n="16" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪܵܐ ܕܬܲܪܒܝܼܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മേൽഗതിയുള്ളവൻ. വർദ്ധനവുള്ളവൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-017" n="17" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܬܲܪܒܝܼܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ശിഷ്യൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-018" n="18" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܬܘܼܠܡܵܕ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മതാനുസാരി.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-019" n="19" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܬܚܘܼܡܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">അയൽക്കാരൻ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-020" n="20" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܬܲܦܪܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܲܪ ܕܘܼܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കുതിരയുടെ പിൻവാറു്.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound. Check the first alternative.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-021" n="21" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܬܪܹܝܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml">എന്തെങ്കിലും രണ്ടു വസ്തുക്കളുള്ളവൻ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-022" n="22" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪ ܬܸܫܡܸܫܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ശുശ്രൂഷി. കൂട്ടുവേലക്കാരൻ. മേൽ കാണിച്ചിരിക്കുന്ന സമാസനാമങ്ങളിൽ പലതും ബഹുസംഖ്യാരൂപമായിട്ടും പ്രയോഗിക്കും. <choice><abbr>ദൃ:</abbr><expan>ദൃഷ്ടാന്തം:</expan></choice> <foreign xml:lang="syr">ܒܢܲܝ ܐ̄ܪܵܙܵܐ</foreign> സെക്രെട്ടറിമാർ.</dictScrap>
+          <note type="editorial">A dash in the print stands for the first word of this compound. Check the exact consonants of the final example.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-023" n="23" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പുത്രി. (<choice><abbr>ലോ.</abbr><expan>ലോപം:</expan></choice> <foreign xml:lang="syr">ܒܲܪܬ݂</foreign> <choice><abbr>ബ.</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܒܢܵܬ݂ܵܐ</foreign>) <foreign xml:lang="syr">ܒܲܪ</foreign> ന്റെ പ്രയോഗംപോലെ <foreign xml:lang="syr">ܒܲܪܬ݂</foreign> എന്ന ഈ സമാസനാമമായി ഉപയോഗിക്കാറുണ്ടു്. <choice><abbr>ദൃ:</abbr><expan>ദൃഷ്ടാന്തം:</expan></choice> <foreign xml:lang="syr">ܒܲܪܬ݂ ܐܝܼܣܪܵܝܹܠ</foreign> ഇസ്രായേൽ ജനം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-024" n="24" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪܬ݂ ܛܘܼܦܝܼܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കണ്ണിലെ വ്യാധി.</dictScrap>
+        </entryFree>
+        <cb n="right" facs="#right" />
+        <entryFree xml:id="p042-r-025" n="1" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪܬ݂ ܦܘܼܪܣܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സ്നേഹിത.</dictScrap>
+          <note type="editorial">Check the Syriac suffix.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-026" n="2" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪܬ݂ ܩܵܠܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സ്വരം. പ്രതിധ്വനി. വാക്കു്. ഭാഷ. etc.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-027" n="3" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪܘܿܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ചെറിയ മകൻ. കൊച്ചുമകൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-028" n="4" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܐܲܒܲܪ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܸܬܒܲܪ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܲܒܲܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മകനായി. സുതനായി. ദത്തുപുത്രനായി.</dictScrap>
+          <note type="editorial">Check the points of the three printed forms for becoming a son.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-029" n="5" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪܘܼܬܵܢܘܼܬܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܲܪܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പുത്രത്വം. പിതൃപുത്രബന്ധം. (<choice><abbr>ബ.</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܒܲܪܘܵܬ݂ܵܐ</foreign>).</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-030" n="6" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪܢܵܫܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܲܪ ܐ̄ܢܵܫܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മനുഷ്യപുത്രൻ. മാനുഷൻ. (<choice><abbr>ബ:</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܒܢܲܝ ܐ̄ܢܵܫܵܐ</foreign>. <foreign xml:lang="syr">ܒܲܪܢܵܫܹ̈ܐ</foreign>) <choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> <foreign xml:lang="syr">ܒܲܪܬ݂ ܐ̄ܢܵܫܵܐ</foreign> (<choice><abbr>ബ.</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܒܢܵܬ݂ ܐ̄ܢܵܫܵܐ</foreign>).</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-031" n="7" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪܢܵܫܵܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വി. മാനുഷന്നടുത്ത. മാനുഷിക. പുരുഷപര.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-032" n="8" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܘܼܪܢܵܫܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മനുഷ്യാവതാരം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-033" n="9" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܪܢܵܫܘܿܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കൊച്ചുമനുഷ്യൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-034" n="10" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܒܲܪܢܲܫ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മനുഷ്യനായി പിറന്നു. മനുഷ്യസ്വഭാവമെടുത്തു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-035" n="11" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܡܸܬܒܲܪܢܵܫܵܢܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മാനുഷസ്വഭാവമെടുക്കൽ. മനുഷ്യാവതാരം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-036" n="12" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܢܸܒܪܹܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സൃഷ്ടിച്ചു. നിർമ്മിച്ചു. ഇല്ലായ്മയിൽ നിന്നുണ്ടാക്കി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-037" n="13" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܪܘܿܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സ്രഷ്ടാവു്. നിർമ്മാതാവു്.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-038" n="14" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܪܝܼܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സൃഷ്ടിക്കപ്പെട്ടവൻ. നിർമ്മിക്കപ്പെട്ടവൻ. ഉണ്ടാക്കപ്പെട്ടവൻ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-039" n="15" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܪܝܼܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സൃഷ്ടി. (<choice><abbr>ബ.</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܒܸܪܝܵܬ݂ܵܐ</foreign>).</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-040" n="16" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܪܝܼܬ݂ܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സൃഷ്ടിക്കൽ. ഗ. <choice><abbr>നാ.</abbr><expan>നാമം:</expan></choice> സൃഷ്ടികൾ. ലോകം. മനുഷ്യർ.</dictScrap>
+          <note type="editorial">Check the final Syriac letters in the stretched form.</note>
+        </entryFree>
+        <entryFree xml:id="p042-r-041" n="17" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܪܘܿܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സൃഷ്ടിക്കുന്നവൻ. സ്രഷ്ടാവു്. നിർമ്മാതാവു്.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-042" n="18" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܪܘܿܝܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സൃഷ്ടികർത്തൃത്വം. നിർമ്മാണശക്തി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-043" n="19" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܪܘܿܝܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വി. സ്രഷ്ടാവിന്നടുത്ത.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-044" n="20" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܪܵܘܼܬܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܪܵܝܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">നിർമ്മാണം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-045" n="21" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܪܵܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വി. സ്രഷ്ടാവിനെ സംബന്ധിച്ചു. സ്രഷ്ടാവിന്നടുത്ത.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-046" n="22" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܡܸܬܒܲܪܝܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വി. സൃഷ്ടിക്കപ്പെടാവുന്ന.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p042-r-047" n="23" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܪܘܿܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> പയിൻ, ഒരുതരം മരം. ‘ആബീസ്’, എന്ന മരം. ദേവതാരം. അറക്കപ്പൊടി. മരം അറുത്ത പൊടി.</dictScrap>
+          <note type="editorial">The Malayalam in the continuation gives the tree name ആബീസ്. Check the Syriac vowel points.</note>
+          <ref type="continuation" target="p043-left.xml#left" />
+        </entryFree>
+      </div>
+    </body>
+  </text>
+</TEI>

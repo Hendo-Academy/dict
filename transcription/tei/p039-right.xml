@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="p039-right">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Syriac Malayalam Dictionary (1940), printed page 59</title>
+        <author>Kalappurackal Anthreyos Malpan</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Working transcription for collation with the facsimile.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Syriac Malayalam Dictionary</title>
+          <author>Kalappurackal Anthreyos Malpan</author>
+          <date when="1940">1940</date>
+          <ref target="../../Syriac_Malayalam_Dictionary_1940.pdf#page=39">PDF page 39, right half</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <classDecl>
+        <taxonomy xml:id="review-state">
+          <category xml:id="draft">
+            <catDesc>First-pass transcription awaiting review.</catDesc>
+          </category>
+          <category xml:id="reviewed">
+            <catDesc>Second reading checked against the scan.</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="scan" n="39" type="right">
+      <graphic url="../../review/scans/p039-right.webp" />
+      <zone xml:id="left" type="column" />
+      <zone xml:id="right" type="column" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="dictionary" n="59">
+        <pb n="59" facs="#scan" />
+        <cb n="left" facs="#left" />
+        <entryFree xml:id="p039-r-001" n="1" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܣܛܲܪܩܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കമ്പിളി, കുതിരപ്പുതപ്പു്, വരൻ വധുവിന്നയയ്ക്കുന്ന സമ്മാനം.</dictScrap>
+          <note type="editorial">Check the consonants of the Syriac headword and the pointing of the vowel before Resh.</note>
+        </entryFree>
+        <entryFree xml:id="p039-r-002" n="2" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܣܝܼܠܝܼܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> രാജ്യം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-003" n="3" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܣܝܼܠܝܼܩܘܿܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml">രാജകീയൗഷധം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-004" n="4" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܣܝܼܣ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܲܣܝܼܣ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ:</abbr><expan>ഗ്രീക്ക് ഭാഷ:</expan></choice> <choice><abbr>സ്ത്രീ:</abbr><expan>സ്ത്രീലിംഗം:</expan></choice> അടി, അടിവാരം, അടിസ്ഥാനം, വിളക്കുപീഠം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-005" n="5" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܣܝܼܠܝܼܩܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܲܣܠܝܼܩܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> <choice><abbr>സ്ത്രീ:</abbr><expan>സ്ത്രീലിംഗം:</expan></choice> രാജാരമന, നീതിസ്ഥലം, വലിയ പള്ളി, ദേവാലയം, ഈരൽ ഞരമ്പു്. <foreign xml:lang="syr">ܥܘܼܢܝܵܬ݂ܵܐ ܕܒܲܣܝܼܠܝܼܩܵܐ</foreign> കാനോനാനമസ്കാരത്തിന്റെ ഒരുഭാഗം.</dictScrap>
+          <note type="editorial">Check the Syriac phrase and the points of the alternatives.</note>
+        </entryFree>
+        <entryFree xml:id="p039-r-006" n="6" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܣܝܼܠܝܼܩܘܿܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> ഈരൽ ഞരമ്പു്. സാധാരണ – പ്രധാന – ഞരമ്പു്.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-007" n="7" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܢܸܒܣܘܿܪ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܣܲܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(<choice><abbr>വിഭ.</abbr><expan>വിഭക്തി.</expan></choice> <foreign xml:lang="syr">ܥܲܠ</foreign>. <foreign xml:lang="syr">ܒ</foreign>) നിന്ദിച്ചു, കുറ്റാരോപണം ചെയ്തു, ശാസിച്ചു, ആക്ഷേപിച്ചു, തള്ളിക്കളഞ്ഞു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-008" n="8" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܒܣܸܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>കം.</abbr><expan>കർമ്മണി.</expan></choice> നിന്ദിക്കപ്പെട്ടു, ധിക്കരിക്കപ്പെട്ടു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-009" n="9" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܣܸܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml">നിന്ദിച്ചു, ധിക്കരിച്ചു, തുനിഞ്ഞു, അടക്കി, അമർത്തി, മാംസംധരിച്ചു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-010" n="10" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܒܲܣܲܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>കം.</abbr><expan>കർമ്മണി.</expan></choice> നിന്ദിക്കപ്പെട്ടു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-011" n="11" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܘܼܣܵܪܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܸܣܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">നിന്ദ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-012" n="12" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܘܼܣܪܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice> വാദഖണ്ഡനം. ആക്ഷേപം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-013" n="13" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܵܣܘܿܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">നിന്ദിക്കുന്നവൻ. ധിക്കാരി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-014" n="14" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܣܝܼܪܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഹാസ്യം. നിന്ദനം. നീരസം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-015" n="15" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܡܒܲܣܪܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">നിന്ദിക്കുന്നവൻ. ധിക്കാരി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-016" n="16" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܡܸܬܒܲܣܪܵܢܘܼܬܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܡܒܲܣܪܵܢܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">നിന്ദ. ആക്ഷേപം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-017" n="17" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܣܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> (<choice><abbr>ബ:</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܒܸܣܪܵܬ݂ܵܐ</foreign>. <foreign xml:lang="syr">ܒܸܣܪܹ̈ܐ</foreign>) (ബലി ചെയ്യപ്പെട്ട <foreign xml:lang="syr">ܒܸܣܪܵܢܵܐ</foreign>) മാംസം. ഇറച്ചി. ദശ. ശരീരം. (<choice><abbr>രൂ</abbr><expan>രൂപകാർത്ഥം</expan></choice>) മനുഷ്യൻ. മനുഷ്യന്റെ വഷളായ സ്ഥിതി. ആശ. പഴുക്കാത്ത കായ്കൾ. (<foreign xml:lang="syr">ܒܸܣܪܵܐ ܘܲܕܡܵܐ</foreign> സംബന്ധികൾ) കഴമ്പു്. കാമ്പു്. <foreign xml:lang="syr">ܒܲܪ ܒܸܣܪܵܐ</foreign> സ്വന്തക്കാരൻ. മാനുഷൻ.</dictScrap>
+          <note type="editorial">Check the exact forms in parentheses and the phrase for relatives.</note>
+          <ref type="continuation" target="#right" />
+        </entryFree>
+        <cb n="right" facs="#right" />
+        <entryFree xml:id="p039-r-018" n="1" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܕܒܲܣܲܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ജഡസംബന്ധമായ സംഗതികളിൽ. <foreign xml:lang="syr">ܡܵܘܬܵܐ ܕܒܸܣܪܵܐ</foreign> (മാംസമൃത്യു.) സ്വാഭാവിക മരണം.</dictScrap>
+          <note type="editorial">Check the headword grouping.</note>
+        </entryFree>
+        <entryFree xml:id="p039-r-019" n="2" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܣܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഭഗം. യോനി. ശിശ്നം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-020" n="3" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܣܪܵܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(<foreign xml:lang="syr">ܒܸܣܪܵܐ</foreign> യുടെ <choice><abbr>ബ:</abbr><expan>ബഹുവചനം:</expan></choice>) ചത്ത ജന്തുക്കളുടെ മാംസം. <choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice> കളുടെ തുകലുകൾ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-021" n="4" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܣܸܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മാംസം എടുത്തു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-022" n="5" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܐܸܬܒܲܣܲܪ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ശ. കം.</abbr><expan>ശബ്ദകർമ്മണി.</expan></choice> മനുഷ്യാവതാരം ചെയ്തു.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-023" n="6" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܣܪܵܢܵܝܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܸܣܪܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മാംസത്തിന്നടുത്ത. ശാരീരിക. ലൗകിക. തടിച്ച.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-024" n="7" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܣܪܵܢܵܐܝܼܬ݂</orth>
+          </form>
+          <dictScrap xml:lang="ml">മാംസത്തിന്നടുത്ത വിധത്തിൽ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-025" n="8" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܣܪܵܢܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മനുഷ്യാവതാരം. മാംസോല്പാദനം. മഹോദരദീനം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-026" n="9" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܡܸܬܒܲܣܪܵܢܘܼܬܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܡܒܲܣܪܵܢܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice></dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-027" n="10" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܣܪܵܢܵܝܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മാംസാവസ്ഥ. മാനുഷികത്വം.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-028" n="11" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܣܬܘܿܩܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ബോത്തൽ.</dictScrap>
+          <note type="editorial">Check the middle consonants.</note>
+        </entryFree>
+        <entryFree xml:id="p039-r-029" n="12" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܲܣܪܵܛܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഒറ്റച്ചെന്നിക്കുത്തു്. കൊടിഞ്ഞി.</dictScrap>
+          <note type="editorial">Check the consonants and vowel marks.</note>
+        </entryFree>
+        <entryFree xml:id="p039-r-030" n="13" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܘܼܣܪܬܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܸܣܪܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> (<choice><abbr>ബ:</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܒܸܣܪܹ̈ܐ</foreign>) പിഞ്ചു മുന്തിരിങ്ങാ. പഴുക്കാത്ത മുന്തിരിങ്ങാ. പഴുക്കാത്ത ഏതെങ്കിലും കനി.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p039-r-031" n="14" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܸܣܬܲܪ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܸܣܬܵܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പേ. (<choice><abbr>ബ:</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܒܸܣܬܵܪܵܬ݂ܵܐ</foreign>) പുറകു്. പിൻവശം. <foreign xml:lang="syr">ܢܦܲܠ ܠܒܸܣܬܪܹܗ</foreign> മലർന്നു വീണു. പുറകോട്ടു വീണു. <foreign xml:lang="syr">ܗܦܲܟ݂ ܠܒܸܣܬܪܹܗ</foreign> പിന്തിരിഞ്ഞു. തിരിച്ചോടി. ലജ്ജിച്ചു.</dictScrap>
+        </entryFree>
+      </div>
+    </body>
+  </text>
+</TEI>

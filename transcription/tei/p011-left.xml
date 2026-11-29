@@ -47,8 +47,8 @@
           <form type="lemma">
             <orth xml:lang="syr">ܐܸܬܼܐܲܒ݂</orth>
           </form>
-          <dictScrap xml:lang="ml">(<gap reason="untranscribed" />) ശ. ക. പിതാവായി.</dictScrap>
-          <note type="editorial">Check the pointing and the parenthesized Syriac form.</note>
+          <dictScrap xml:lang="ml">(<foreign xml:lang="syr">ܝܸܬ݂ܐܲܒ݂</foreign>) <choice><abbr>ശ. ക.</abbr><expan>ശബ്ദകർമ്മണി.</expan></choice> പിതാവായി.</dictScrap>
+          <note type="editorial">Check the initial letter and the small points in the parenthesized form.</note>
         </entryFree>
         <entryFree xml:id="p011-l-002" n="2" facs="#left" ana="#draft">
           <form type="lemma">
@@ -62,13 +62,13 @@
         </entryFree>
         <entryFree xml:id="p011-l-003" n="3" facs="#left" ana="#draft">
           <form type="lemma">
-            <orth xml:lang="syr">ܐܲܒ݂ܵܢܵܝܵܐ</orth>
-          </form>
-          <form type="variant">
             <orth xml:lang="syr">ܐܲܒ݂ܵܗܵܝܵܐ</orth>
           </form>
-          <dictScrap xml:lang="ml">നാ: വി: പിതാവിന്നടുത്ത, പൈതൃക.</dictScrap>
-          <note type="editorial">Check the medial consonants and order of the printed forms.</note>
+          <form type="variant">
+            <orth xml:lang="syr">ܐܲܒ݂ܵܢܵܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>നാ: വി:</abbr><expan>നാമവിശേഷണം:</expan></choice> പിതാവിന്നടുത്ത, പൈതൃക.</dictScrap>
+          <note type="editorial">The form with he is printed first. Recheck the medial consonant in the second form.</note>
         </entryFree>
         <entryFree xml:id="p011-l-004" n="4" facs="#left" ana="#draft">
           <form type="lemma">
@@ -80,25 +80,25 @@
           <form type="lemma">
             <orth xml:lang="syr">ܐܲܒܵܝܵܐ</orth>
           </form>
-          <dictScrap xml:lang="ml">ന. ഉപരാജൻ, പ്രഭു.</dictScrap>
+          <dictScrap xml:lang="ml"><choice><abbr>ന.</abbr><expan>നാമം.</expan></choice> ഉപരാജൻ, പ്രഭു.</dictScrap>
         </entryFree>
         <entryFree xml:id="p011-l-006" n="6" facs="#left" ana="#draft">
           <form type="lemma">
-            <orth xml:lang="syr">ܐܲܒ݂ܢܵܐܝܼܬ݂</orth>
+            <orth xml:lang="syr">ܐܲܒ݂ܵܗܵܐܝܼܬ݂</orth>
           </form>
-          <dictScrap xml:lang="ml">ക്രി. വി. അപ്പന്നടുത്ത പ്രകാരത്തിൽ, പൈതൃകമുറയ്ക്കു്, പിതൃധർമ്മത്തിനൊത്ത വിധത്തിൽ.</dictScrap>
-          <note type="editorial">Check the medial nun versus he, dot placement, and the spelling of പൈതൃകമുറയ്ക്കു്.</note>
+          <dictScrap xml:lang="ml"><choice><abbr>ക്രി. വി.</abbr><expan>ക്രിയാവിശേഷണം:</expan></choice> അപ്പന്നടുത്ത പ്രകാരത്തിൽ, പൈതൃകമുറയ്ക്കു്, പിതൃധർമ്മത്തിനൊത്ത വിധത്തിൽ.</dictScrap>
+          <note type="editorial">Check the points on beth and he and the spelling of പൈതൃകമുറയ്ക്കു്.</note>
         </entryFree>
         <entryFree xml:id="p011-l-007" n="7" facs="#left" ana="#draft">
           <form type="lemma">
-            <orth xml:lang="syr">ܐܸܒ݂ܵܐ</orth>
-          </form>
-          <form type="variant">
             <orth xml:lang="syr">ܐܸܒܒܵܐ</orth>
           </form>
-          <dictScrap xml:lang="ml">പു. (ബ. <gap reason="untranscribed" />) കായ്, കനി, ഫലം, കിഴങ്ങു്.
+          <form type="variant">
+            <orth xml:lang="syr">ܐܸܒ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> (<choice><abbr>ബ.</abbr><expan>ബഹുവചനം:</expan></choice> <foreign xml:lang="syr">ܐܸܒ݁ܒܹ̈ܐ</foreign> – <foreign xml:lang="syr">ܐܸܒܹ̈ܐ</foreign>) കായ്, കനി, ഫലം, കിഴങ്ങു്.
 <foreign xml:lang="syr">ܐܝܼܠܵܢܹ̈ܐ ܕܐܸܒܵܐ</foreign> ഫലവൃക്ഷങ്ങൾ.</dictScrap>
-          <note type="editorial">Check both headword forms and the points in the Syriac example. The plural forms await transcription.</note>
+          <note type="editorial">The two-beth form is printed first. Check the points of the headwords, plurals and example.</note>
         </entryFree>
         <entryFree xml:id="p011-l-008" n="8" facs="#left" ana="#draft">
           <form type="lemma">
@@ -124,14 +124,14 @@
           <form type="lemma">
             <orth xml:lang="syr">ܐܲܒܵܒ݂ܵܐ</orth>
           </form>
-          <dictScrap xml:lang="ml">പു. പ്രവേശനം.</dictScrap>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> പ്രവേശനം.</dictScrap>
           <note type="editorial">Check the two beth dots.</note>
         </entryFree>
         <entryFree xml:id="p011-l-011" n="11" facs="#left" ana="#draft">
           <form type="lemma">
             <orth xml:lang="syr">ܐܲܒ݂ܓܵܐ</orth>
           </form>
-          <dictScrap xml:lang="ml">പു. അന്വേഷണം, പരിശോധന. <gap reason="untranscribed" /></dictScrap>
+          <dictScrap xml:lang="ml"><choice><abbr>പു.</abbr><expan>പുല്ലിംഗം.</expan></choice> അന്വേഷണം, പരിശോധന. <gap reason="untranscribed" /></dictScrap>
           <note type="editorial">Read the inline Syriac form.</note>
         </entryFree>
         <entryFree xml:id="p011-l-012" n="12" facs="#left" ana="#draft">
@@ -152,8 +152,8 @@
           <form type="lemma">
             <orth xml:lang="syr">ܐܲܒ݂ܓܲܪܵܐ</orth>
           </form>
-          <dictScrap xml:lang="ml">(അമ്മേ) നാ. വി. മുടന്തുള്ള, മുടന്തൻ, ഞൊണ്ടുകാലൻ. <gap reason="untranscribed" /></dictScrap>
-          <note type="editorial">Check the headword vowels, parenthetical word and following Syriac example.</note>
+          <dictScrap xml:lang="ml">(അമ്മേ) <choice><abbr>നാ. വി.</abbr><expan>നാമവിശേഷണം:</expan></choice> മുടന്തുള്ള, മുടന്തൻ, ഞൊണ്ടുകാലൻ. <foreign xml:lang="syr">ܡܓ݂ܝܼܪܵܐ</foreign></dictScrap>
+          <note type="editorial">Check the headword vowels, parenthetical word and the points in the Syriac example.</note>
         </entryFree>
         <entryFree xml:id="p011-l-015" n="15" facs="#left" ana="#draft">
           <form type="lemma">
@@ -166,26 +166,26 @@
           <form type="lemma">
             <orth xml:lang="syr">ܐܲܒ݂ܓܲܪܘܼܬܵܐ</orth>
           </form>
-          <dictScrap xml:lang="ml">മുടന്തു്. <gap reason="untranscribed" /></dictScrap>
-          <note type="editorial">Check the points in the headword and transcribe the final Syriac example or cross-reference.</note>
+          <dictScrap xml:lang="ml">മുടന്തു്. <foreign xml:lang="syr">ܡܓ݂ܝܼܪܘܼܬ݂ܵܐ</foreign></dictScrap>
+          <note type="editorial">Check the points on the headword and syllable marks in the added Syriac gloss.</note>
         </entryFree>
         <entryFree xml:id="p011-l-017" n="17" facs="#left" ana="#draft">
           <form type="lemma">
             <orth xml:lang="syr">ܐܸܒ݂ܕ݂</orth>
           </form>
-          <dictScrap xml:lang="ml">(<gap reason="untranscribed" />) നശിച്ചു, നഷ്ടം ഭവിച്ചു, കാണാതെപോയി.
-<gap reason="untranscribed" /> നിങ്ങൾ അശേഷം നശിക്കും.
+          <dictScrap xml:lang="ml">(<foreign xml:lang="syr">ܝܲܐܒܲܕ݂</foreign>) നശിച്ചു, നഷ്ടം ഭവിച്ചു, കാണാതെപോയി.
+<foreign xml:lang="syr">ܡܸܐܒܲܕ݂ ܐܲܒ݂ܝܼܕܝܼܬܘܿܢ</foreign> നിങ്ങൾ അശേഷം നശിക്കും.
 <foreign xml:lang="syr">ܐܲܒܝܼܕ݂ ܠܸܒܵܐ</foreign> ചഞ്ചല മാനസൻ, അശ്രദ്ധൻ.
 <foreign xml:lang="syr">ܐܸܒ݂ܲܕ݂ ܡܸܢ</foreign> പുറത്തായി, കുറവുള്ളതായി.</dictScrap>
-          <note type="editorial">Inspect the beth and dalath marks and the Syriac examples. The parenthetical form and first example await transcription.</note>
+          <note type="editorial">Check the initial letter of the parenthesized form and the small points throughout the Syriac examples.</note>
         </entryFree>
         <cb n="right" facs="#right" />
         <entryFree xml:id="p011-l-018" n="1" facs="#right" ana="#draft">
           <form type="lemma">
             <orth xml:lang="syr">ܐܵܘܒܸܕ݂</orth>
           </form>
-          <dictScrap xml:lang="ml">സ. ക്രി. നശിപ്പിച്ചു, നഷ്ടപ്പെടുത്തി, ഹനിച്ചു, സംഹരിച്ചു, ദുർവ്യയംചെയ്തു, ഒടിച്ചുകളഞ്ഞു, ഉപേക്ഷിച്ചു, കളഞ്ഞു. <foreign xml:lang="syr">ܡܸܢ</foreign> സഹിതം, പുറത്തള്ളി. <gap reason="untranscribed" /></dictScrap>
-          <note type="editorial">Read the remaining Syriac near the end of the entry.</note>
+          <dictScrap xml:lang="ml"><choice><abbr>സ. ക്രി.</abbr><expan>സകർമ്മകക്രിയ.</expan></choice> നശിപ്പിച്ചു, നഷ്ടപ്പെടുത്തി, ഹനിച്ചു, സംഹരിച്ചു, ദുർവ്യയംചെയ്തു, ഒടിച്ചുകളഞ്ഞു, ഉപേക്ഷിച്ചു, കളഞ്ഞു. <foreign xml:lang="syr">ܡܸܢ</foreign> സഹിതം, പുറത്തള്ളി. <foreign xml:lang="syr">ܓܲܡܲܪ</foreign>. <foreign xml:lang="syr">ܛܲܠܸܩ</foreign>. <foreign xml:lang="syr">ܐܲܣܝܼܦ</foreign>.</dictScrap>
+          <note type="editorial">Recheck the pointing of the three Syriac synonyms.</note>
         </entryFree>
         <entryFree xml:id="p011-l-019" n="2" facs="#right" ana="#draft">
           <form type="lemma">
@@ -212,16 +212,15 @@
         </entryFree>
         <entryFree xml:id="p011-l-022" n="5" facs="#right" ana="#draft">
           <form type="lemma">
-            <orth xml:lang="syr">ܐܸܒܲܕ݂ܬܵܐ</orth>
-          </form>
+            <orth xml:lang="syr">ܐܵܒܲܕ݂ܬܵܐ</orth></form>
           <form type="variant">
             <orth xml:lang="syr">ܐܸܒ݂ܕܵܬܵܐ</orth>
           </form>
           <form type="variant">
-            <orth xml:lang="syr">ܐܵܒܲܕ݂ܬܵܐ</orth>
+            <orth xml:lang="syr">ܐܸܒܲܕ݂ܬܵܐ</orth>
           </form>
-          <dictScrap xml:lang="ml">സ്ത്രീ. കാണാതെപോയ വസ്തു, നാശം, ചേതം.</dictScrap>
-          <note type="editorial">Check the pointing of all three headword forms; the vowels and spirant marks are small.</note>
+          <dictScrap xml:lang="ml"><choice><abbr>സ്ത്രീ.</abbr><expan>സ്ത്രീലിംഗം.</expan></choice> കാണാതെപോയ വസ്തു, നാശം, ചേതം.</dictScrap>
+          <note type="editorial">The form with initial zqapa is printed first. Check the small points in all three forms.</note>
         </entryFree>
         <entryFree xml:id="p011-l-023" n="6" facs="#right" ana="#draft">
           <form type="lemma">
@@ -258,7 +257,7 @@
           <form type="lemma">
             <orth xml:lang="syr">ܐܸܒ݂ܕܘܿܡܵܕ݂ܵܐ</orth>
           </form>
-          <dictScrap xml:lang="ml">ഗ്രീ. <foreign xml:lang="syr">ܫܲܒ݁ܬ݂ܵܐ</foreign> ആഴ്ചവട്ടം.</dictScrap>
+          <dictScrap xml:lang="ml"><choice><abbr>ഗ്രീ.</abbr><expan>ഗ്രീക്ക് ഭാഷ.</expan></choice> <foreign xml:lang="syr">ܫܲܒ݁ܬ݂ܵܐ</foreign> ആഴ്ചവട്ടം.</dictScrap>
           <note type="editorial">Check the dalath dots, waw vowel, and spirant marks in the inline Syriac form.</note>
         </entryFree>
         <entryFree xml:id="p011-l-028" n="11" facs="#right" ana="#draft">
@@ -272,8 +271,8 @@
           <form type="lemma">
             <orth xml:lang="syr">ܐܲܒܲܕܘܿܩܵܐ</orth>
           </form>
-          <dictScrap xml:lang="ml">കടുപ്പന്നി.</dictScrap>
-          <note type="editorial">Check the last three Syriac letters and the Malayalam spelling.</note>
+          <dictScrap xml:lang="ml">കടപ്പന്നി.</dictScrap>
+          <note type="editorial">Check the last three Syriac letters.</note>
         </entryFree>
         <entryFree xml:id="p011-l-030" n="13" facs="#right" ana="#draft">
           <form type="lemma">

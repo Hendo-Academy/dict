@@ -6,9 +6,13 @@ Unicode transcription of the East Syriac–Malayalam dictionary by Kalappurackal
 
 The PDF has 347 image pages, with many containing two printed pages. PDF page 10 pairs the abbreviations key on the left with the first dictionary page on the right. PDF page 339 contains the end of the dictionary and the beginning of the tables. PDF pages 340–347 contain tables.
 
-The first five printed dictionary pages contain 166 transcribed entries, including three that have had a second reading. The batch starts on the right half of PDF page 10 and covers both halves of PDF pages 11 and 12. The preliminaries, abbreviations key, remaining dictionary pages, and tables are pending.
+Printed dictionary pages 1–69 contain 2,459 transcribed entries, including three marked reviewed. The transcription starts on the right half of PDF page 10 and continues through PDF page 44. Pages 26–69 have had a second reading. The 955 entries on pages 46–69 are in draft, with four marked gaps. Beth starts on printed page 40, and Gamal begins partway through page 69. The supplied scan jumps from printed page 69 to printed page 92 at PDF page 45.
 
-Run `python3 tools/dictionary.py build-review` and open [the review interface](./review/index.html) to compare the scan and transcription. Select a printed page, zoom the scan, or filter to a column or entries needing attention. Open **Your review** on an entry to add a correction or mark it checked. Notes are stored in that browser when local storage is available. **Download review notes** saves them as a JSON file keyed by entry ID that a reviewer can send to the editor.
+## Local review
+
+The working website lives in `review/`. Run `python3 tools/dictionary.py build-review` from the project folder after editing the TEI, then open [the local review interface](./review/index.html). The build reads local files, so you can review successive batches before uploading to the hosted site.
+
+Select a Syriac letter or printed page, zoom the scan, or filter to a column or entries needing attention. Open **Your review** on an entry to add a correction or mark it checked. Notes are stored in that browser when local storage is available. **Download review notes** saves them as a JSON file keyed by entry ID that a reviewer can send to the editor.
 
 Build with `--github-repo OWNER/REPOSITORY` to enable **Draft a GitHub issue** on each entry. Reviewers with access to the repository can check the prefilled issue and submit it. Each issue includes the entry ID and scan location.
 
@@ -16,13 +20,15 @@ Build with `--github-repo OWNER/REPOSITORY` to enable **Draft a GitHub issue** o
 
 The built `review/` directory is a static site. On a cPanel host, enable HTTPS and Directory Privacy on the entire destination directory, including its scans and generated data. Create a separate directory login for each reviewer. Upload the built viewer there once access protection is enabled. Check in a signed-out browser that both the home page and a direct scan URL ask for authentication. [cPanel Directory Privacy](https://docs.cpanel.net/cpanel/files/directory-privacy/)
 
-The master transcription and build tool can live in a private GitHub repository. The full source PDF and local OCR installation are excluded from Git. The viewer uses the five corresponding scan crops.
+This public repository contains the TEI transcription, the build tool, and one scan crop per printed page. The hosted review site uses separate reviewer logins. The full source PDF, the separate Thelly reference PDF, and the local OCR installation are excluded from Git.
 
 ## Recording an entry
 
 - The master files are UTF-8 TEI XML in [transcription/tei](./transcription/tei), one file per printed page. File names identify the one-based PDF page and the physical side of the spread. The earlier JSON pilot is a snapshot.
 - Keep entries in reading order with stable `xml:id` values such as `p010-001`. Use the entry's `facs` pointer for its starting column and a `ref` of type `continuation` for a later column or page.
-- Store printed headword variants in individual `form` elements. Keep the printed gloss, abbreviations, inline examples, and punctuation in `dictScrap`, with inline Syriac in `foreign xml:lang="syr"`. Preserve visible marks in Unicode logical order and encode in NFC. Join words split by line wrapping. [Unicode Syriac chart](https://www.unicode.org/charts/PDF/U0700.pdf)
+- At the start of a printed letter section, add a milestone such as `<milestone unit="letter" n="ܒ" />` immediately before its first entry. The section carries across pages until the next milestone. This keeps derived forms in the section where the dictionary prints them.
+- Store printed headword variants in individual `form` elements. Keep the printed gloss, inline examples, and punctuation in `dictScrap`, with inline Syriac in `foreign xml:lang="syr"`. Preserve visible marks in Unicode logical order and encode in NFC. Join words split by line wrapping. [Unicode Syriac chart](https://www.unicode.org/charts/PDF/U0700.pdf)
+- Encode abbreviations using `<choice><abbr>…</abbr><expan>…</expan></choice>`. Use the abbreviations key on the left half of PDF page 10 and check the entry's context when a short form has more than one meaning. The viewer reads `expanded_text`, and the JSON export includes the printed reading in `text`.
 - Use `gap` for an unread headword or untranscribed passage, and an editorial `note` for the question or location. The viewer displays a gap as `⟦…⟧`. Use `ana="#reviewed"` after a second reading resolves gaps and checks the text and pointing against the scan.
 
 ## Using the data on a website

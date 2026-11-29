@@ -1,0 +1,538 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="p034-left">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Syriac Malayalam Dictionary (1940), printed page 48</title>
+        <author>Kalappurackal Anthreyos Malpan</author>
+      </titleStmt>
+      <publicationStmt>
+        <p>Working transcription for collation with the facsimile.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Syriac Malayalam Dictionary</title>
+          <author>Kalappurackal Anthreyos Malpan</author>
+          <date when="1940">1940</date>
+          <ref target="../../Syriac_Malayalam_Dictionary_1940.pdf#page=34">PDF page 34, left half</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <classDecl>
+        <taxonomy xml:id="review-state">
+          <category xml:id="draft">
+            <catDesc>First-pass transcription awaiting review.</catDesc>
+          </category>
+          <category xml:id="reviewed">
+            <catDesc>Second reading checked against the scan.</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="scan" n="34" type="left">
+      <graphic url="../../review/scans/p034-left.webp" />
+      <zone xml:id="left" type="column" />
+      <zone xml:id="right" type="column" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="dictionary" n="48">
+        <pb n="48" facs="#scan" />
+        <cb n="left" facs="#left" />
+        <entryFree xml:id="p034-l-001" n="1" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܒܸܥܝܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܓܲܒܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">നെറ്റി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the points of the alternatives.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-002" n="2" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܓܵܘܓܵܝ</orth>
+          </form>
+          <dictScrap xml:lang="ml">എട്ടുകാലിയുടെ വല.</dictScrap>
+          <note type="editorial">Check the printed Syriac compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-003" n="3" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܓܘܼܡܢܵܣܝܘܿܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കളരി. വിദ്യാലയം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-004" n="4" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܓܝܼܠܵܒܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കാവു്, വിഗ്രഹാലയം, ഗണികാലയം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the headword consonants and the points.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-005" n="5" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܓܸܠܝܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പ്രശ്നാലയം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-006" n="6" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܓܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഉദ്യാനഗൃഹം, വള്ളിക്കുടിൽ.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-007" n="7" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܘܼܡܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">യുദ്ധത്തിൽ നടക്കുന്ന സംഗതികളെ നോക്കി അറിയുന്നതിനുള്ള ഉയർന്ന കൊത്തളം, നക്ഷത്രബംഗ്ലാവു്.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-008" n="8" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܣܘܼܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice></dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the initial consonant.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-009" n="9" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܘܼܪܵܫܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܸܒܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കളരി, സ്ക്കൂൾ. വിദ്യാലയം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-010" n="10" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܝܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മഷിക്കൂടു്. മഷിക്കുപ്പി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-011" n="11" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܝܼܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കോടതി. ന്യായസ്ഥലം. ന്യായാധിപസ്ഥലം. ന്യായമണ്ഡപം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-012" n="12" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܲܝܵܢܹ̈ܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml"><choice><abbr>ടി.</abbr><expan>മേൽപ്പറഞ്ഞ അർത്ഥങ്ങൾ.</expan></choice></dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-013" n="13" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܝܲܩܘܿܢ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ചമയപ്പുര. സങ്കീർത്തി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the Malayalam after ചമയപ്പുര.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-014" n="14" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܝܵܫܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മേച്ചിൽ സ്ഥലം. കന്നുകാലികൾ മേഞ്ഞു നടക്കുന്നസ്ഥലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac reading.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-015" n="15" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܸܢܚܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കിഴക്കു്. ദേനഹാ തിരുന്നാൾ.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-016" n="16" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܕܸܩܠܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">തെങ്ങിൻതോട്ടം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-017" n="17" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܗܵܠܟܵܐ ܗܘܼܠܟܵܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വരാന്ത. നടപ്പുര.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the two Syriac forms and their relationship.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-018" n="18" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܛܘܼܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വന്നുകൂടുവാനുള്ള സ്ഥലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the initial consonant.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-019" n="19" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܙܲܒܠܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മറപ്പുര. കക്കൂസ്സു്.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-020" n="20" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܙܲܝܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സൈത്തിൻ തോട്ടം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-021" n="21" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܙܲܪܥܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വിതയ്ക്കുന്ന സ്ഥലം, നിലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-022" n="22" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܚܒ݂ܘܼܫܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കാരാഗൃഹം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-023" n="23" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܚܘܼܣܵܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കൃപാസനം, സന്നിധിസ്ഥലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-024" n="24" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܣܘܼܦܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സ്നാനം, സ്നാനപ്പുര.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac consonants.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-025" n="25" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܣܘܼܟܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഗോവണി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac consonants.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-026" n="26" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܣܘܼܓܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കാഴ്ചസ്ഥലം. നാടകശാല.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac consonants.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-027" n="27" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܝܲܠܕܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പിറന്നാൾ, പിറന്ന ദിവസം, പിറവി, ജാതകം, ഉദയം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-028" n="28" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܟܠܲܠ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(സകലലക്ഷണമുള്ള ഭവനം) ശവക്കുഴി.</dictScrap>
+          <note type="editorial">Verify the full Syriac compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-029" n="29" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܟܢܘܼܫܝܵܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">തൊഴുത്തു്, കതിരാലയം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the headword and the historical spelling of the second gloss.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-030" n="30" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܟܪܝܼܗܹ̈ܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ആതുരശാല, ആസ്പത്രി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-031" n="31" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܟܬܵܒܹ̈ܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പുസ്തകക്കൂടു്, പുസ്തക അൽമാരി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-032" n="32" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܪܟܘܿܚܹ̈ܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പരിമളച്ചെപ്പു്, അങ്ങാടിമരുന്നിൻ പെട്ടി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-033" n="33" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܪܙܚܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വീഞ്ഞുമുതലായ മദ്യങ്ങൾ വിൽക്കുന്നസ്ഥലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-034" n="34" facs="#left" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܘܼܫܝܵܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വിശാലമായ വീടു്.</dictScrap>
+          <note type="editorial">Check the Syriac word following ܒܹܝܬ݂.</note>
+          <ref type="continuation" target="#right" />
+        </entryFree>
+        <cb n="right" facs="#right" />
+        <entryFree xml:id="p034-l-035" n="1" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܥܡܘܿܕܝܼܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മാമ്മോദീസാപ്പുര.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-036" n="2" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܩܕܫܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ശുദ്ധസ്ഥലം, ദേവാലയം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-037" n="3" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܪܒܥܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">തൊഴുത്തു്.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the points.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-038" n="4" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܪܕܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കോട്ട, കൊത്തളം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the middle consonants.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-039" n="5" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܪܕܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വിദ്യാലയം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-040" n="6" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܪܥܝܼܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മേച്ചിൽസ്ഥലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-041" n="7" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܫܛܵܚܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(വലകൾ) വിരിപ്പിക്കാനുള്ള സ്ഥലം.</dictScrap>
+          <note type="editorial">The print abbreviates ܒܹܝܬ݂. Check the vowel points of the word for spreading out the nets.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-042" n="8" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܫܟܒ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ശയനമുറി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-043" n="9" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܫܪܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">നിവാസസ്ഥലം, പാളയസ്ഥലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-044" n="10" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܡܲܫܬܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കന്നുകാലികൾക്കു വെള്ളം കൊടുക്കുന്ന സ്ഥലം, വിരുന്നുശാല.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-045" n="11" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܢܒ݂ܝܼܹ̈ܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ദീർഘദർശി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the ending of the Syriac.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-046" n="12" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܢܘܼܣܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">പള്ളി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-047" n="13" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܢܛܘܼܪܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കാരാഗൃഹം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-048" n="14" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܢܸܫܒܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വല, കണ്ണി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-049" n="15" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܣܘܼܕܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഭക്ഷണശാല.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-050" n="16" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܣܚܘܿܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കുളം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the pointing of the written form.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-051" n="17" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܣܝܵܓܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഇടുക്കുള്ള സ്ഥലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the consonants of the Syriac word.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-052" n="18" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܣܸܡܵܠܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">(ഇടത്തുവശത്തുനില്ക്കുന്നവർ) ദുഷ്ടന്മാർ, കുറ്റവിധി ചെയ്യപ്പെട്ടവർ.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-053" n="19" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܣܸܬܘܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വർഷകാലത്തു താമസിക്കുന്നുള്ള ഭവനം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-054" n="20" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܥܘܼܗܕܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">റിക്കാട്ടുമുറി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-055" n="21" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܕܒܹܝܬ݂ ܥܲܙܲܪܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">അസറിയാ മുതലായവർ, ബാബേലിൽ വെച്ചു് തീച്ചൂളയിൽ ഇടപ്പെട്ട മൂന്നു പൈതങ്ങൾ.</dictScrap>
+        </entryFree>
+        <entryFree xml:id="p034-l-056" n="22" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܥܸܠܵܘܵܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">അമ്പലം, വിഗ്രഹങ്ങൾക്കു പൂജിക്കുന്ന സ്ഥലം.</dictScrap>
+          <note type="editorial">Check the Syriac vowels and the first letters.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-057" n="23" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܦܲܚܵܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കുശവക്കുടി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-058" n="24" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܦܬܲܟܪܹ̈ܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">അമ്പലം, വിഗ്രഹാലയം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-059" n="25" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܨܸܗܝܘܿܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">ഉണങ്ങിയസ്ഥലം, വരണ്ടിരിക്കുന്ന സ്ഥലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-060" n="26" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܨܒ݂ܘܼܬܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വന്നുകൂടേണ്ടുന്നതിനായി നിശ്ചയിക്കപ്പെട്ടിരിക്കുന്നസ്ഥലം, വീടു്, അതൃത്തി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac and the last Malayalam word.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-061" n="27" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܩܲܒܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">സ്ത്രീകൾ തുണിനെയ്യുന്നസ്ഥലം, നെയ്യുന്നസ്ഥലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the Syriac vowels.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-062" n="28" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܩܲܝܛܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വേനൽക്കാലത്തു താമസിക്കുന്നതിനുള്ള ഭവനം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-063" n="29" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܩܲܡܚܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܩܲܡܬܵܐ</orth>
+          </form>
+          <form type="variant">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܐܘܼܨܪܵܬ݂ܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">അറ, ധാന്യങ്ങൾ ശേഖരിക്കുന്ന സ്ഥലം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the exact distinction between the first two printed forms.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-064" n="30" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܩܲܨܪܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">കോട്ട, കൊത്തളം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-065" n="31" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܩܸܪܝܵܢܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">വേദപുസ്തകം.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-066" n="32" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܪܓܠܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">അങ്ങവടി.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound. Check the first Malayalam word.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-067" n="33" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܒܹܝܬ݂ ܪܸܚܝܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">തിരികല്ലു്.</dictScrap>
+          <note type="editorial">The print continues the house entry here and abbreviates the first word of the compound.</note>
+        </entryFree>
+        <entryFree xml:id="p034-l-068" n="34" facs="#right" ana="#draft">
+          <form type="lemma">
+            <orth xml:lang="syr">ܕܒܹܝܬ݂ ܡܲܝ̈ܵܐ ܕܪܸܓܠܵܐ</orth>
+          </form>
+          <dictScrap xml:lang="ml">മറപ്പുര, (കക്കൂസ്സു്).</dictScrap>
+          <note type="editorial">Check the printed Syriac phrase.</note>
+        </entryFree>
+      </div>
+    </body>
+  </text>
+</TEI>

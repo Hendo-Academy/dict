@@ -5,9 +5,13 @@ __pycache__/
 
 # Source scan, local OCR setup, and earlier pilot
 /Syriac_Malayalam_Dictionary_1940.pdf
+/syriac-dictionary-Thelly-full.pdf
 /ocr/
 /transcription/p010.json
 
 # Generated viewer data and the separate private Sites checkout
 /review/data.js
 /sites/
+
+# Local design previews
+/output/
