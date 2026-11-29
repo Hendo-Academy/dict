@@ -22,6 +22,12 @@ The built `review/` directory is a static site. On a cPanel host, enable HTTPS a
 
 This public repository contains the TEI transcription, the build tool, and one scan crop per printed page. The hosted review site uses separate reviewer logins. The full source PDF, the separate Thelly reference PDF, and the local OCR installation are excluded from Git.
 
+### Deploying from GitHub on Malpan
+
+The **Malpan Dictionary** checkout in cPanel follows GitHub's `main` branch. When a batch is ready, push it to GitHub. In cPanel, open **Git Version Control → Malpan Dictionary → Manage → Pull or Deploy**, select **Update from Remote**, then select **Deploy HEAD Commit**.
+
+The deployment builds `review/data.js` from the TEI and copies the viewer files, fonts, and scans into `public_html/review/`. cPanel Directory Privacy stays in place. [cPanel pull deployment](https://docs.cpanel.net/knowledge-base/web-services/guide-to-git-deployment/#manual-or-pull-deployment)
+
 ## Recording an entry
 
 - The master files are UTF-8 TEI XML in [transcription/tei](./transcription/tei), one file per printed page. File names identify the one-based PDF page and the physical side of the spread. The earlier JSON pilot is a snapshot.
