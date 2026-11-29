@@ -1,0 +1,2 @@
+# dict
+Syriac Malayalam Dictionary
